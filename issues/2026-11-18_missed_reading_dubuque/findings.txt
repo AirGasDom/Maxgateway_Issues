@@ -1,8 +1,10 @@
 # E Dubuque Nitrogen Fertilizer: gateways connect, then drop offline (missed readings)
 
 **Ticket:** 2671
-**Status:** open. The current outage is on the cellular side: the gateway can't be reached over cellular. Next step: on-site antenna and coverage tests. Also waiting on gateway logs and the queued remote queries.
-**Opened:** 2026-11-18 · **Last updated:** 2026-11-18 · **Log date:** none yet
+**Status:** open, monitoring. 18 of 21 motes were reporting again on 12/02, after the site raised the external antenna (12/01) and brought the original gateways `0010EC022241` / `0010EC02225B` back online.
+The replacement `0010EC0221F0` used 16–45 MB/day of cellular data from 11/12 to 11/24, 10–20× normal, and has been silent since about 11/30. Its logs are now the main lead (see "Update 12/02: Telit data usage").
+Two earlier claims are corrected: a 0 in the signal log does **not** mean the modem was offline, and "Session: Active" does **not** mean data is flowing.
+**Opened:** 2026-11-18 · **Last updated:** 2026-12-02 · **Log date:** none yet
 
 ## Symptom
 
@@ -194,6 +196,11 @@ The signal log leans slightly toward the antenna path. The signal never fades to
 strong (about −63 dBm) and 0, for up to 26 hours at a time. Patchy coverage would usually also show weak readings in between.
 But a carrier or tower outage could look the same.
 
+**Correction (12/02):** the explanation below is probably wrong. Telit data usage shows `0221F0` moving 22–36 MB/day on 11/13, 11/18 and 11/19,
+which are the days the signal log shows long runs of 0. So the modem was registered and passing data. A 0 more likely means the signal script failed
+(for example, oFono or the modem was busy). The "loses registration / antenna path" reasoning in this section rests on that reading and is much weaker now.
+See "Update 12/02: Telit data usage".
+
 **What a 0 in the signal log means:** it does not mean a very weak signal. The log records oFono's `Strength`,
 and oFono gives no strength value when the modem isn't registered on a network; the logging script then records 0.
 So every 0 means **the modem had lost network registration**. It doesn't mean a measured weak signal.
@@ -233,6 +240,208 @@ So it reaches the REST service roughly every 12 hours, but **it has still posted
 and its results channel has stayed at 1,892 records since 11/17. Reading the queue works; posting results apparently doesn't,
 or the connection drops before the post. The reboot result itself won't be posted, because the unit restarts before it can post.
 `examples/rssi.sh` (job `6fcd9064…`) will then report the signal as CSQ and dBm at that moment.
+
+**Update 11/20 12:21 AM: the unit is back on the network.** Between 11:51 PM on 11/19 and 12:21 AM on 11/20 it uploaded 33 backlogged
+telemetry records (1810617–1810651), so its results channel went from 1,892 to 1,925 records. The signal readings are now every 6 hours:
+
+| Time (EST) | Strength | Signal |
+|---|---|---|
+| 11/15 06:00, 12:00, 18:00 | 80 | CSQ 25 ≈ −63 dBm |
+| 11/16 00:00, 06:00 | 0 | not registered ("Network state is idle") |
+| 11/16 12:00, 18:00 | 80 | −63 dBm |
+| 11/17 00:00 | 0 | not registered |
+| 11/17 06:00, 12:00, 18:00 | 77 | CSQ 24 ≈ −65 dBm |
+| 11/18 00:00 → 11/19 06:00 | 0 (6 readings in a row) | not registered for about 30 hours |
+| 11/19 12:00, 18:00; 11/20 00:00 | 80 | −63 dBm |
+
+Boot records: 11/16 03:32, 11/18 03:32, 11/19 03:30 and 11/19 05:02 (the 05:02 boot is the other operator's queued `reboot`).
+The 03:30 boots came every one or two days, at the same time each time, which looks like a scheduled or watchdog restart. Worth checking on the unit.
+
+This fits the earlier pattern exactly: the signal is either strong (−63 to −65 dBm) or there is no registration at all, with no weak readings in between.
+It was unregistered for most of 11/18–11/19, which explains why the jobs never posted results.
+The 05:02 reboot didn't restore registration either: it came back on its own between 06:00 and 12:00 on 11/19.
+None of our four jobs' results came with the backlog. The unit took all of their records on 11/18 but has never posted their output.
+Either the results were lost when it rebooted, or the jobs failed before running while it was offline.
+They can be re-queued now that it's online.
+
+**Update 11/21 12:21 AM: it was registered all day on 11/20, but posted nothing until after midnight.** Five records arrived between 11:51 PM and 12:21 AM:
+RSSI 80 (−63 dBm) at 11/20 06:00, 12:00 and 18:00 and at 11/21 00:00, plus a "Network state is idle" record at 11/21 00:00:02. The channel now holds 1,930 records.
+So the silence on 11/20 was **not** another loss of registration: the modem had a strong signal all day.
+The telemetry seems to be uploaded about once a day, just after midnight. Both nights the uploads appeared between 11:51 PM and 12:21 AM.
+So a quiet results channel during the day doesn't mean the unit is offline.
+New detail: on 11/21 at 00:00, "Network state is idle" was logged even though RSSI was 80. Until now the idle state had only appeared alongside RSSI 0.
+So that message probably describes the data connection, not cellular registration. The unit can be registered with a strong signal and still have no data session up.
+That would explain why it took the jobs from its queue on 11/18 but never posted their results.
+There was no 03:30 boot on 11/20, so the early-morning restarts aren't daily.
+
+**Update 11/23 12:21 AM: silent for two nights.** No uploads arrived after midnight on 11/22 or 11/23.
+The newest record is still 1810764 (11/21 00:00:02, "Network state is idle"), and the channel is still at 1,930 records.
+The REST service has heard nothing from the unit for about 48 hours. The cause isn't known yet: it could be another loss of registration, no data session, or the unit being down.
+Our four jobs (6fcd9064, 987c49ea, 94d7ebe4, 3db2da25) are still pending, and the read queue is empty.
+Recommended: text GetMessages to 577-612-0327 to force a poll, and ask the site whether the gateway is powered and what its LEDs show.
+If a backlog arrives later, its RSSI and boot records will show what happened.
+
+**Update 11/24 12:21 AM: three nights silent.** The 11/24 midnight upload didn't arrive either.
+The newest record is still 1810764 (11/21 00:00), so the gateway has been silent for about 72 hours. The jobs are still pending and the queue is empty.
+This now looks like an outage rather than a delay, so it needs action on site.
+**Correction (12/02):** this was not a site-wide outage. `Dashboard_11-24-2026 04-01-01.csv` shows ACS kept receiving mote readings until 11/23 at about 10:01 PM.
+So mote data was reaching ACS while the REST results channel was silent. A quiet REST channel does not mean the site is down.
+
+## Update 12/02: antenna moved on site, 18 motes reporting again
+
+**On-site change (12/01, reported by the site):** they raised the external antenna above the building line and re-oriented the extension antenna.
+It was **vertical** and is now **horizontal**.
+
+**ACS exports compared** (dashboard times; the 11/30 status note treats 9:26 PM as 3:26 PM CT, which suggests the dashboard shows UTC. Not yet confirmed):
+
+| Export | Motes reporting | Last reading for most motes | Silent since 09/30 | `9D:7A` |
+|---|---|---|---|---|
+| 11/24 04:01 | 0 | 11/23 9:52–10:02 PM | 3 | 11/19 4:22 PM |
+| 11/30 10:16 | 0 | 11/29 9:20–9:26 PM | 3 | 11/19 4:22 PM |
+| 12/02 06:59 | **18** | **12/02 5:52–5:57 AM** | 3 | back, 12/02 5:54 AM (662 → 1095 psig, probably a cylinder change) |
+
+(`Dashboard_11-30-2026 08-15-58.csv` is a national export with no E Dubuque rows.)
+
+Observations:
+1. **The first readings came after the antenna change.** 12/02 5:52 AM on the dashboard is about 11:52 PM CT on 12/01 if the dashboard shows UTC.
+   The values are new readings, not re-sent ones (e.g. Left AI 1389 → 1013 psig).
+2. **The outages may come every 6 days. This is not confirmed.** Each time, the motes stopped together at almost the same time of day:
+   11/17 10:13–10:22 PM, then 11/23 9:52–10:02 PM (5 d 23 h 40 m later), then 11/29 9:20–9:26 PM (5 d 23 h 25 m later).
+   Caveat: if the motes report on a fixed daily schedule, their last readings would cluster at that time no matter when the outage started.
+   The ACS reading history would settle it. If the pattern is real, it points to something periodic rather than coverage.
+3. **The 3 motes silent since 09/30 did not come back.** That fits a separate mesh or placement problem.
+4. **Which antenna was moved?** The doc so far assumes the external antenna at Location 1 is the **cellular** antenna.
+   If it is the **Dust mesh** antenna instead, the outages were on the mesh side, not the uplink. That would change the root cause, so confirm it with the site.
+5. **The horizontal orientation needs checking.** Cellular and 2.4 GHz whip antennas are usually vertically polarized, and mounting one horizontally usually costs signal.
+   The improvement may come from the height (clearing the building line) rather than the orientation. Confirm the antenna model and its correct mounting.
+   If it is a whip, putting it back to vertical at the new height may be better still.
+
+**How to verify the fix:**
+- If the 6-day pattern holds, the next drop would be around **12/05, about 9 PM dashboard time**. Check the ACS exports for 12/05–12/06.
+  Readings that carry on through 12/06 would support the antenna fix. A drop at that time would point to a periodic cause on the gateway or site instead.
+- While the unit is online, re-queue the four jobs (versions, `sms-identify`, RSSI) and compare the RSSI with the −63 dBm seen before the change.
+- Check which gateway (`21:f0` or `22:5b`, Inlet #1) is carrying the data now. Both have active AT&T sessions.
+- Collect the gateway logs covering 11/29 around 3:26 PM CT and 12/01 around the antenna change.
+
+## Update 12/02: gateway status from the REST channels
+
+`mgwctl records --channel write` for the three site gateways, read 12/02 (times are the gateways' own, CT unless marked):
+
+| Gateway | Phone | Last power-on record | Latest records |
+|---|---|---|---|
+| `0010EC022241` (old unit, SB6/Lab) | 525-330-0151 | 11/19 10:56 | RSSI 80 at 12/01 12:00 and 18:00, 12/02 00:00 |
+| `0010EC02225B` (Inlet #1) | 544-523-5894 | 11/19 16:13 | RSSI 80 at 12/01 18:00, 12/02 00:00 |
+| `0010EC0221F0` (replacement) | 577-612-0327 | 11/19 05:02 | No RSSI since 11/21 00:00. One job result (record 1815099, sometime after 11/24): its crontab, running `networkCheck.bash` and `reportRSSI.bash` hourly |
+
+- **22:41 and 22:5B have nothing in their own logs from 11/19 to 12/01.** A unit that only loses its cellular link keeps logging and uploads the backlog later,
+  so a gap in the local log suggests both were powered off from 11/19 until the work on 12/01.
+- The power-on record for a 12/01 boot hasn't appeared on either unit. It may not have been posted yet.
+- **No new gateway hardware is visible.** `telit_dashboard.txt` (Telit export, 12/02) still lists only the same 3 SIMs for the site, and 22:41 has gone from
+  "Not in session" (11/30) to "Active". A new unit would only appear if its SIM was tagged with the site name.
+- `mgwctl devices` can't show newly added gateways: the list has no dates, isn't in the order gateways were added, and includes many registered IDs that have never posted.
+
+## Update 12/02: Telit data usage
+
+Telit deviceWISE usage charts, 11/01–12/02 UTC, one bar per day. Dates are read from bar positions, so each may be off by about a day.
+Files: `telit_usage_0010ec02225b_623000.png`, `telit_usage_0010ec022241_623281_unlabeled.png`, `telit_usage_0010ec0221f0_622879.png`
+(also pasted together in `Screenshot_20261202_091206.png`). **The 22:41 chart doesn't show its SIM.** It was assigned by elimination and needs confirming.
+
+| Gateway (SIM) | Total | Pattern |
+|---|---|---|
+| `22:5B` (`…623000`) | 61 MB, avg 1.9 MB/day | About 2.5 MB/day 11/03–11/19, with one spike of about 19 MB around 11/15–16. **Nothing 11/19 to about 11/30**, then about 0.6 MB around 12/01 |
+| `22:41` (`…623281`, assumed) | 116 MB, avg 3.6 MB/day | About 28 MB/day 11/01–02, then about 2.5 MB/day to 11/19, with a spike of about 9 MB around 11/15. **Nothing 11/19 to about 11/30**, then about 9 and 7.5 MB/day on 11/30 and 12/01 |
+| `21:F0` (`…622879`) | **354 MB**, avg 11 MB/day | About 4 MB on 11/03, then under 1 MB/day to 11/10. **16–45 MB/day from about 11/12 to 11/24** (RADIUS-only bar of about 6 MB around 11/17–18). Nothing 11/24–26. 15–21 MB/day 11/27–29. **Nothing since about 11/30**, though its session still shows "Active" |
+
+What this shows:
+1. **A 0 in the signal log doesn't mean the modem was offline.** See the correction in "The current outage is on the cellular side".
+   The "antenna path vs. carrier" question was built on that reading, so it is no longer the main line of inquiry.
+2. **`21:F0` used 10–20× the data of a normal gateway, and little of it reached the REST service** (only small RSSI records; no job results posted).
+   The heavy use started around 11/11–12, the same time as the `/var/log -> /run/log` change on 11/12.
+   Two possible causes fit:
+   - **The app reconnecting over and over** (the `../2026-10-19_socket-errors/` signature). About 40 MB/day is roughly one reconnect every 15–20 seconds.
+   - **A package-manager or log-sender download retrying in a loop.**
+   This now looks more like a gateway software problem than a site coverage problem.
+3. **"Session: Active" in Telit doesn't mean data is flowing.** `21:F0` shows Active with no usage since about 11/30.
+   The 11/30 status note (`east_debuque_11_30_26.md`) relied on Active sessions to rule out the cellular link. That conclusion doesn't hold.
+4. **The timeline fits a handover from `21:F0` to the original gateways:**
+   - 11/19: 22:41 and 22:5B go silent (and their own logs stop)
+   - 11/24–26: `21:F0` uses no data, and ACS gets no readings after 11/23 10:01 PM
+   - About 11/29–30: `21:F0` stops, and the motes drop at 9:26 PM on 11/29
+   - 11/30–12/01: 22:41 returns with about 9 MB/day; 22:5B returns a little later
+   - 12/02 05:52 (dashboard time): the motes report again
+
+   So 22:41 is most likely the gateway carrying the motes now. This is not confirmed.
+   One part doesn't fit neatly: `21:F0` was busy on 11/18–19 while ACS showed missed readings, so its traffic wasn't reaching ACS either.
+5. **The 6-day pattern is less likely.** The 11/24–26 outage matches `21:F0` using no data at all, which points to the gateway rather than a schedule.
+   Still check ACS through 12/05–06 to be sure.
+
+Next steps:
+- **Get `21:F0`'s logs** (pull the unit, or open a tunnel if it comes back online). Find out what used 30–45 MB/day from 11/12:
+  count `Sock Recv ERROR` / `Too many failed sockets` / `SW Reseting` lines, and check DNF and log-sender activity.
+- Open Telit's **Table** tab for `21:F0` to get per-session usage: one long stream, or many short sessions?
+- Confirm the SIM on the unlabeled chart, and confirm with the site which units are installed now.
+- Watch 22:41's daily usage. It should settle near 2.5 MB/day. If it climbs to 20+ MB/day, it has the same problem as `21:F0`.
+
+## Update 12/02: 22:41 software versions
+
+Job `e8f24b1febb84965a579219ac071f804` (`rpm -q concentrator diagnostic-app rssi_fix remote-command`) was queued as record 1817806.
+22:41 picked it up and posted result record 1817807 right away, so it takes jobs and posts results normally, unlike `21:F0`.
+(The result shows `exit_code=1` only because `rssi_fix` is not installed.)
+
+| Package | `0010EC022241` | `0010EC0221F0` (11/17) |
+|---|---|---|
+| concentrator | 1.2.0-4 | 1.2.0-4 |
+| diagnostic-app | 1.1.0-r14 | 1.1.0-r14 |
+| remote-command | 1.0.4-b1 | 1.0.4-b1 |
+| rssi_fix | not installed | not installed |
+
+**Same build as `21:F0`.** If `21:F0`'s 30–45 MB/day was caused by software, 22:41 could do the same. Watch its Telit daily usage.
+Whether 1.2.0-4 includes the socket-errors fix (V 1.01.07) is still unconfirmed (see the version-numbering note).
+
+**Version numbering, resolved (12/02):** the RPM version (1.2.0-x, 1.2.1-x) is a separate packaging number. In `CellularConcentratorApp/src/main.h`
+the app's internal version has been `V 1.01.08` build 0 since 2023-03-21 (`a3e3b74`), so every build since then reports itself as V 1.01.08 regardless of what's in it.
+The `rpm_v1.2.0_r1` tag (2026-03-13) also contains V 1.01.08. So 1.2.0-x is newer than 1.01.07, but the socket-errors findings show 1.01.07 didn't fix the problem anyway.
+The likely fix, setting the cellular link's MTU to 1420 at startup and on reconnect (`38efa6f`, `7c2d066`), was merged to master on 11/25, after `21:F0` already had 1.2.0-4 (by 11/17).
+Suggest bumping `V_PATCH`/`V_BUILD` in the next release so builds can be told apart.
+
+## Update 12/02: 22:41 upgraded to concentrator 1.2.1-3
+
+Job `e49e9aa08b6b40738b4b5170717df42c` (`package update concentrator --allowerasing`, queue record 1817808) was picked up after a second `GetMessages` text.
+Result record 1817809: **COMPLETE, exit_code=0. Upgrading concentrator 1.2.0-4 → 1.2.1-3.**
+
+- **Source: "Airgas RPM Dev Repo"** (1.4 MB of package metadata downloaded in 2 min 12 s). Confirm that 1.2.1-3 is approved for customer gateways and isn't a test build.
+  The two "Airgas Build Machine Repo EEDEV1" repos and `oe-package-local-dev` / `oe-packages-vpn-dev` were unreachable and skipped. That's expected from the field.
+- The output was cut off at 642 bytes after "Upgrading", but exit code 0 means DNF finished the install.
+- **What's in 1.2.1-3 is unknown.** The CellularConcentratorApp repo has no tag, changelog entry or commit for 1.2.1, so it's unclear whether it includes the MTU 1420 fix.
+- Whether the concentrator restarted onto the new binary is also unknown.
+- Expect a bump in 22:41's Telit data use for 12/02 from the metadata download.
+
+**Verification queued:** job `3a83a37935fa4df78c3862ff885daa60` (queue record 1817810):
+`rpm -qi concentrator` (version, release, build date), `ip link show ppp0` MTU, `uptime`, `pgrep -a Concentrator`.
+- A build date after 11/25 means it could include the fix. **MTU 1420 means the fix is active; MTU 1500 means it isn't.**
+- The process start time and uptime show whether the new binary is running.
+
+**Result:** the reboot (`5426ca04…`, queue 1817811) was queued behind this check, and it **cut the check off**: no result was ever posted.
+The queue lists records newest first, so the gateway probably ran the reboot before the check. **Lesson: queue a reboot only after every other job has posted its result.**
+
+## Update 12/02: 22:41 after reboot, 1.2.1-3 confirmed with MTU 1420
+
+Reboot result 1817812 ("Reboot requested", exit 0). After the reboot, three jobs were queued and run after a `GetMessages` text:
+
+| Job | Result record | Result |
+|---|---|---|
+| Verification `dc0f9316…` | 1817819 | concentrator **1.2.1-3**, **Build Date Wed Nov 25 13:46:12 2026**; **`mtu 1420`** on ppp0; `up 0:02`. `pgrep` isn't installed on the gateway (exit 127) |
+| Version `6b495819…` | 1817821 | concentrator 1.2.1-3, diagnostic-app 1.1.0-r14, remote-command 1.0.4-b1, rssi_fix not installed |
+| Signal `319d30f7…` | 1817820 | registered, LTE Cat-M1, AT&T, Strength 80%, CSQ 25, **−63 dBm** |
+
+- **The MTU 1420 fix is active on 22:41.** The build date (11/25 13:46) matches the master commits of the same day, so the `getCellInfo` and `reboot` texts should also work.
+- Package notes: "Release 1.2.0 fixes multiple resource hogging issues. Release 1.2.0-2 eliminates network causes of the app and system reboots. Release 1.2.0-4 is a field-upgrade bridge…"
+- That the concentrator process is running isn't confirmed yet: `pgrep` is missing. Confirm with new ACS readings or `ps | grep Concentrator`.
+- **Text commands (from `CellularConcentratorApp/src/comm.c`, all case-sensitive):** `GetMessages` makes the gateway check the REST/mgwctl queue (remote-command package);
+  `getMessages` (lowercase g) makes the concentrator poll ACS now; `getCellInfo` texts back the signal reading; `reboot` texts back a reply and reboots.
+  **`reboot` and `getCellInfo` are accepted from any phone number.** That is a security concern before this build goes out more widely.
+- **Next:** watch 22:41's Telit usage. It should stay around 2.5 MB/day. 12/02 will read higher because of the 1.4 MB package download.
+  If it stays normal, 1.2.1-3 is the fix for the `21:F0` behaviour, and the build to put on the other gateways.
 
 ## Information needed
 
