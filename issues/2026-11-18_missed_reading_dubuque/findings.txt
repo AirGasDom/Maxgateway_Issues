@@ -312,9 +312,8 @@ Observations:
 3. **The 3 motes silent since 09/30 did not come back.** That fits a separate mesh or placement problem.
 4. **Which antenna was moved?** The doc so far assumes the external antenna at Location 1 is the **cellular** antenna.
    If it is the **Dust mesh** antenna instead, the outages were on the mesh side, not the uplink. That would change the root cause, so confirm it with the site.
-5. **The horizontal orientation needs checking.** Cellular and 2.4 GHz whip antennas are usually vertically polarized, and mounting one horizontally usually costs signal.
-   The improvement may come from the height (clearing the building line) rather than the orientation. Confirm the antenna model and its correct mounting.
-   If it is a whip, putting it back to vertical at the new height may be better still.
+5. **Orientation (corrected 12/03):** horizontal is this antenna's correct orientation (confirmed by Dom). Before 1 Dec it was mounted vertically, i.e. wrongly,
+   and below the building line. Both the height and the orientation fix plausibly contributed to the improvement.
 
 **How to verify the fix:**
 - If the 6-day pattern holds, the next drop would be around **12/05, about 9 PM dashboard time**. Check the ACS exports for 12/05–12/06.
@@ -442,6 +441,36 @@ Reboot result 1817812 ("Reboot requested", exit 0). After the reboot, three jobs
   **`reboot` and `getCellInfo` are accepted from any phone number.** That is a security concern before this build goes out more widely.
 - **Next:** watch 22:41's Telit usage. It should stay around 2.5 MB/day. 12/02 will read higher because of the 1.4 MB package download.
   If it stays normal, 1.2.1-3 is the fix for the `21:F0` behaviour, and the build to put on the other gateways.
+
+## Update 12/03: signal history for all three site gateways, 3 Nov – 3 Dec
+
+Source: each gateway's REST `_write` channel (`{"RSSI": n}` records), read 12/03. All 3,002 readings are saved in
+`rssi_east_dubuque_20261103-20261203.csv` (UTC and CT times, strength %, CSQ, dBm, registered flag, record ID).
+Conversion: CSQ ≈ strength × 31 / 100, dBm = −113 + 2 × CSQ. A 0 means the script got no value back, so 0s are excluded from the dBm figures.
+
+| Gateway | Readings | Zeros | Signal when a value was reported | Coverage |
+|---|---|---|---|---|
+| `21:F0` (replacement) | 1,051 | **198** | 70–100% (−67 to −51 dBm); hourly mean −63.3 dBm, range −68 to −57 | 3–20 Nov, then nothing |
+| `22:5B` (Inlet #1) | 1,146 | **0** | 80% (−63 dBm) almost throughout; one 74%, one 87% | 3–19 Nov, then 1–3 Dec |
+| `22:41` (SB6/Lab) | 805 | **0** | **100% (−51 dBm or better)** to 19 Nov; **80% (−63 dBm)** since 1 Dec | 7–19 Nov, then 1–3 Dec |
+
+21:F0's days with zeros (CT): 11/08 10 of 96, 11/09 5, 11/10 8, **11/11 95 of 95 (all day)**, 11/12 12, **11/13 59 of 95**,
+11/15 1 of 4, 11/16 2 of 4, 11/17 1 of 4, **11/18 4 of 4**, 11/19 1 of 4. No other site gateway ever logged a 0.
+
+Findings:
+1. **The zeros are specific to `21:F0`.** On 11/11 and 11/18, when 21:F0 logged nothing but zeros, `22:5B` at the same site logged 80% on every reading.
+   That rules out a site-wide AT&T or tower outage. Together with the Telit data (21:F0 used 22–36 MB on days it showed 0), it points to the 21:F0 unit itself:
+   its software (the signal script failing during the reconnect loop) or its own antenna path, not site coverage.
+2. **When 21:F0 did report a value, it was steady at about −63 dBm.** It never faded gradually, so a marginal signal doesn't explain the outages.
+3. **All three gateways switched from 15-minute to 6-hour signal readings on the same day, 14–15 Nov.** That is a fleet-wide change,
+   most likely to `reportRSSI.bash` or its cron entry. Find out who changed it and why (data saving?).
+4. **22:41 has been 12 dB weaker since the 1 Dec work** (100% → 80%), while 22:5B stayed at 80%. The antenna is now correctly mounted (horizontal is
+   its correct orientation), so the most likely reason is that 22:41 was somewhere with better coverage before 19 Nov (possibly the branch; the "SB6/Lab"
+   label suggests that). **Ask the site where 22:41 was from 7 to 19 Nov.**
+5. **No readings from 19 Nov to 1 Dec:** 21:F0 stopped reporting after 21 Nov 05:00 UTC; 22:5B and 22:41 were off (consistent with the gap in their local logs).
+
+Chart: hourly mean dBm for 21:F0 and 22:41 (drawn in the 12/03 session). Its gaps are 21:F0's zero periods (about 26 h on 11–12 Nov, 16 h on 11/13, 30 h on 11/18–19),
+the change to 6-hour readings, and the 19 Nov – 1 Dec gap.
 
 ## Information needed
 

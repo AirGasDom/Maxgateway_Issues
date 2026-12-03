@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaxGateway data flow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: engineering reference, calm and exact; every box names the code or doc it comes from.
+   IDEA: a system data-flow sheet from a design document, read top to bottom like the packet travels.
+   PICTURE: one tall SVG: main uplink column, return/command path on the left, side channels on the right, red failure markers.
+   COLOUR and TYPE: white sheet, ink text; three zone tints (site radio, gateway software, carrier and cloud); one red for failure points. Inter throughout.
+   LAYOUT: title and one-line summary, the diagram, then step table and failure table. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15181c,#e8eaed);--mute:light-dark(#5a616a,#a2a9b2);--rule:light-dark(#d7dbe0,#30353b);
+--site:light-dark(#e6f2ea,#17291f);--siteE:light-dark(#3f8a5a,#5fbf84);--gw:light-dark(#e7eef8,#172233);--gwE:light-dark(#3b6db0,#6f9fe0);--cloud:light-dark(#f4ece0,#2b2216);--cloudE:light-dark(#a8742d,#d9a35a);--side:light-dark(#f3f4f6,#1c1f24);--bad:light-dark(#c0322b,#ff7d75)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h2{font-size:22px;margin:40px 0 12px}
+.lede{max-width:70ch;margin:0 0 8px}.meta{color:var(--mute);font-size:14px;margin:0 0 20px}
+.scroll{overflow-x:auto}
+.fig{min-width:760px;max-width:1000px;margin:0 auto}
+svg{display:block;width:100%;height:auto;font-family:Inter,system-ui,sans-serif}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--mute);margin:14px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.sw{width:16px;height:16px;border-radius:3px;border:1.5px solid}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+thead th{border-bottom:2px solid var(--ink)}
+td:first-child{white-space:nowrap;font-weight:600}
+code{font-size:13px;overflow-wrap:anywhere}
+.foot{color:var(--mute);font-size:13px;margin-top:32px;border-top:1px solid var(--rule);padding-top:12px}
+/* svg classes */
+.b-site{fill:var(--site);stroke:var(--siteE)}.b-gw{fill:var(--gw);stroke:var(--gwE)}.b-cloud{fill:var(--cloud);stroke:var(--cloudE)}.b-side{fill:var(--side);stroke:var(--mute)}
+.grp{fill:none;stroke:var(--gwE);stroke-dasharray:6 4}
+rect{stroke-width:1.5}
+.t{fill:var(--ink);font-size:15px;font-weight:700}.s{fill:var(--ink);font-size:12.5px}.m{fill:var(--mute);font-size:12px}
+.ln{stroke:var(--ink);stroke-width:1.6;fill:none}.ret{stroke:var(--gwE);stroke-width:1.6;fill:none}.dsh{stroke:var(--mute);stroke-width:1.3;fill:none;stroke-dasharray:5 4}
+.f circle{fill:var(--bad)}.f text{fill:#fff;font-size:12px;font-weight:700}
+.lbl{fill:var(--mute);font-size:11.5px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-weight:400}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="band">
+<h1>How a cylinder reading travels from a pressure mote to ACS on a MaxGateway</h1>
+<p class="lede">A reading crosses the SmartMesh IP radio network, the concentrator app on the gateway, the Telit LTE-M modem and AT&amp;T, then arrives at ACS as an HTTPS request. The mote is only acknowledged after ACS accepts the reading. Commands travel the other way, picked up when the gateway polls ACS.</p>
+<p class="meta">Built from AG-ASY-02-A030 Rev G (MaxGateway assembly and test), AG-SDD-019 (Wi-Fi concentrator design, shared protocol) and CellularConcentratorApp source at <code>59db695</code>. Red markers are known failure points.</p>
+
+<div class="scroll"><div class="fig">
+<svg viewBox="0 0 1000 1570" role="img" aria-label="Data flow diagram from pressure mote to ACS">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="context-stroke"/></marker>
+</defs>
+
+<!-- column headings -->
+<text class="m" x="165" y="18" text-anchor="middle">Return path: ACKs and ACS commands</text>
+<text class="m" x="500" y="18" text-anchor="middle">Uplink: reading to ACS</text>
+<text class="m" x="840" y="18" text-anchor="middle">Side channels on the same gateway</text>
+
+<!-- MAIN COLUMN -->
+<rect class="b-site" x="330" y="30" width="340" height="96" rx="8"/>
+<text class="t" x="346" y="54">1 · Pressure mote (CAM-PR / PR2)</text>
+<text class="s" x="346" y="76">Reads cylinder pressure, temperature, battery</text>
+<text class="s" x="346" y="94">Sends POWERUP (0x01) on join, then</text>
+<text class="s" x="346" y="112">SENSOR_READING (0x03) on its interval</text>
+
+<rect class="b-site" x="330" y="166" width="340" height="96" rx="8"/>
+<text class="t" x="346" y="190">2 · SmartMesh IP (Dust) mesh, 2.4 GHz</text>
+<text class="s" x="346" y="212">Motes join by network ID; multi-hop through</text>
+<text class="s" x="346" y="230">other motes and repeaters</text>
+<text class="s" x="346" y="248">Airgas payload rides in a Dust data packet</text>
+
+<rect class="b-site" x="330" y="302" width="340" height="96" rx="8"/>
+<text class="t" x="346" y="326">3 · SMIP manager radio (LTC5800)</text>
+<text class="s" x="346" y="348">"Wireless Sensor Network" antenna</text>
+<text class="s" x="346" y="366">Serial API over UART <tspan font-weight="700">/dev/ttymxc2</tspan></text>
+<text class="s" x="346" y="384">Raises notifData for each mote packet</text>
+
+<rect class="grp" x="330" y="438" width="340" height="420" rx="10"/>
+<text class="t" x="342" y="462" style="font-size:12.5px">4 · Concentrator app</text>
+<text class="m" x="656" y="462" text-anchor="end">i.MX6UL, Linux</text>
+
+<rect class="b-gw" x="350" y="478" width="300" height="74" rx="6"/>
+<text class="s" x="364" y="500" font-weight="700">uartRcvTask → dn_ipmg_notif_cb()</text>
+<text class="s" x="364" y="519">Unpacks notifData; mote MAC + payload</text>
+<text class="s" x="364" y="537">into an output packet</text>
+
+<rect class="b-gw" x="350" y="572" width="300" height="74" rx="6"/>
+<text class="s" x="364" y="594" font-weight="700">IN_DATA queue (8 slots)</text>
+<text class="s" x="364" y="613">If full: "NOTIF Queue Full. Dropping</text>
+<text class="s" x="364" y="631">message from &lt;MAC&gt;"</text>
+
+<rect class="b-gw" x="350" y="666" width="300" height="74" rx="6"/>
+<text class="s" x="364" y="688" font-weight="700">comm_DataTransferTask</text>
+<text class="s" x="364" y="707">Builds POST /CAM/V1/powerup or /readings</text>
+<text class="s" x="364" y="725">(pressure, temp, battery, gw_hwid)</text>
+
+<rect class="b-gw" x="350" y="760" width="300" height="82" rx="6"/>
+<text class="s" x="364" y="782" font-weight="700">SendToInfrastructure()</text>
+<text class="s" x="364" y="801">New TCP + TLS (client cert) per try</text>
+<text class="s" x="364" y="819">Up to 3 tries, 30 s apart; waits for</text>
+<text class="s" x="364" y="836">ACK / NAK in the HTTP reply</text>
+
+<rect class="b-gw" x="330" y="898" width="340" height="96" rx="8"/>
+<text class="t" x="346" y="922">5 · Linux network: ConnMan + oFono</text>
+<text class="s" x="346" y="944">Cellular data link <tspan font-weight="700">ppp0</tspan>, AT&amp;T private 10.x</text>
+<text class="s" x="346" y="962">MTU 1420 from 1.2.1-3 (was 1500)</text>
+<text class="s" x="346" y="980">Ethernet / Wi-Fi also possible routes</text>
+
+<rect class="b-cloud" x="330" y="1034" width="340" height="96" rx="8"/>
+<text class="t" x="346" y="1058">6 · Telit ME910C1-WW modem</text>
+<text class="s" x="346" y="1080">USB 1bc7:1101, SIM, "Cell" antenna</text>
+<text class="s" x="346" y="1098">(external antenna at some sites)</text>
+<text class="s" x="346" y="1116">Registers on LTE Cat-M1</text>
+
+<rect class="b-cloud" x="330" y="1170" width="340" height="96" rx="8"/>
+<text class="t" x="346" y="1194">7 · AT&amp;T LTE-M → internet</text>
+<text class="s" x="346" y="1216">SIMs managed in Telit deviceWISE</text>
+<text class="s" x="346" y="1234">(session state, daily data use, SMS)</text>
+<text class="s" x="346" y="1252">TLS to port 443</text>
+
+<rect class="b-cloud" x="330" y="1306" width="340" height="110" rx="8"/>
+<text class="t" x="346" y="1330">8 · ACS: bam.airgas-rd.com:443</text>
+<text class="s" x="346" y="1352">/CAM/V1/concentrator_powerup, /powerup,</text>
+<text class="s" x="346" y="1370">/readings, /swreadings, /getMessages,</text>
+<text class="s" x="346" y="1388">/getCalibration, /setCalibration</text>
+<text class="s" x="346" y="1406">Replies ACK / NAK, or queued messages</text>
+
+<rect class="b-cloud" x="330" y="1456" width="340" height="96" rx="8"/>
+<text class="t" x="346" y="1480">9 · Airgas dashboard</text>
+<text class="s" x="346" y="1502">Last reading and value per mote</text>
+<text class="s" x="346" y="1520">"Missed Readings" when a scheduled</text>
+<text class="s" x="346" y="1538">reading doesn't arrive</text>
+
+<g>
+<path class="ln" d="M500 126V164" marker-end="url(#a)"/>
+<path class="ln" d="M500 262V300" marker-end="url(#a)"/>
+<path class="ln" d="M500 398V476" marker-end="url(#a)"/>
+<path class="ln" d="M500 552V570" marker-end="url(#a)"/>
+<path class="ln" d="M500 646V664" marker-end="url(#a)"/>
+<path class="ln" d="M500 740V758" marker-end="url(#a)"/>
+<path class="ln" d="M500 842V896" marker-end="url(#a)"/>
+<path class="ln" d="M500 994V1032" marker-end="url(#a)"/>
+<path class="ln" d="M500 1130V1168" marker-end="url(#a)"/>
+<path class="ln" d="M500 1266V1304" marker-end="url(#a)"/>
+<path class="ln" d="M500 1416V1454" marker-end="url(#a)"/>
+</g>
+
+<!-- LEFT: return path -->
+<rect class="b-gw" x="40" y="1306" width="250" height="110" rx="8"/>
+<text class="s" x="54" y="1330" font-weight="700">ACS HTTP reply</text>
+<text class="s" x="54" y="1350">On the same TLS session: ACK or</text>
+<text class="s" x="54" y="1368">NAK for a reading; for getMessages,</text>
+<text class="s" x="54" y="1386">a list of msgId commands</text>
+
+<rect class="b-gw" x="40" y="596" width="250" height="146" rx="8"/>
+<text class="s" x="54" y="620" font-weight="700">Reply handling</text>
+<text class="s" x="54" y="640">ACK → BuildAck() for the mote</text>
+<text class="s" x="54" y="658">(only if the mote asked for one)</text>
+<text class="s" x="54" y="680">Messages → ParseMessage(), e.g.</text>
+<text class="s" x="54" y="698">3 force reading · 7 set param</text>
+<text class="s" x="54" y="716">13/14 OTA · 25 reboot · 29 reset</text>
+<text class="s" x="54" y="734">Dust network</text>
+
+<rect class="b-gw" x="40" y="478" width="250" height="74" rx="8"/>
+<text class="s" x="54" y="500" font-weight="700">OUT_DATA queue</text>
+<text class="s" x="54" y="519">Drained by</text>
+<text class="s" x="54" y="537">comm_SendDustCmdTask</text>
+
+<rect class="b-site" x="40" y="302" width="250" height="96" rx="8"/>
+<text class="s" x="54" y="326" font-weight="700">smartMesh_sendDataToMote()</text>
+<text class="s" x="54" y="346">Manager sends the ACK or command</text>
+<text class="s" x="54" y="364">to the mote's MAC; packetSent</text>
+<text class="s" x="54" y="382">event confirms delivery</text>
+
+<path class="ret" d="M165 1306V744" marker-end="url(#a)"/>
+<text class="lbl" transform="translate(157 1030) rotate(-90)" text-anchor="middle">reply</text>
+<path class="ret" d="M165 596V554" marker-end="url(#a)"/>
+<path class="ret" d="M165 478V400" marker-end="url(#a)"/>
+<path class="ret" d="M165 302V78H328" marker-end="url(#a)"/>
+<text class="lbl" x="176" y="70">ACK / command to the mote</text>
+<path class="ret" d="M350 703H292" marker-end="url(#a)"/>
+
+<!-- poll note -->
+<text class="lbl" x="44" y="1440">getMessages poll: every 30 s for 1 h after</text>
+<text class="lbl" x="44" y="1456">an ACS message, otherwise every 15 min</text>
+<text class="lbl" x="44" y="1472">(get_messages_period = 900). A</text>
+<text class="lbl" x="44" y="1488">"getMessages" SMS forces one now.</text>
+
+<!-- RIGHT: side channels -->
+<rect class="b-side" x="710" y="478" width="260" height="96" rx="8"/>
+<text class="s" x="724" y="502" font-weight="700">Diagnostic App + CLI</text>
+<text class="s" x="724" y="522">diagnostic-app RPM; local link to</text>
+<text class="s" x="724" y="540">the concentrator, mote list and</text>
+<text class="s" x="724" y="558">status for Prodtest / console</text>
+
+<rect class="b-side" x="710" y="898" width="260" height="96" rx="8"/>
+<text class="s" x="724" y="922" font-weight="700">Hourly cron scripts</text>
+<text class="s" x="724" y="942">networkCheck.bash, reportRSSI.bash</text>
+<text class="s" x="724" y="960">Signal readings logged locally,</text>
+<text class="s" x="724" y="978">uploaded in batches</text>
+
+<rect class="b-side" x="710" y="1034" width="260" height="96" rx="8"/>
+<text class="s" x="724" y="1058" font-weight="700">SMS through oFono (same modem)</text>
+<text class="s" x="724" y="1078">GetMessages → REST job queue</text>
+<text class="s" x="724" y="1096">getMessages → ACS poll now</text>
+<text class="s" x="724" y="1114">getCellInfo, reboot (1.2.1-3)</text>
+
+<rect class="b-side" x="710" y="1170" width="260" height="96" rx="8"/>
+<text class="s" x="724" y="1194" font-weight="700">REST logging + job service :9080</text>
+<text class="s" x="724" y="1214">Telemetry (RSSI, power-on) and</text>
+<text class="s" x="724" y="1232">mgwctl jobs via remote-command;</text>
+<text class="s" x="724" y="1250">address in rest_addr.txt</text>
+
+<rect class="b-side" x="710" y="1306" width="260" height="110" rx="8"/>
+<text class="s" x="724" y="1330" font-weight="700">DNF RPM repositories</text>
+<text class="s" x="724" y="1350">concentrator, diagnostic-app,</text>
+<text class="s" x="724" y="1368">remote-command packages</text>
+<text class="s" x="724" y="1386">(Targeted, Airgas RPM Dev, …)</text>
+
+<path class="dsh" d="M670 526H708"/>
+<path class="dsh" d="M670 946H708"/>
+<path class="dsh" d="M670 1082H708"/>
+<path class="dsh" d="M670 1218H708"/>
+<path class="dsh" d="M708 1361H690V1218"/>
+<text class="lbl" x="840" y="1440" text-anchor="middle">All side channels share the one cellular link</text>
+
+<!-- failure markers -->
+<g class="f"><circle cx="310" cy="190" r="12"/><text x="310" y="194" text-anchor="middle">1</text></g>
+<g class="f"><circle cx="310" cy="596" r="12"/><text x="310" y="600" text-anchor="middle">2</text></g>
+<g class="f"><circle cx="310" cy="786" r="12"/><text x="310" y="790" text-anchor="middle">3</text></g>
+<g class="f"><circle cx="310" cy="922" r="12"/><text x="310" y="926" text-anchor="middle">4</text></g>
+<g class="f"><circle cx="310" cy="1058" r="12"/><text x="310" y="1062" text-anchor="middle">5</text></g>
+</svg>
+</div></div>
+
+<div class="legend">
+<span><i class="sw" style="background:var(--site);border-color:var(--siteE)"></i>Site radio (mote, mesh, manager)</span>
+<span><i class="sw" style="background:var(--gw);border-color:var(--gwE)"></i>Gateway software</span>
+<span><i class="sw" style="background:var(--cloud);border-color:var(--cloudE)"></i>Modem, carrier and ACS</span>
+<span><i class="sw" style="background:var(--side);border-color:var(--mute)"></i>Side channels</span>
+<span><i class="sw" style="background:var(--bad);border-color:var(--bad);border-radius:50%"></i>Failure point</span>
+</div>
+
+<h2>Step by step</h2>
+<table class="stack">
+<thead><tr><th>Step</th><th>What happens</th><th>Where it's defined</th></tr></thead>
+<tbody>
+<tr><td>1 Mote</td><td>On joining it sends POWERUP (0x01); then SENSOR_READING (0x03) with pressure, temperature and battery. Packets can request an ACK.</td><td><code>Comm-Protocol/airgas_protocol.h</code> (command IDs; 1-byte proto_ver, protocol 204, per SDD §13.14)</td></tr>
+<tr><td>2 Mesh</td><td>SmartMesh IP multi-hop network. Motes join the manager whose network ID and join key match (production default net ID 1101).</td><td>Assembly procedure §8.7.4; SDD §13.3 (join keys, ACL)</td></tr>
+<tr><td>3 Manager</td><td>LTC5800 manager on UART <code>/dev/ttymxc2</code>, with power and reset GPIOs. Each mote packet arrives as <code>notifData</code>.</td><td><code>concentrator.conf</code> <code>dust_manager</code>; <code>smartMesh/smartMesh.c</code></td></tr>
+<tr><td>4a Receive</td><td><code>dn_ipmg_notif_cb()</code> copies the MAC and payload into an output packet.</td><td><code>smartMesh.c:381</code></td></tr>
+<tr><td>4b Queue</td><td>Queued on IN_DATA (8 slots). A full queue drops the packet.</td><td><code>smartMesh.c</code>, <code>main.h:54</code></td></tr>
+<tr><td>4c Build</td><td><code>comm_DataTransferTask</code> dispatches on the message ID and builds the HTTP request (<code>BuildMotePowerUpCmd</code>, <code>BuildMoteReadingCmd</code>).</td><td><code>comm.c:4518</code>, <code>comm.c:933</code>, <code>comm.c:1061</code></td></tr>
+<tr><td>4d Send</td><td>Opens a new TCP connection and TLS session with the client certificate for each try. Up to 3 tries, 30 s backoff. ACK clears the ACS inactivity timer.</td><td><code>comm.c:2116</code>; certificates in <code>/etc/concentrator/certs/</code></td></tr>
+<tr><td>5 Network</td><td>ConnMan brings up the cellular service; oFono drives the modem; traffic leaves on <code>ppp0</code> (AT&amp;T private APN, 10.x). 1.2.1-3 sets MTU 1420 at startup and on every reconnect.</td><td>Assembly §8.6.4 step 5; <code>cellular_mtu.c</code></td></tr>
+<tr><td>6 Modem</td><td>Telit ME910C1-WW on USB (1bc7:1101), registers on LTE Cat-M1.</td><td>Assembly §8.6.4 step 5a–b</td></tr>
+<tr><td>7 Carrier</td><td>AT&amp;T LTE-M to the internet. SIM status, sessions, data use and SMS are visible in Telit deviceWISE.</td><td>Assembly Appendix B (SIM activation)</td></tr>
+<tr><td>8 ACS</td><td><code>bam.airgas-rd.com:443</code>, plain HTTP/1.0 requests with quoted query parameters inside TLS. Replies carry ACK/NAK or queued messages.</td><td><code>concentrator.conf</code> <code>airgas_server</code>; <code>comm.c:180–267</code></td></tr>
+<tr><td>Return</td><td>After an ACK from ACS, the app builds the mote ACK and queues it on OUT_DATA; <code>comm_SendDustCmdTask</code> sends it through the manager. ACS commands arrive only through <code>getMessages</code> polls and are parsed by <code>ParseMessage()</code>.</td><td><code>comm.c:5184–5235</code>, <code>comm.c:3240</code>, <code>comm.c:5503</code></td></tr>
+</tbody>
+</table>
+
+<h2>Where readings get lost</h2>
+<table class="stack">
+<thead><tr><th>Marker</th><th>Failure</th><th>What you see</th></tr></thead>
+<tbody>
+<tr><td>1 Mesh</td><td>Mote can't reach the manager: placement, repeater path, interference, wrong net ID or join key.</td><td>Individual motes go missing while others report (E Dubuque: 3 motes silent since 30 Sep).</td></tr>
+<tr><td>2 Queue</td><td>IN_DATA queue full while the uplink is slow; packet dropped.</td><td><code>NOTIF Queue Full. Dropping message</code> in the concentrator log.</td></tr>
+<tr><td>3 Send</td><td>All 3 tries fail: no ACK goes to the mote, so the mote resends later. Every try is a full TCP + TLS handshake, so a flaky link multiplies data use.</td><td><code>Too many failed sockets</code>; site-wide Missed Readings; high daily data use (21:F0: 16–45 MB/day).</td></tr>
+<tr><td>4 MTU</td><td>At MTU 1500, large TLS packets are dropped on AT&amp;T LTE-M (46% of polls failed in the socket-errors investigation).</td><td>Intermittent send failures with a strong signal. Fixed by MTU 1420 in concentrator 1.2.1-3.</td></tr>
+<tr><td>5 Modem</td><td>Modem loses registration or its data session; antenna or cable fault.</td><td>No traffic in Telit, though the session may still show "Active"; nothing reaches ACS or the REST service.</td></tr>
+</tbody>
+</table>
+
+<p class="foot">Sources: <code>docs/AG-ASY-02-A030 … Rev G DRAFT.pdf</code> (hardware, ports, modem checks, REST address), <code>docs/AG-SDD-019 … .pdf</code> (Wi-Fi concentrator; protocol ID, message IDs, ACS REST version; its OTA sections are Wi-Fi specific and not shown), and <code>apps/CellularConcentratorApp</code> (<code>concentrator.conf</code>, <code>src/comm.c</code>, <code>src/smartMesh/smartMesh.c</code>, <code>src/main.h</code>, <code>Comm-Protocol/airgas_protocol.h</code>, <code>README</code>). Both PDFs are marked Confidential-Restricted; credentials in them are deliberately left out.</p>
+</div>
+</body>
+</html>
