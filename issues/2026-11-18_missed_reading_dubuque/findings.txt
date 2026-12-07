@@ -757,3 +757,26 @@ Site report: **all remotes solid, none blinking. Gateway Status LED green on arr
   So 22:5B rebooted, went silent for 5 weeks, and when it came back on 11/03 only `9D:7A` reported through it again. The three never rejoined.
   This also supports reading the dashboard times as **local CT (the gateways' -06 clock)**, not UTC.
   → Check 22:5B's Dust manager mote list for 9C:3E / 9C:4B / 9D:F3. They may have been removed or blacklisted, or they're out of range of 22:5B.
+
+## 12/07: how RSSI reporting works on the gateway (read from bench unit e3:35, `/etc/cron.d/rssi` and `/home/root/scripts`)
+
+`/etc/cron.d/rssi` (installed by the rssi_fix RPM):
+```
+@reboot     boot_job.bash
+0 */6 * * * networkCheck.bash      (modem check; runs resetModem.bash if the network is bad, never a reboot)
+0 */6 * * * reportRSSI.bash        (appends {"RSSI","DateTime"} to /home/root/logs/log.txt)
+2 0 * * *   send_data.bash         (once a day at 00:02: POSTs every line of log.txt to REST, then moves it to logs/archived/)
+1 0 * * 0   getUptime.bash         (Sundays)
+3 0 * * 0   log_rotate.bash
+```
+(21:F0's older root crontab ran networkCheck/reportRSSI hourly; earlier data shows 15-min reporting, so the schedule varies by unit and install.)
+
+- **Yes, RSSI is logged locally while the uplink is down.** `log.txt` is on flash (`/dev/root`), survives reboots, and is uploaded at the next 00:02 run that finds REST reachable
+  (`checkRestService.bash`). This only works while Linux and cron are running. A powered-off or hung host logs nothing.
+- **`send_data.bash` doesn't check whether each POST worked.** If the REST check passes but the individual curls fail (MTU, timeouts), the lines are still moved
+  to `logs/archived/` and never resent. **So gaps in REST can be lost uploads, not only downtime.** The archived files stay on the gateway and can be fetched.
+- **RSSI 0 means oFono returned no `Strength`** (`getOfonoRSSI.bash` echoes 0 when it's empty: modem searching or not registered). It's not a measured 0 signal.
+- **Correction to the 12/07 timeline:** REST only receives data once a day (00:02). 22:41's last upload was the 12/06 00:01–00:02 batch. Its 12/06 06:00/12:00/18:00 readings
+  weren't due to arrive until **12/07 00:02**, so "missed its 12/06 06:00 post" is wrong. All we know is that 22:41 stopped working sometime between
+  12/06 00:02 and 12/07 00:02. If it was still logging when it hung, those lines are in `/home/root/logs/log.txt` and will upload at the first 00:02 after it recovers.
+  The last line before the gap will then show when it hung.
