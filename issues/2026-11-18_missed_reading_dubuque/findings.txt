@@ -714,3 +714,12 @@ bring back the MTU problem. Test: `ip link set ppp0 mtu 1420` (temporary, lost o
 The first POST afterwards, mote `68:49:22` `powerup` at 15:26:34, got **`HTTP/1.0 200 OK`**. Before the change, POSTs were 0 of 7 at MTU 1500.
 **Confirmed: the POST failures on 1.2.0-4 are the MTU problem, and 1.2.1's MTU 1420 fix is needed.** The manual setting is lost when ppp0 reconnects.
 So a rollback for 22:41 should be to a 1.2.1 build that predates the restart-after-reboot change, not to 1.2.0-4.
+
+## 12/07 ~14:15 CT: on-site check of 22:41, before the power cycle
+
+Site report: **all remotes solid, none blinking. Gateway Status LED green on arrival** (not flashing). Site then rebooted 22:41.
+- By the LED codes (flashing blue = no modem, flashing green = no Dust connection), a non-flashing green means modem and Dust both looked OK.
+  Yet REST had nothing since 12/06 00:01 CT and the app didn't answer the `getCellInfo` SMS.
+- The radios and the mesh look healthy, and the gateway stopped forwarding anyway. That fits a host/app hang where the LED stays at its last state.
+  (This assumes the app drives the LED. Check in `CellularConcentratorApp`.)
+- After boot, the queue runs in order: memory checks 1820084–86, log extracts 1820090–92, then **reboot 1820093**.
