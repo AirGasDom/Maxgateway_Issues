@@ -685,3 +685,10 @@ against when each gateway's REST `_write` records stopped and resumed. **Confirm
 **Open question:** why does one mote sit on 22:5B and the other 17 on 21:F0/22:41? If 22:5B (Inlet #1) is closer to 9D:7A only, the managers may be on
 the same network ID, with motes joining whichever they hear. If so, the 17 should fail over to 22:5B when 22:41 dies, and they don't. That suggests
 22:5B is on a different network ID, or out of range of the 17. The Dust manager config on both units (`get config` / network ID) would settle it.
+
+## 12/07: reboot queued for 22:41
+
+`mgwctl reboot` job `d8716f307bd841bd9730845337c8e7fa`, queue record **1820093**. Sits behind the memory/log jobs (rec 1820084–86).
+22:41 isn't polling, so this only runs when it next reads its queue. If the site power-cycles it first, expect this to reboot it again
+seconds after it comes back. Collect the log jobs quickly, or delete rec 1820093 (`mgwctl delete 1820093`) before the power cycle.
+Check with `python3 mgwctl.py --insecure status d8716f307bd841bd9730845337c8e7fa`.
