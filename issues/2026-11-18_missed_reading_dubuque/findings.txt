@@ -570,3 +570,18 @@ Other Dubuque customers (City of Dubuque, Dubuque Stamping, Water Works) reporte
 - 11/30–12/01: 12 short sessions (about every 1–5 h), the same reconnect churn now seen on 22:41.
 - So the failing behaviour moved with the motes: 21:F0 (1.2.0-4) until 12/01, then 22:41 (1.2.1-3) from 12/03. Two different units with the same symptom makes a hardware fault on one unit unlikely.
   The common factors are the software, the site (Location 1 placement, power, antenna/cable shared between the units?) or the load from 17 motes.
+
+**SMS check, 22:41 (screenshot `~/Downloads/29308.jpg`; phone times are ET):**
+| Sent | Reply |
+|---|---|
+| Wed 12/02 11:01 AM: 4× `GetMessages`, then `getCellInfo` | RSSI 80%, CSQ 26, −61 dBm |
+| Sat 12/05 4:11 PM `getCellInfo` | RSSI 83%, CSQ 25, −62 dBm |
+| **Mon 12/07 6:49 AM `getCellInfo`** | **No reply by 7:45 AM** |
+
+- `getCellInfo` is answered by the concentrator app (`comm.c`), so **the app isn't handling SMS**. The cron-driven `reportRSSI.bash` posts to REST have also stopped.
+  When **both the app and cron are silent**, the most likely state is that **the Linux side is hung, or stuck in a boot/reconnect loop**, not that a single process died.
+- That changes how to read the Telit sessions: an LTE modem sets up its default bearer on attach by itself, so the short RADIUS sessions since 12/06
+  may be the modem re-attaching while the host does nothing. "In session" doesn't show the gateway is alive.
+- The 140 MB/week was measured up to the 12/06 sync, i.e. **while 22:41 was still working**. The heavy usage came before the hang, as with 21:F0.
+- **Remote jobs won't help now.** 22:41 needs an on-site power cycle. Ask the site to note the LED state before cycling (power, cell, mesh),
+  and then pull `logread` / journal from the previous boot right away, before another reboot loses it.
