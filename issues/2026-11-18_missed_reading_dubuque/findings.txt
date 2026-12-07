@@ -725,3 +725,5 @@ Site report: **all remotes solid, none blinking. Gateway Status LED green on arr
 - After boot, the queue runs in order: memory checks 1820084–86, log extracts 1820090–92, then **reboot 1820093**.
 - **12/07 ~20:56 UTC: reboot record 1820093 deleted** (on request, after the site's power cycle). The server's reply wasn't JSON, but re-reading the queue
   confirms it's gone. Still queued: 1820084–86 (memory/log size), 1820090–92 (12/06 00:00–05:59 log extracts).
+- **12/07 20:57–21:12 UTC: no sign of life after the site's power cycle.** `getCellInfo` + `GetMessages` were texted at ~20:56. Over 15 min of polling
+  there were no new `_write` records (last is still 1818470, 12/06 00:01 CT) and the queue was untouched (6 jobs). Not even a power-on record.
