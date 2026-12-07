@@ -727,3 +727,17 @@ Site report: **all remotes solid, none blinking. Gateway Status LED green on arr
   confirms it's gone. Still queued: 1820084–86 (memory/log size), 1820090–92 (12/06 00:00–05:59 log extracts).
 - **12/07 20:57–21:12 UTC: no sign of life after the site's power cycle.** `getCellInfo` + `GetMessages` were texted at ~20:56. Over 15 min of polling
   there were no new `_write` records (last is still 1818470, 12/06 00:01 CT) and the queue was untouched (6 jobs). Not even a power-on record.
+
+## 12/07: 22:41 RSSI history (`rssi_0010ec022241.csv`, 13,667 readings from REST `_write`, 02/18 → 12/06)
+
+| Period | Reporting | Strength | Notes |
+|---|---|---|---|
+| 02/18 – 07/24 | every 15 min, gaps 05/14–28, 05/28–06/11, 06/17–07/01, 07/01–08 | mostly 60%, steps to 74–80% | 0% runs: 03/23 (1.5 h), 03/26 01:00–08:45, **04/18 08:15 – 04/19 03:30 (19 h)** |
+| 07/24 – 11/14 | **nothing** (16 weeks) | — | |
+| 11/07 – 11/19 | every 15 min to 11/15, then 4/day | **exactly 100% on all 798 readings** | flat 100 looks like a stuck or placeholder value, not a measurement |
+| 11/19 – 12/01 | nothing | — | unit powered off (see 12/02 notes) |
+| 12/01 – 12/06 00:00 CT | 4/day (00/06/12/18) | 77–87% | **0% at 12/03 12:00 CT**, after the unrequested 03:32 boot and during the noon–2 PM Telit reconnect churn |
+| after 12/06 00:00 CT | nothing | — | hung, then silent after the 12/07 on-site power cycle |
+
+- Signal isn't the problem: at the site it's 77–87% (≈ −61 to −63 dBm), better than the 60% it mostly showed Feb–Jul.
+- The only 0% reading since the move coincides with the 12/03 reconnect storm.
