@@ -693,3 +693,19 @@ the same network ID, with motes joining whichever they hear. If so, the 17 shoul
 concentrator **1.2.1-4** (built **Wed Dec 2 22:24:59 2026**), diagnostic-app 1.1.0-r14, remote-command 1.0.4-b1, rssi_fix not installed. Up 4 d 2 h.
 - Newer than 22:41's 1.2.1-3 (built 11/25), which hung on 12/06.
 - The RPM description's release notes stop at 1.2.0-4. There's no entry for 1.2.1-3 or 1.2.1-4, so what changed is still unknown.
+
+## 12/07: bench unit e3:35 rolled back to 1.2.0-4: installs fine, but every ACS POST fails
+
+Rolled back on the serial console: `dnf downgrade -y concentrator-1.2.0-4` (from oe-packages-dev, which still has every build 1.0.4-r51 → 1.2.1-4), then reboot.
+Checked 15:24 (unit time):
+- **Package:** concentrator 1.2.0-4, built Jul 9 2026, installed Dec 7 15:12:15. App log reports **V 1.01.08**.
+- **Process:** `/usr/bin/Concentrator` pid 330 under `supervise concentrator`. `svstat` up 360 s, started 15:18:23, ~1 min after boot. No restart since.
+- **Dust manager:** OK. `GET_NETWORK_INFO` (cmd 64) answered every ~30 s. Mote `00:17:0D:00:00:68:49:22` joined and sent a power-up.
+- **ACS:** the GET for messages works (`HTTP/1.0 200 OK`). **All 7 POSTs fail** (3× `concentrator_powerup`, 3× mote `powerup`, 1 more `concentrator_powerup`):
+  `TCP Connected` → POST → ~11 s → `Sock Recv ERROR` → `Error 51`. Server is bamprodtest.airgas-rd.com.
+- **ppp0 MTU is 1500.** 1.2.1 sets 1420 at startup and on reconnect; 1.2.0-4 doesn't.
+
+Small GET works and larger TLS POSTs time out. That's the MTU signature. It matches the socket-errors chain (`../2026-10-19_socket-errors/`):
+`Sock Recv ERROR` → `Error 51` → … → `Too many failed sockets` → `SW Reseting Type=10` → app restart.
+**So on this unit 1.2.0-4 doesn't deliver data, and it will likely restart the app itself once failed sockets pile up.** Rolling 22:41 back to 1.2.0-4 would
+bring back the MTU problem. Test: `ip link set ppp0 mtu 1420` (temporary, lost on reconnect) and see whether POSTs succeed.
