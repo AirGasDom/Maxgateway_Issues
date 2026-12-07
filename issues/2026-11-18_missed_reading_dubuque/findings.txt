@@ -709,3 +709,8 @@ Small GET works and larger TLS POSTs time out. That's the MTU signature. It matc
 `Sock Recv ERROR` → `Error 51` → … → `Too many failed sockets` → `SW Reseting Type=10` → app restart.
 **So on this unit 1.2.0-4 doesn't deliver data, and it will likely restart the app itself once failed sockets pile up.** Rolling 22:41 back to 1.2.0-4 would
 bring back the MTU problem. Test: `ip link set ppp0 mtu 1420` (temporary, lost on reconnect) and see whether POSTs succeed.
+
+**MTU test (12/07 15:25:22 UTC):** `ip link set ppp0 mtu 1420` on e3:35, no app restart (same pid 330).
+The first POST afterwards, mote `68:49:22` `powerup` at 15:26:34, got **`HTTP/1.0 200 OK`**. Before the change, POSTs were 0 of 7 at MTU 1500.
+**Confirmed: the POST failures on 1.2.0-4 are the MTU problem, and 1.2.1's MTU 1420 fix is needed.** The manual setting is lost when ppp0 reconnects.
+So a rollback for 22:41 should be to a 1.2.1 build that predates the restart-after-reboot change, not to 1.2.0-4.
