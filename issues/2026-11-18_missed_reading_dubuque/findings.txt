@@ -585,3 +585,32 @@ Other Dubuque customers (City of Dubuque, Dubuque Stamping, Water Works) reporte
 - The 140 MB/week was measured up to the 12/06 sync, i.e. **while 22:41 was still working**. The heavy usage came before the hang, as with 21:F0.
 - **Remote jobs won't help now.** 22:41 needs an on-site power cycle. Ask the site to note the LED state before cycling (power, cell, mesh),
   and then pull `logread` / journal from the previous boot right away, before another reboot loses it.
+
+## Update 12/07: memory / log-size checks queued (testing the log-growth → out-of-memory theory)
+
+Concentrator log: `/var/log/concentrator.log` (`src/main.h:58`), rotated at 1 MB × 10 files (`concentrator.conf:77-78`, `src/log.c:66`), so ≈ 11 MB max.
+On Yocto `/var/log` is usually in RAM (`/var/volatile`). Other log writers may not be capped. Theory: logs (or a leak) fill RAM during the reconnect churn → OOM hang.
+
+| Job | Contents | `22:5B` (baseline) | `22:41` (runs when it is back) |
+|---|---|---|---|
+| A | `uptime`, `free -m`, `df` of /var/volatile, /var/log, /, mounts | `ad204bea…` (rec 1820081) | `6b31b4b0…` (rec 1820084) |
+| B | `du` of /var/log and /var/volatile, top 8; `/var/log/journal` present? | `733ee03e…` (rec 1820082) | `9ed5627f…` (rec 1820085) |
+| C | `dmesg` OOM/panic lines; last 12 lines of previous boot's journal | `7888a282…` (rec 1820083) | `1cf0b11b…` (rec 1820086) |
+
+Collect with `python3 mgwctl.py --insecure status <job id>`. No reboot queued.
+
+**Results from `22:5B` (12/07 07:13 CT, up 5 d 18 h 57 m):**
+- **RAM: 1 GB total, 202 MB used, 730 MB available.** `/var/volatile` (tmpfs) is empty (0%).
+- **`/var/log` is a symlink to `/misc/log` on flash** (`/dev/mmcblk0p2`, 1.7 GB, 13 MB used, 1%). Logs are **not** in RAM. Root fs is 59% used.
+- Biggest logs: `concentrator.log` + `.1`–`.6` ≈ 6.5 MB, `syslog` 2.2 MB. No persistent journal (`/var/log/journal` doesn't exist).
+- `dmesg`: no OOM, "killed process" or panic lines.
+- **Conclusion: log growth can't fill RAM on these units, and the flash log partition is nearly empty. The log-size → OOM theory is unlikely.**
+  Caveat: 22:5B is the healthy unit on 1.2.0-4. 22:41's own job A/B results will show if it differs.
+- **Good news: syslog and concentrator logs are on flash, so they should survive the power cycle** and cover the 12/06 hang.
+
+**Queued to `22:41` to pull the 12/06 logs as soon as it is back (read-only):**
+| Job | Contents | Record |
+|---|---|---|
+| `93ee8b7b…` | syslog line count, `/var/log` listing, which log files contain Dec 6 | 1820090 |
+| `4632b6d6…` | last 30 syslog lines from Dec 6 00:00–05:59 | 1820091 |
+| `edc97006…` | last 30 concentrator.log lines from Dec 6 00:00–05:59 | 1820092 |
