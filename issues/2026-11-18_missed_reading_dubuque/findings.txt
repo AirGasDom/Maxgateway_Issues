@@ -533,3 +533,40 @@ Other Dubuque customers (City of Dubuque, Dubuque Stamping, Water Works) reporte
   and the Dust manager mote list (which motes are joined). Find out which gateway `9D:7A` reports through.
 - Get ACS reading history for 12/06 ~09:30–10:00 to see whether motes stopped mid-schedule or after a reset.
 - Only after logs are captured: reboot / power-cycle and see if the 17 return.
+
+## Update 12/07 (later): 22:41 is the failing gateway, and it is powered and on AT&T
+
+**REST records (read with `mgwctl records`, 12/07 12:37 UTC):**
+| Gateway | Last `_write` record | RSSI | Last boot |
+|---|---|---|---|
+| `22:5B` | Mon 12/07 00:00 CT, still posting every 6 h | 83% (≈ −61 dBm) | ~12/01 12:17 CT |
+| `22:41` | **Sun 12/06 00:01 CT (uptime record), nothing since** | 77–87% (≈ −63 dBm) until then | **12/03 03:32 CT (unrequested)**; our reboot was 12/02 10:28 |
+| `21:F0` | 11/21 00:00 EST | — | — |
+
+- 22:41 missed its 12/06 06:00, 12:00, 18:00 and 12/07 00:00 RSSI posts. The 17 motes stopped ~03:45 CT (if the dashboard is UTC), inside that gap.
+  **So the 17 motes go through 22:41, and `9D:7A` goes through 22:5B.** That also fits 11/18 (21:F0 failing, 9D:7A still reporting).
+- 22:41 read queue is empty, nothing pending.
+- Unrequested ~03:30 boots: 22:41 on 12/03 03:32 CT; 21:F0 on 11/16, 11/18, 11/19 around 03:30. Crontab (21:F0) only runs `networkCheck.bash` and `reportRSSI.bash` hourly.
+  Neither script is in our repos. Possible sources: `networkCheck.bash`, a watchdog, or an ACS `msgId:25` reboot. **Get `networkCheck.bash` off a gateway.**
+
+**Telit, `22:41` (`telit_3281_12_07.txt`).** Note: `telit_2879_12_07.txt` is a byte-identical copy of the 3281 file, **not** 21:F0's record. Re-export 2879.
+- **Data use: 140.3 MB in the last 7 days** (to the 12/06 12:34 UTC sync), 181 MB in 30 days. That's ≈ 20 MB/day, against 11.9 MB/week for 22:5B.
+  **This is the same runaway-usage pattern as `21:F0` (22–45 MB/day), now on 1.2.1-3 with MTU 1420.** So the MTU fix / 1.2.1-3 did not fix it.
+- **Many short cellular sessions, each with a new IP:** 10 between 12/03 18:00 and 20:00 UTC (noon–2 PM CT, after the 03:32 boot), then 12/05 15:25,
+  and after the outage 12/06 13:50, 20:25, 12/07 05:35, 10:10, 10:15, 12:15 (twice). Currently in session since 12/07 12:15:29 UTC.
+- **So 22:41 is powered and its modem keeps attaching to AT&T, but nothing it sends arrives at REST or ACS.** Same as 21:F0 on 11/18
+  ("reading the queue works; posting doesn't"). This corrects the earlier guess that it was off or never came back after a reboot.
+
+**Next steps:**
+- Text `GetMessages` to 22:41 (525-330-0151) and queue read-only jobs: `uptime`, `rpm -q concentrator`, `ip link show ppp0`, `logread | tail -300`, `cat /home/root/scripts/networkCheck.bash`.
+  Whether it picks them up and posts results tells us if the REST path works at all.
+- If nothing comes back: on-site power cycle, then pull logs over the following hours.
+- Re-export Telit for 21:F0 (…2879).
+
+**Telit, `21:F0` (`telit_2879_12_07.txt`, re-exported):**
+- Last session activity **12/01 17:40 UTC (11:40 AM CT)**, the day of the on-site antenna work. No RADIUS updates since, so the "in session" flag is stale.
+  Most likely 21:F0 was powered off or removed on 12/01, and the motes moved to 22:41. **Confirm with the site whether 21:F0 is still installed.**
+- **339 MB in 30 days**, 0 in the last 7 (usage sync is stale, from 11/30).
+- 11/30–12/01: 12 short sessions (about every 1–5 h), the same reconnect churn now seen on 22:41.
+- So the failing behaviour moved with the motes: 21:F0 (1.2.0-4) until 12/01, then 22:41 (1.2.1-3) from 12/03. Two different units with the same symptom makes a hardware fault on one unit unlikely.
+  The common factors are the software, the site (Location 1 placement, power, antenna/cable shared between the units?) or the load from 17 motes.

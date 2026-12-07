@@ -1,0 +1,184 @@
+{
+    "id": "6570be6344856d6ef7ec2f15",
+    "orgId": "5df8ece4b2157c73ba111280",
+    "ownerOrgId": "5df8ece4b2157c73ba111280",
+    "permission": "rw",
+    "configId": "5e1d9009b2157c52d2168329",
+    "configName": "AIRGAS-NA",
+    "configType": "iot-connectivity-na",
+    "configStatuses": [
+        "activated",
+        "deactivated"
+    ],
+    "identity": "ICCID: 89014104273788622879",
+    "iccid": "89014104273788622879",
+    "carrier": "AT&T L3 Data",
+    "terminalId": "B023561F",
+    "imsi": "310410378862287",
+    "imsis": [
+        "310410378862287"
+    ],
+    "imei": "350195684715257",
+    "msisdn": "5776120327",
+    "ratePlan": "Optimus 30304 Data",
+    "ratePlanId": 18625,
+    "status": "activated",
+    "dateActivated": "2025-08-19T16:07:32Z",
+    "dateAdded": "2022-01-31T19:23:52Z",
+    "dateModified": "2025-08-19T16:07:41Z",
+    "custom1": "E Dubuque Nitrogen Fertilizers",
+    "custom2": "Future Use",
+    "custom3": "Max Mac 00:10:ec:02:21:f0",
+    "apn": "30304.mcs",
+    "inSession": true,
+    "session": {
+        "dataMO": 49879,
+        "dataMT": 65289,
+        "dateStart": "2026-12-01T17:40:43Z",
+        "ipAddress": "10.103.85.79"
+    },
+    "radiusSessions": {
+        "6B4D4E040D0EDD1F": {
+            "dateStart": "2026-11-30T06:10:19Z",
+            "dateUpdated": "2026-11-30T06:10:19Z",
+            "ipAddress": "10.100.37.17"
+        },
+        "6B4D4E04120E6AB8": {
+            "dateStart": "2026-11-30T23:00:26Z",
+            "dateUpdated": "2026-11-30T23:00:26Z",
+            "ipAddress": "10.105.253.179"
+        },
+        "6B4D4E0417507C44": {
+            "dateStart": "2026-12-01T08:45:22Z",
+            "dateUpdated": "2026-12-01T08:45:22Z",
+            "ipAddress": "10.100.69.182"
+        },
+        "6B4D4E04191971FD": {
+            "dateStart": "2026-11-30T16:55:17Z",
+            "dateUpdated": "2026-11-30T16:55:17Z",
+            "ipAddress": "10.102.78.236"
+        },
+        "6B4D4E041ACF9D67": {
+            "dateStart": "2026-11-30T15:20:27Z",
+            "dateUpdated": "2026-11-30T15:20:27Z",
+            "ipAddress": "10.105.36.214"
+        },
+        "6B4D4E041CB5CA21": {
+            "dateStart": "2026-12-01T07:25:14Z",
+            "dateUpdated": "2026-12-01T07:25:14Z",
+            "ipAddress": "10.102.117.133"
+        },
+        "6B4D4E0421903D99": {
+            "dateStart": "2026-11-30T05:05:29Z",
+            "dateUpdated": "2026-11-30T05:05:29Z",
+            "ipAddress": "10.101.94.162"
+        },
+        "6B4D4E04247C4018": {
+            "dateStart": "2026-12-01T17:40:43Z",
+            "dateUpdated": "2026-12-01T17:40:43Z",
+            "dateEnd": "2026-12-01T17:40:45Z",
+            "ipAddress": "10.103.85.79",
+            "terminateCause": "User Request"
+        },
+        "6B4D4E0428D2B551": {
+            "dateStart": "2026-12-01T17:40:29Z",
+            "dateUpdated": "2026-12-01T17:40:36Z",
+            "dateEnd": "2026-12-01T17:40:36Z",
+            "ipAddress": "10.105.44.65",
+            "terminateCause": "User Request"
+        },
+        "6B4D4E042B44A3DD": {
+            "dateStart": "2026-11-30T11:55:19Z",
+            "dateUpdated": "2026-11-30T11:55:19Z",
+            "ipAddress": "10.102.104.81"
+        },
+        "6B4D4E045044DFA2": {
+            "dateStart": "2026-11-30T12:25:18Z",
+            "dateUpdated": "2026-11-30T12:25:18Z",
+            "ipAddress": "10.103.124.233"
+        },
+        "6B4D4E04560FA18C": {
+            "dateStart": "2026-12-01T05:45:14Z",
+            "dateUpdated": "2026-12-01T05:45:14Z",
+            "ipAddress": "10.100.81.27"
+        },
+        "6B4D4E0458275E3B": {
+            "dateStart": "2026-11-30T09:35:19Z",
+            "dateUpdated": "2026-11-30T09:35:19Z",
+            "ipAddress": "10.102.56.165"
+        },
+        "6B4D4E045C4CBEF0": {
+            "dateStart": "2026-12-01T04:45:24Z",
+            "dateUpdated": "2026-12-01T04:45:24Z",
+            "ipAddress": "10.105.239.203"
+        }
+    },
+    "sgsnMccMnc": "311480",
+    "sgsnCountry": "United States",
+    "sgsnNetwork": "Verizon Wireless",
+    "radioAccessTech": "EUTRAN",
+    "locLat": 42.096044,
+    "locLng": -89.769608,
+    "locAddress": {
+        "street": "Chambers Road",
+        "city": "Carroll County",
+        "state": "Illinois",
+        "zipCode": "61046",
+        "country": "US"
+    },
+    "locFixType": "network",
+    "locGeohash": "dp2pmprg0x2e",
+    "customer": "AIRGAS",
+    "hasDataUsage": true,
+    "cdp": {
+        "deviceType": "SIM-4FF",
+        "contractId": 64754,
+        "networkId": 607,
+        "networkCode": "AT:L3:DAT",
+        "id1": "5776120327",
+        "serial1": "89014104273788622879",
+        "serial2": "310410378862287",
+        "ratePlanCode": "ATOPL3DA",
+        "regStatus": "Activated",
+        "regStatusChangedAt": "2025-08-19T16:07:32",
+        "created": "2022-01-31T19:23:52",
+        "updated": "2025-08-19T16:07:41"
+    },
+    "usageData": {
+        "last1": 0,
+        "last7": 0,
+        "last30": 339.44569969177
+    },
+    "usageSms": {
+        "last1": 0,
+        "last7": 0,
+        "last30": 0
+    },
+    "usageVoice": {
+        "last1": 0,
+        "last7": 0,
+        "last30": 0
+    },
+    "usageSessionCount": {
+        "last1": 0,
+        "last7": 0,
+        "last30": 0
+    },
+    "usageSessionZero": {
+        "last1": 0,
+        "last7": 0,
+        "last30": 0
+    },
+    "tags": [
+        "12142023_activation"
+    ],
+    "lastSync": {
+        "general": "2026-12-06T12:34:53.316Z",
+        "session": "2026-12-01T17:40:43Z",
+        "location": "2026-12-01T17:40:59.087Z",
+        "dataUsage": "2026-11-30T10:44:01.555Z"
+    },
+    "createdOn": "2023-12-06T18:33:07.431Z",
+    "updatedBy": "erik.arndt@airgas.com",
+    "updatedOn": "2026-02-18T15:22:06.415Z"
+}
