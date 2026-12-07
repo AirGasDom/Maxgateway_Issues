@@ -1,3 +1,4 @@
+add 7A to NOX
 # E Dubuque Nitrogen Fertilizer: gateways connect, then drop offline (missed readings)
 
 **Ticket:** 2671
@@ -686,9 +687,9 @@ against when each gateway's REST `_write` records stopped and resumed. **Confirm
 the same network ID, with motes joining whichever they hear. If so, the 17 should fail over to 22:5B when 22:41 dies, and they don't. That suggests
 22:5B is on a different network ID, or out of range of the 17. The Dust manager config on both units (`get config` / network ID) would settle it.
 
-## 12/07: reboot queued for 22:41
+## 12/07: bench unit on serial (ttyUSB0) is on a newer build
 
-`mgwctl reboot` job `d8716f307bd841bd9730845337c8e7fa`, queue record **1820093**. Sits behind the memory/log jobs (rec 1820084–86).
-22:41 isn't polling, so this only runs when it next reads its queue. If the site power-cycles it first, expect this to reboot it again
-seconds after it comes back. Collect the log jobs quickly, or delete rec 1820093 (`mgwctl delete 1820093`) before the power cycle.
-Check with `python3 mgwctl.py --insecure status d8716f307bd841bd9730845337c8e7fa`.
+`CellConcentrator-0010ec01e335` (MAC `00:10:ec:01:e3:35`, not a site unit), read with `tools/gw.py`:
+concentrator **1.2.1-4** (built **Wed Dec 2 22:24:59 2026**), diagnostic-app 1.1.0-r14, remote-command 1.0.4-b1, rssi_fix not installed. Up 4 d 2 h.
+- Newer than 22:41's 1.2.1-3 (built 11/25), which hung on 12/06.
+- The RPM description's release notes stop at 1.2.0-4. There's no entry for 1.2.1-3 or 1.2.1-4, so what changed is still unknown.
