@@ -614,3 +614,25 @@ Collect with `python3 mgwctl.py --insecure status <job id>`. No reboot queued.
 | `93ee8b7b…` | syslog line count, `/var/log` listing, which log files contain Dec 6 | 1820090 |
 | `4632b6d6…` | last 30 syslog lines from Dec 6 00:00–05:59 | 1820091 |
 | `edc97006…` | last 30 concentrator.log lines from Dec 6 00:00–05:59 | 1820092 |
+
+## Update 12/07: software versions compared across the three site gateways
+
+| Gateway | Concentrator | diagnostic-app | remote-command | Source |
+|---|---|---|---|---|
+| `22:41` (SB6/Lab) | **1.2.1-3** (built 11/25 13:46) | 1.1.0-r14 | 1.0.4-b1 | Our verification after the 12/02 upgrade (rec 1817819/1817821) |
+| `22:5B` (Inlet #1) | **1.2.0-4** | 1.1.0-r14 | 1.0.4-b1 | REST results: 1.1.7-r19 (rec 1806388) → package update (1806391/2) → 1.2.0-4 (1806394), mid-Nov. No package changes since. Not re-checked live |
+| `21:F0` | 1.2.0-4 | 1.1.0-r14 | 1.0.4-b1 | Rec 1810013, ~11/17 |
+
+`22:5B` doesn't answer the `getCellInfo` SMS (tested 12/07). That's expected: `getCellInfo` was added on 11/25 (`95e6ac5`) and only 1.2.1-3 has it.
+
+| Gateway | Version | Motes carried | Outcome |
+|---|---|---|---|
+| `21:F0` | 1.2.0-4 | most (until 12/01) | **Failed** (reconnect churn, 339 MB/30 d, silent since 12/01) |
+| `22:41` | 1.2.1-3 | 17 | **Failed** (140 MB/7 d, hung 12/06) |
+| `22:5B` | 1.2.0-4 | 1 (`9D:7A`) | Fine (≈ 2 MB/day, posting normally) |
+
+**The software version doesn't explain which unit fails.** 21:F0 and 22:5B ran the same build with opposite outcomes, and 22:41 failed on the newer build.
+What the two failed units share is **carrying almost all the motes, probably from the same location**. Leads: per-mote load (traffic, queueing, memory per reading)
+or that location's power and antenna/cable. Confirm with the site whether 22:41 took 21:F0's place, antenna, cable and power.
+
+LED codes (from Dom): **flashing blue = no modem connection; flashing green = no sensor/Dust connection.** Ask the site for 22:41's LED state before the power cycle.
