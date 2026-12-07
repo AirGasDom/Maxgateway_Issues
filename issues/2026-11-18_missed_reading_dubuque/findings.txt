@@ -780,3 +780,6 @@ Site report: **all remotes solid, none blinking. Gateway Status LED green on arr
   weren't due to arrive until **12/07 00:02**, so "missed its 12/06 06:00 post" is wrong. All we know is that 22:41 stopped working sometime between
   12/06 00:02 and 12/07 00:02. If it was still logging when it hung, those lines are in `/home/root/logs/log.txt` and will upload at the first 00:02 after it recovers.
   The last line before the gap will then show when it hung.
+- **12/07: queued for 22:41** (it's still offline, so these run when it reads its queue, after 1820084–86 and 1820090–92):
+  `bea18708…` (rec **1820098**): listing of /home/root/logs and logs/archived, sizes, then `tar czf /home/root/logs_2241.tgz` of the whole logs dir (current log.txt included).
+  `3ebc2d33…` (rec **1820099**): `mgwctl get` of that tarball to `logs/logs_2241.tgz`. Collect with `mgwctl --insecure status <job>` / `fetch 3ebc2d33db6e4609b7c9d743f628fe41`.
