@@ -741,3 +741,19 @@ Site report: **all remotes solid, none blinking. Gateway Status LED green on arr
 
 - Signal isn't the problem: at the site it's 77–87% (≈ −61 to −63 dBm), better than the 60% it mostly showed Feb–Jul.
 - The only 0% reading since the move coincides with the 12/03 reconnect storm.
+
+## 12/07: RSSI report, all three East Dubuque gateways (`rssi_east_dubuque_all.csv`, 28,420 readings, CST)
+
+| Gateway | Readings | Range | Typical | 0% readings |
+|---|---|---|---|---|
+| 21:F0 (replacement) | 1,051 | 11/03 – 11/20 23:00 | 80% | **198**: 11/08 21:30–11/09 00:00; **11/10 22:45 – 11/12 01:00 (26 h)**; **11/12 23:00 – 11/13 14:45 (16 h)**; 23:00–05:00 nightly on 11/15–19 |
+| 22:41 (SB6/Lab) | 13,667 | 02/18 – 12/06 00:00 | 60% Feb–Jul; flat 100% 11/07–19 (suspect); 77–87% since 12/01 | 1 since Sept (12/03 12:00) |
+| 22:5B (Inlet #1) | 13,702 | 08/21/25 – 12/07 00:00 | 60% to Aug; 80–83% since 11/03 | **0 since Sept** |
+
+- **22:5B has the steadiest signal at the site.** 21:F0 is the only one with long 0% runs, all 11/08–11/19 and mostly overnight. They start just before
+  its heavy data use (11/12) and the 11/17 mote drop.
+- **New: the three 09/30 motes were on 22:5B.** 22:5B's last records before its month-long gap were RSSI 80 at 09/30 15:15 and
+  **`Powered_on` 09/30 15:25:27 (-06)**. Then nothing until 11/03 10:45. `9C:3E`, `9C:4B`, `9D:F3` last reported **09/30 3:27 PM**, 2 minutes after that boot.
+  So 22:5B rebooted, went silent for 5 weeks, and when it came back on 11/03 only `9D:7A` reported through it again. The three never rejoined.
+  This also supports reading the dashboard times as **local CT (the gateways' -06 clock)**, not UTC.
+  → Check 22:5B's Dust manager mote list for 9C:3E / 9C:4B / 9D:F3. They may have been removed or blacklisted, or they're out of range of 22:5B.
