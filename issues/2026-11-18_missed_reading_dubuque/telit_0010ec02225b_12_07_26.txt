@@ -1,0 +1,121 @@
+  "id": "6570be6344856d6ef7ec2ef4",
+    "orgId": "5df8ece4b2157c73ba111280",
+    "ownerOrgId": "5df8ece4b2157c73ba111280",
+    "permission": "rw",
+    "configId": "5e1d9009b2157c52d2168329",
+    "configName": "AIRGAS-NA",
+    "configType": "iot-connectivity-na",
+    "configStatuses": [
+        "activated",
+        "deactivated"
+    ],
+    "identity": "ICCID: 89014104273788623000",
+    "iccid": "89014104273788623000",
+    "carrier": "AT&T L3 Data",
+    "terminalId": "B023562B",
+    "imsi": "310410378862300",
+    "imsis": [
+        "310410378862300"
+    ],
+    "imei": "350195684715406",
+    "msisdn": "5445235894",
+    "ratePlan": "Optimus 30304 Data",
+    "ratePlanId": 18625,
+    "status": "activated",
+    "dateActivated": "2025-08-19T16:07:50Z",
+    "dateAdded": "2022-01-31T19:23:57Z",
+    "dateModified": "2025-08-19T16:08:02Z",
+    "estimatedMonthData": 16.537986755371,
+    "usageMonthData": 11.852252006531,
+    "custom1": "E Dubuque Nitrogen Fertilizers",
+    "custom2": "Location - Inlet #1",
+    "custom3": "Max Mac 00:10:ec:02:22:5b",
+    "apn": "30304.mcs",
+    "inSession": true,
+    "session": {
+        "dataMO": 7054396,
+        "dataMT": 10286940,
+        "dateStart": "2026-12-01T18:16:55Z",
+        "ipAddress": "10.105.73.132"
+    },
+    "radiusSessions": {
+        "6B4D4E04575C434E": {
+            "dataMO": 7054396,
+            "dataMT": 10286940,
+            "dateStart": "2026-12-01T18:16:55Z",
+            "dateUpdated": "2026-12-07T11:16:54Z",
+            "ipAddress": "10.105.73.132"
+        }
+    },
+    "ggsnMccMnc": "310410",
+    "ggsnCountry": "United States",
+    "ggsnNetwork": "AT&T Wireless Inc.",
+    "sgsnMccMnc": "310410",
+    "sgsnCountry": "United States",
+    "sgsnNetwork": "AT&T Wireless Inc.",
+    "radioAccessTech": "EUTRAN",
+    "locLat": 32.841168,
+    "locLng": -117.281443,
+    "locAddress": {
+        "streetNumber": "321",
+        "street": "Coast Boulevard",
+        "city": "San Diego",
+        "state": "California",
+        "zipCode": "92037",
+        "country": "US"
+    },
+    "locFixType": "network",
+    "locGeohash": "9mudg4w38m3t",
+    "customer": "AIRGAS",
+    "hasDataUsage": true,
+    "cdp": {
+        "deviceType": "SIM-4FF",
+        "contractId": 64754,
+        "networkId": 607,
+        "networkCode": "AT:L3:DAT",
+        "id1": "5445235894",
+        "serial1": "89014104273788623000",
+        "serial2": "310410378862300",
+        "ratePlanCode": "ATOPL3DA",
+        "regStatus": "Activated",
+        "regStatusChangedAt": "2025-08-19T16:07:50",
+        "created": "2022-01-31T19:23:57",
+        "updated": "2025-08-19T16:08:02"
+    },
+    "usageData": {
+        "last1": 0,
+        "last7": 11.852252006531,
+        "last30": 62.210896492004
+    },
+    "usageSms": {
+        "last1": 0,
+        "last7": 0,
+        "last30": 0
+    },
+    "usageVoice": {
+        "last1": 0,
+        "last7": 0,
+        "last30": 0
+    },
+    "usageSessionCount": {
+        "last1": 0,
+        "last7": 0,
+        "last30": 0
+    },
+    "usageSessionZero": {
+        "last1": 0,
+        "last7": 0,
+        "last30": 0
+    },
+    "lastSync": {
+        "general": "2026-12-06T12:34:53.331Z",
+        "session": "2026-12-07T11:16:54Z",
+        "location": "2026-12-07T11:17:10.683Z",
+        "dataUsage": "2026-12-06T12:34:40.229Z"
+    },
+    "createdOn": "2023-12-06T18:33:07.43Z",
+    "updatedBy": "erik.arndt@airgas.com",
+    "updatedOn": "2026-02-18T15:21:12.867Z"
+}
+Company logo
+©2026 Telit IoT

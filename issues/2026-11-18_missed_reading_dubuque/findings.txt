@@ -497,3 +497,39 @@ the change to 6-hour readings, and the 19 Nov – 1 Dec gap.
   with a phone during a drop, and record the drop times.
 - In any case, check in the gateway's Dust manager whether the three 09/30 motes (`9C:3E`, `9C:4B`, `9D:F3`) are joined at all.
   If they are not, check them on site: battery, placement, and whether there is a path to the repeater.
+
+## Update 12/07: site stopped reporting again on 12/06
+
+Sources: `Dashboard_12-07-2026.csv` (ACS export, 12/07 ~07:09) and `telit_0010ec02225b_12_07_26.txt` (Telit detail for `22:5B`, Inlet #1, only; nothing new for `21:F0` or `22:41`).
+
+**ACS:**
+| Group | Motes | Last reading (dashboard time, probably UTC) |
+|---|---|---|
+| Stopped 12/06 | 17 | **12/06 9:45–9:50 AM**, all within 5 minutes (≈ 3:45 AM CT if UTC) |
+| Silent since 09/30 | 3 (`9C:3E`, `9C:4B`, `9D:F3`) | 09/30 3:27 PM, unchanged |
+| Still reporting | **1, `9D:7A`** (E02NI95E15A3186) | **12/07 5:50 AM**, NoAlarm, 981 psig |
+
+Other Dubuque customers (City of Dubuque, Dubuque Stamping, Water Works) reported normally on 12/07, so it's limited to this site again.
+
+**Telit, `22:5B`:**
+- Still **in session**: same session since **12/01 18:16 UTC** (started around the antenna work), RADIUS last updated **12/07 11:16 UTC**, 21 h after the motes stopped. The cellular link didn't drop.
+- Session totals so far: 7.05 MB up, 10.29 MB down (≈ 3 MB/day over 5.7 days, a normal rate, not the 30–45 MB/day `21:F0` pattern).
+- `usageData.last1 = 0`, but the usage sync is from 12/06 12:34 UTC, so that figure is stale and doesn't tell us whether it is sending now.
+- Location fields (San Diego) are AT&T's network geolocation, not the site. Ignore.
+
+**Findings:**
+1. **Same signature as 11/17–11/18:** the bulk of the motes stop within minutes of each other while `9D:7A` keeps getting through.
+   On 11/18 `9D:7A` reported hours after the others stopped; now it is reporting ~20 h after. So **some gateway still has a working path to ACS**.
+   This points away from cellular coverage/antenna and towards the mesh side or the concentrator app (motes dropped from the Dust network or app stops forwarding most of them).
+2. **The antenna fix didn't hold.** Readings ran 12/02 5:52 AM → 12/06 9:45 AM (4 d 4 h). The predicted 6-day drop (12/05 ~9 PM) didn't happen on schedule:
+   11/29 9:26 PM → 12/06 9:45 AM is 6 d 12 h. With the site reset on 12/01–12/02, the interval doesn't support a fixed 6-day period.
+   Restart-relative timing (≈ 4 days after 22:41's reboot/upgrade on 12/02) is worth tracking instead.
+3. **Unknown which gateway carries the motes.** `22:5B` (still on 1.2.0-4, presumably) and `22:41` (upgraded 12/02 to 1.2.1-3, MTU 1420) are both candidates.
+   If 22:41 was carrying them, the 1.2.1-3 build did not fix the outage.
+
+**Next steps:**
+- Pull Telit again for `22:5B` and also for `22:41` / `21:F0`; compare `session.dataMO`/`dataMT` to the figures above. Growth means the gateway is still sending (consistent with `9D:7A`).
+- Text `GetMessages` to both active gateways and queue (no reboot yet): `rpm -q concentrator`, `uptime`, `ps | grep -i concentrator`, `logread | tail -500`,
+  and the Dust manager mote list (which motes are joined). Find out which gateway `9D:7A` reports through.
+- Get ACS reading history for 12/06 ~09:30–10:00 to see whether motes stopped mid-schedule or after a reset.
+- Only after logs are captured: reboot / power-cycle and see if the 17 return.
