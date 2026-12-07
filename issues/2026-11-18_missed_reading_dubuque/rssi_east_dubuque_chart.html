@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>East Dubuque gateways: daily signal strength</title>
+<style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--text-primary:#191919;--text-secondary:#666666;--grid:#e6e6e6;--axis:#bdbdbd;--mark:#8a8a8a;
+ --series-1:#257de0;--series-2:#f47230;--series-3:#00b894;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#191919;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#2e2e2e;--axis:#4a4a4a;--mark:#7a7a7a;
+ --series-1:#338ced;--series-2:#e76624;--series-3:#00a888;}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#2e2e2e;--axis:#4a4a4a;--mark:#7a7a7a;
+ --series-1:#338ced;--series-2:#e76624;--series-3:#00a888;}
+html,body{margin:0;background:var(--surface-1)}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:1000px;margin:0 auto;padding:24px}
+h1{font-size:20px;margin:0 0 4px}
+.sub{color:var(--text-secondary);margin:0 0 16px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 8px;color:var(--text-primary)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+.chart{position:relative}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.tick text,.lbl{fill:var(--text-secondary);font-size:12px}
+.tip{position:absolute;pointer-events:none;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--axis);border-radius:6px;padding:8px 10px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,.15);display:none;white-space:nowrap}
+.tip b{display:block;margin-bottom:4px}
+.tip .row{display:flex;align-items:center;gap:6px}
+.tip i{width:10px;height:3px;border-radius:2px;display:inline-block}
+.notes{color:var(--text-secondary);font-size:13px;margin-top:12px}
+.notes li{margin:2px 0}
+details{margin-top:16px}
+summary{cursor:pointer;color:var(--text-primary)}
+table{border-collapse:collapse;margin-top:8px;font-size:12px}
+th,td{padding:3px 10px;text-align:right;border-bottom:1px solid var(--grid)}
+th:first-child,td:first-child{text-align:left}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<h1>East Dubuque MaxGateways: daily mean cellular signal strength</h1>
+<p class="sub">Daily mean of the RSSI % each gateway posts to REST (every 15 min, later every 6 h). Days in CST. Source: <code>rssi_east_dubuque_all.csv</code>, read 12/07/2026.</p>
+<div class="legend" id="legend"></div>
+<div class="chart" id="chart"><div class="tip" id="tip"></div></div>
+<ul class="notes">
+<li><b>21:F0</b>: drops to 0% on 11/11 and 11/18 (long overnight 0% runs, 11/08–11/19). Silent after 11/20.</li>
+<li><b>22:41</b>: flat 100% 11/07–11/19 looks like a stuck value, not a measurement. Powered off 11/19–12/01; last report 12/06 00:00.</li>
+<li><b>22:5B</b>: steady 74–83% throughout; the gateway that kept working through both outages.</li>
+<li>Gaps in a line mean the gateway posted nothing that day.</li>
+</ul>
+<details><summary>Table view</summary><div id="table"></div></details>
+</div>
+<script>
+const DATA={"21:F0": [["2026-11-03", 79], ["2026-11-04", 76], ["2026-11-05", 80], ["2026-11-06", 80], ["2026-11-07", 80], ["2026-11-08", 72], ["2026-11-09", 76], ["2026-11-10", 73], ["2026-11-11", 0], ["2026-11-12", 70], ["2026-11-13", 30], ["2026-11-14", 80], ["2026-11-15", 60], ["2026-11-16", 40], ["2026-11-17", 58], ["2026-11-18", 0], ["2026-11-19", 60], ["2026-11-20", 80]], "22:5B": [["2026-11-03", 80], ["2026-11-04", 80], ["2026-11-05", 80], ["2026-11-06", 80], ["2026-11-07", 80], ["2026-11-08", 80], ["2026-11-09", 80], ["2026-11-10", 80], ["2026-11-11", 80], ["2026-11-12", 80], ["2026-11-13", 80], ["2026-11-14", 81], ["2026-11-15", 80], ["2026-11-16", 80], ["2026-11-17", 80], ["2026-11-18", 74], ["2026-11-19", 80], ["2026-12-01", 80], ["2026-12-02", 80], ["2026-12-03", 80], ["2026-12-04", 83], ["2026-12-05", 83], ["2026-12-06", 83], ["2026-12-07", 83]], "22:41": [["2026-11-07", 100], ["2026-11-08", 100], ["2026-11-09", 100], ["2026-11-10", 100], ["2026-11-11", 100], ["2026-11-12", 100], ["2026-11-13", 100], ["2026-11-14", 100], ["2026-11-15", 100], ["2026-11-16", 100], ["2026-11-17", 100], ["2026-11-18", 100], ["2026-11-19", 100], ["2026-12-01", 80], ["2026-12-02", 80], ["2026-12-03", 60], ["2026-12-04", 80], ["2026-12-05", 82], ["2026-12-06", 80]]};
+const SERIES=[["21:F0","21:F0 (replacement)","--series-1"],["22:41","22:41 (SB6/Lab)","--series-2"],["22:5B","22:5B (Inlet #1)","--series-3"]];
+const EVENTS=[["2026-11-17","17 motes drop"],["2026-12-01","Antenna work"],["2026-12-06","17 motes drop"]];
+const css=n=>getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(n).trim();
+const day=s=>Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10));
+const DAY=864e5, fmt=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+const allDays=[...new Set(Object.values(DATA).flat().map(d=>d[0]))].sort();
+const x0=day(allDays[0]), x1=day(allDays[allDays.length-1]);
+const W=960,H=400,m={l:44,r:120,t:28,b:36}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+const X=t=>m.l+(t-x0)/(x1-x0)*iw, Y=v=>m.t+ih-(v/100)*ih;
+const NS='http://www.w3.org/2000/svg';
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+function draw(){
+ const host=document.getElementById('chart'); host.querySelector('svg')?.remove();
+ const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Line chart of daily mean signal strength for three gateways'});
+ host.insertBefore(svg,host.firstChild);
+ for(const v of [0,20,40,60,80,100]){el('line',{x1:m.l,x2:m.l+iw,y1:Y(v),y2:Y(v),stroke:css(v?'--grid':'--axis'),'stroke-width':1},svg);
+  const t=el('text',{x:m.l-8,y:Y(v)+4,'text-anchor':'end',class:'lbl'},svg);t.textContent=v+'%';}
+ for(let t=x0;t<=x1;t+=7*DAY){const tx=el('text',{x:X(t),y:H-12,'text-anchor':'middle',class:'lbl'},svg);tx.textContent=fmt(t);}
+ for(const [d,l] of EVENTS){const x=X(day(d));el('line',{x1:x,x2:x,y1:m.t,y2:m.t+ih,stroke:css('--mark'),'stroke-width':1,'stroke-dasharray':'3 3'},svg);
+  const t=el('text',{x:x+4,y:m.t-8,class:'lbl'},svg);t.textContent=l;}
+ for(const [k,label,c] of SERIES){
+  const pts=DATA[k]; let d='',prev=null;
+  for(const [s,v] of pts){const t=day(s);d+=(prev!==null&&t-prev<=DAY?'L':'M')+X(t).toFixed(1)+' '+Y(v).toFixed(1);prev=t;}
+  el('path',{d,fill:'none',stroke:css(c),'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
+  for(let i=0;i<pts.length;i++){const t=day(pts[i][0]);const iso=(i===0||t-day(pts[i-1][0])>DAY)&&(i===pts.length-1||day(pts[i+1][0])-t>DAY);
+   if(iso)el('circle',{cx:X(t),cy:Y(pts[i][1]),r:4,fill:css(c),stroke:css('--surface-1'),'stroke-width':2},svg);}
+  const last=pts[pts.length-1];const lt=el('text',{x:X(day(last[0]))+8,y:Y(last[1])+4,class:'lbl',style:'fill:'+css('--text-primary')},svg);
+  lt.textContent=k+' '+last[1]+'%';
+ }
+ // de-collide end labels
+ const labels=[...svg.querySelectorAll('text')].filter(t=>/%$/.test(t.textContent)&&/^2[12]:/.test(t.textContent)).sort((a,b)=>a.getAttribute('y')-b.getAttribute('y'));
+ for(let i=1;i<labels.length;i++){const p=+labels[i-1].getAttribute('y'),y=+labels[i].getAttribute('y');if(y-p<14)labels[i].setAttribute('y',p+14);}
+ const cross=el('line',{y1:m.t,y2:m.t+ih,stroke:css('--axis'),'stroke-width':1,visibility:'hidden'},svg);
+ const dots=SERIES.map(([k,,c])=>el('circle',{r:5,fill:css(c),stroke:css('--surface-1'),'stroke-width':2,visibility:'hidden'},svg));
+ const hit=el('rect',{x:m.l,y:m.t,width:iw,height:ih,fill:'transparent'},svg);
+ const tip=document.getElementById('tip');
+ hit.addEventListener('pointermove',e=>{
+  const r=svg.getBoundingClientRect(), px=(e.clientX-r.left)*W/r.width;
+  const t=x0+Math.round(((px-m.l)/iw*(x1-x0))/DAY)*DAY, s=new Date(t).toISOString().slice(0,10), x=X(t);
+  cross.setAttribute('x1',x);cross.setAttribute('x2',x);cross.setAttribute('visibility','visible');
+  let html='<b>'+fmt(t)+'</b>';
+  SERIES.forEach(([k,label,c],i)=>{const p=DATA[k].find(d=>d[0]===s);
+   if(p){dots[i].setAttribute('cx',x);dots[i].setAttribute('cy',Y(p[1]));dots[i].setAttribute('visibility','visible');}else dots[i].setAttribute('visibility','hidden');
+   html+='<div class="row"><i style="background:'+css(c)+'"></i>'+label+': '+(p?p[1]+'%':'no data')+'</div>';});
+  const ev=EVENTS.find(v=>v[0]===s); if(ev) html+='<div style="margin-top:4px">'+ev[1]+'</div>';
+  tip.innerHTML=html;tip.style.display='block';
+  const hx=(x/W)*r.width; tip.style.left=(hx>r.width*0.6?hx-tip.offsetWidth-12:hx+12)+'px'; tip.style.top='10px';
+ });
+ hit.addEventListener('pointerleave',()=>{tip.style.display='none';cross.setAttribute('visibility','hidden');dots.forEach(d=>d.setAttribute('visibility','hidden'));});
+ document.getElementById('legend').innerHTML=SERIES.map(([k,l,c])=>'<span><i style="background:'+css(c)+'"></i>'+l+'</span>').join('');
+}
+draw();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+let th='<table><tr><th>Day (CST)</th>'+SERIES.map(s=>'<th>'+s[0]+'</th>').join('')+'</tr>';
+for(const d of allDays) th+='<tr><td>'+d+'</td>'+SERIES.map(([k])=>{const p=DATA[k].find(x=>x[0]===d);return '<td>'+(p?p[1]+'%':'—')+'</td>'}).join('')+'</tr>';
+document.getElementById('table').innerHTML=th+'</table>';
+</script>
+</body>
+</html>
