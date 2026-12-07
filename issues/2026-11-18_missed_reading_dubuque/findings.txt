@@ -636,3 +636,52 @@ What the two failed units share is **carrying almost all the motes, probably fro
 or that location's power and antenna/cable. Confirm with the site whether 22:41 took 21:F0's place, antenna, cable and power.
 
 LED codes (from Dom): **flashing blue = no modem connection; flashing green = no sensor/Dust connection.** Ask the site for 22:41's LED state before the power cycle.
+
+## Mote → gateway mapping (inferred, 12/07)
+
+ACS exports have no gateway column (`CellPhoneNumber` holds the mote MAC), so this is inferred by matching when each mote stopped and resumed
+against when each gateway's REST `_write` records stopped and resumed. **Confirm with the Dust manager mote list on each gateway.**
+
+| Period | `21:F0` (replacement) | `22:41` (SB6/Lab) | `22:5B` (Inlet #1) |
+|---|---|---|---|
+| to 11/19 | the 17 | (up, no motes seen) | `9D:7A` |
+| 11/19 → 12/01 | the 17 (only unit up; drops 11/23 and 11/29 9:26 PM) | off | off |
+| 12/01 → now | off / removed (Telit last activity 12/01 17:40 UTC) | the 17 (back 12/02 05:52; lost 12/06 ~09:45) | `9D:7A` (back 12/02 05:54; still reporting 12/07) |
+
+| # | Mote (`00:17:0D:00:00:…`) | Description | Gateway now | Before 12/01 |
+|---|---|---|---|---|
+| 1 | `74:00:B4` | Right AI Z300 | 22:41 | 21:F0 |
+| 2 | `75:9D:59` | Left AI Z300 | 22:41 | 21:F0 |
+| 3 | `75:9D:25` | Right AR AZ1300SMT | 22:41 | 21:F0 |
+| 4 | `75:9D:86` | Left AR AZ1300SMT | 22:41 | 21:F0 |
+| 5 | `75:9D:E6` | Right AR ICP180LT230 | 22:41 | 21:F0 |
+| 6 | `75:CC:9F` | Left AR ICP180LT230 | 22:41 | 21:F0 |
+| 7 | `75:9C:19` | Right HE UPC300 | 22:41 | 21:F0 |
+| 8 | `75:9C:6C` | Left HE UPC300 | 22:41 | 21:F0 |
+| 9 | `75:9D:BF` | Right HY UHP300 | 22:41 | 21:F0 |
+| 10 | `75:9D:F5` | Left HY UHP300 | 22:41 | 21:F0 |
+| 12 | `75:9C:48` | Other (spare?) | 22:41 | 21:F0 |
+| 14 | `75:9C:5C` | X02NI88C15A2712 | 22:41 | 21:F0 |
+| 15 | `75:9C:89` | X03NI99C15A1348 | 22:41 | 21:F0 |
+| 16 | `75:9D:0D` | X03AR98C80A0002 | 22:41 | 21:F0 |
+| 19 | `75:CB:59` | X05HY59C15A1111 | 22:41 | 21:F0 |
+| 20 | `75:CC:FE` | X02NI99C15A51U0 | 22:41 | 21:F0 |
+| 21 | `75:CF:2F` | X06HY63P15A0001 | 22:41 | 21:F0 |
+| 17 | `75:9D:7A` | E02NI95E15A3186 | **22:5B** | **22:5B** |
+| 11 | `75:9C:3E` | X02NI99C15A1514 | none (silent since 09/30) | unknown |
+| 13 | `75:9C:4B` | E03NI89E15A00C6 | none (silent since 09/30) | unknown |
+| 18 | `75:9D:F3` | X02NI99P15A0083 | none (silent since 09/30) | unknown |
+
+**Evidence:**
+- **`9D:7A` → 22:5B** is the strongest match. 9D:7A's last reading before the gap was **11/19 4:22 PM**; 22:5B's last record was its **11/19 16:13 CT** power-on,
+  then nothing until 12/01. Both came back 12/01–02. 9D:7A kept reporting on 11/18 and 12/06–07, when 21:F0 and then 22:41 were failing and 22:5B was up.
+  (The 9-minute match suggests the dashboard times are **CT, not UTC**, which the earlier notes assumed. Worth confirming.)
+- **The 17 → 21:F0, then 22:41:** from 11/19 to 12/01 21:F0 was the only unit powered, and the 17 kept reporting (until 11/23 and 11/29). After 12/01 21:F0 is gone,
+  and the 17 stop on 12/06 inside 22:41's REST gap (last record 12/06 00:01 CT).
+- The 17 always stop and start together (within 5–9 min), so they share one manager. 9D:7A never moves with them.
+- **The 3 09/30 motes have no gateway.** They haven't rejoined any of the three units, through two gateway swaps. Mesh range/placement, or they're joined to
+  a network ID that no current manager uses. Check the network ID / join key on those motes.
+
+**Open question:** why does one mote sit on 22:5B and the other 17 on 21:F0/22:41? If 22:5B (Inlet #1) is closer to 9D:7A only, the managers may be on
+the same network ID, with motes joining whichever they hear. If so, the 17 should fail over to 22:5B when 22:41 dies, and they don't. That suggests
+22:5B is on a different network ID, or out of range of the 17. The Dust manager config on both units (`get config` / network ID) would settle it.
