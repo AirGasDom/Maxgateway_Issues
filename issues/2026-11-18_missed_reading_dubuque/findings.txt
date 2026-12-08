@@ -804,3 +804,27 @@ The 17 still show their last reading at 12/06 09:45-09:50 AM.
 - **After restart:** `V 1.01.08`, `Changed ppp0 MTU from 1500 to 1420 (verified)`, ACS POSTs `HTTP/1.0 200 OK`.
   Packages: concentrator 1.2.1-3, diagnostic-app 1.1.0-r14, remote-command 1.0.4-b1, rssi_fix not installed: same as 22:41.
 - Note: the 90 s shutdown stall means an app restart is not instant; any watchdog or SMS reset that expects a quick exit may see the app as hung for 1.5 min.
+
+## 12/08: correction, and the source of the ~03:32 reboots (bench e335)
+
+**Correction:** the package is `RSSI_FIX` (capitals). Earlier `rpm -q rssi_fix` results ("not installed") were wrong-name queries.
+e335 has **RSSI_FIX 1.0.3-b0** (newest in repo, installed 12/03) and **remote-command 1.0.4-b1** (newest), both from repo `Selective_Syncing`.
+22:41 likely has them too: it posts RSSI/NetState/uptime records and ran jobs. Re-check with `rpm -q RSSI_FIX`.
+
+**Base-image `/etc/crontab`** (package `airgas-rc-local-1.0.0-r23`, files dated 03/15/2023):
+- `30 3 * * *  /etc/ping_watchdog.sh`: pings 8.8.8.8 up to 5 times, 1 s apart; **if all fail, `reboot`**.
+- `30 2 * * *  /etc/check_uptime.sh`: reboot if uptime > 30 days (the uptime parse is buggy, `[ !-z $UPTIME]`).
+- `*/5 * * * * /etc/modem_watchdog.sh`: power-cycles the Telit modem (GPIO 82, `/etc/reset-modem.sh`) if no `ppp` interface or no `P-t-P:` in ifconfig.
+
+**This explains the reboots at 03:30-03:32 gateway time** (21:F0 11/16, 11/18, 11/19; 22:41 12/03): the 03:30 ping to 8.8.8.8 failed 5 times, so it rebooted.
+A 5-second test is easy to fail on a weak or busy cellular link.
+
+**And the link is busy at that time:** `repo_sync.cron` (diagnostic-app) runs `final_sync_repo.sh Selective_Syncing` at **03:00** daily.
+It deletes the dnf cache, re-downloads repo metadata over cellular (the dev repo took ~1.5 min at 16 kB/s on the bench),
+then installs, removes, upgrades or downgrades packages to match the repo. On a slow link this can still be running at 03:30.
+`Selective_Syncing` holds RSSI_FIX, remote-command, jq, pressuremote-firmware, targeted-repo, update-rest-addr and `updates`.
+It has **no concentrator**, so the sync never changes the concentrator.
+`updates-1.0-1` (not installed on e335) would replace `/etc/crontab`: it drops modem_watchdog, keeps the 03:30 ping reboot and 02:30 uptime check,
+and adds `@reboot /etc/iptables-config.sh`. The nightly sync will try to install it, since it is in the repo but not installed.
+
+**modem_watchdog every 5 min** may also explain the reconnect churn Telit showed (e.g. 22:41 12/03 noon): any moment without ppp/P-t-P triggers a modem power-cycle.
