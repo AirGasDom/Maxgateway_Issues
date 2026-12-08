@@ -838,3 +838,13 @@ and adds `@reboot /etc/iptables-config.sh`. The nightly sync will try to install
 - AT ports: modem has ttyUSB0 (if00, no AT response), ttyUSB1/ttyUSB2 (held by ofonod). No `/dev/concentrator-cellinfo/` on this image.
   QMI over `/dev/cdc-wdm0` works alongside oFono and gives RSRP/RSRQ without touching its ports.
 - SIM: number **15337449804**, ICCID 89014104272535259233, IMSI 310410253525923.
+
+## 12/08: e335 rebooted, modem can't register, modem_watchdog power-cycles it every 5 min
+
+- Found e335 at a login prompt; after login, uptime 0:12. The gateway clock restarts at the same saved time on each boot
+  (log.txt has three `Powered_on Mon Dec 7 15:16:35`), so the clock can't date the reboots.
+- Since boot: oFono `Status = searching`, qmicli `not-registered`, **no ppp0**. First QMI sample: RSRP −140 dBm, the floor value (no cell).
+- **`/etc/modem_watchdog.sh` (cron */5) sees no ppp and runs `/etc/reset-modem.sh` every 5 minutes** (syslog: 15:25, 15:30, each a double power-down/up via GPIO 82).
+  A Cat-M1 search can take longer than 5 minutes, so the watchdog can keep a modem that is searching from ever registering.
+  Same mechanism likely behind the field reconnect churn (Telit sessions every few minutes).
+- Started `/home/root/rssi_sampler.sh`: 120 one-minute samples (oFono Strength + QMI RSSI/RSRQ/RSRP/SNR) → `/home/root/logs/rssi_sampler.csv`.
