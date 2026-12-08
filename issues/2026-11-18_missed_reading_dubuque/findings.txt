@@ -798,3 +798,9 @@ The 17 still show their last reading at 12/06 09:45-09:50 AM.
 - The install did **not** restart the app: `/service/concentrator` still pid 321, up since boot (15:18:06, logged V 1.01.08). ppp0 MTU still 1500.
   The new binary (and its MTU 1420 setting) only takes effect after `svc -t /service/concentrator` or a reboot.
   22:41 got the new binary through its reboots at 12/02 10:28 and 10:32 CT.
+- **App restart (`svc -t /service/concentrator`, gateway clock 15:35:05):** the old 1.2.0-4 process (pid 321, running a deleted binary) logged
+  `SW Reseting... Type=34`, stopped its tasks, logged `Error, Reading response [7]`, then went silent for **90 s** before
+  `Exited main task loop` / `Concentrator Exiting!` at 15:36:35. Supervise restarted it as pid 1665 on the new binary.
+- **After restart:** `V 1.01.08`, `Changed ppp0 MTU from 1500 to 1420 (verified)`, ACS POSTs `HTTP/1.0 200 OK`.
+  Packages: concentrator 1.2.1-3, diagnostic-app 1.1.0-r14, remote-command 1.0.4-b1, rssi_fix not installed: same as 22:41.
+- Note: the 90 s shutdown stall means an app restart is not instant; any watchdog or SMS reset that expects a quick exit may see the app as hung for 1.5 min.
