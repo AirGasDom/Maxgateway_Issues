@@ -783,3 +783,9 @@ Site report: **all remotes solid, none blinking. Gateway Status LED green on arr
 - **12/07: queued for 22:41** (it's still offline, so these run when it reads its queue, after 1820084–86 and 1820090–92):
   `bea18708…` (rec **1820098**): listing of /home/root/logs and logs/archived, sizes, then `tar czf /home/root/logs_2241.tgz` of the whole logs dir (current log.txt included).
   `3ebc2d33…` (rec **1820099**): `mgwctl get` of that tarball to `logs/logs_2241.tgz`. Collect with `mgwctl --insecure status <job>` / `fetch 3ebc2d33db6e4609b7c9d743f628fe41`.
+
+## 12/07: the three 09/30 motes are reporting again
+
+`Dashboard_FULL.csv` (ACS export, afternoon of 12/07) shows `9C:3E` 12:54 PM, `9C:4B` 12:57 PM, `9D:F3` 12:53 PM, next to `9D:7A` 12:55 PM.
+They had been silent since 09/30 3:27 PM. 22:41 was down at the time, so they most likely rejoined through 22:5B (or 21:F0, if it is back on site).
+The 17 still show their last reading at 12/06 09:45-09:50 AM.
