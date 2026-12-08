@@ -828,3 +828,13 @@ It has **no concentrator**, so the sync never changes the concentrator.
 and adds `@reboot /etc/iptables-config.sh`. The nightly sync will try to install it, since it is in the repo but not installed.
 
 **modem_watchdog every 5 min** may also explain the reconnect churn Telit showed (e.g. 22:41 12/03 noon): any moment without ppp/P-t-P triggers a modem power-cycle.
+
+## 12/08: e335 real LTE signal vs oFono "Strength"
+
+- oFono `Strength` = **100** (RSSI script reports 100), network AT&T LTE Cat-M1, cell 13321745, LAC 1547.
+- Actual LTE measurement, `qmicli -d /dev/cdc-wdm0 --nas-get-signal-info`: **RSRP −83 dBm, RSRQ −11 dB, RSSI −56 dBm, SNR 17.8 dB**
+  (in AT+CESQ terms, rsrp 58 and rsrq 18). That's a good signal, not a perfect one, so **oFono's 100 is pinned at the top of its scale on Cat-M1**.
+  22:41's flat 100 in November was the same pinned value; the RSSI reports can't tell a good Cat-M1 signal from a marginal one.
+- AT ports: modem has ttyUSB0 (if00, no AT response), ttyUSB1/ttyUSB2 (held by ofonod). No `/dev/concentrator-cellinfo/` on this image.
+  QMI over `/dev/cdc-wdm0` works alongside oFono and gives RSRP/RSRQ without touching its ports.
+- SIM: number **15337449804**, ICCID 89014104272535259233, IMSI 310410253525923.
