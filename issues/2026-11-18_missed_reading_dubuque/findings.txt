@@ -789,3 +789,12 @@ Site report: **all remotes solid, none blinking. Gateway Status LED green on arr
 `Dashboard_FULL.csv` (ACS export, afternoon of 12/07) shows `9C:3E` 12:54 PM, `9C:4B` 12:57 PM, `9D:F3` 12:53 PM, next to `9D:7A` 12:55 PM.
 They had been silent since 09/30 3:27 PM. 22:41 was down at the time, so they most likely rejoined through 22:5B (or 21:F0, if it is back on site).
 The 17 still show their last reading at 12/06 09:45-09:50 AM.
+
+## 12/08: bench e335 upgraded 1.2.0-4 → 1.2.1-3 (same as 22:41)
+
+`dnf install concentrator-1.2.1-3` over cellular (608 kB, ~1 min). Gateway clock reads 12/07 15:2x UTC (not NTP-synced).
+- **1.2.1-3's only scriptlet is `%post`: `systemctl disable sms.service`.** There is **no posttrans restart** of the Concentrator. That block
+  (daemontools `svc` restart) appears in **1.2.1-4**, so 1.2.1-3 on 22:41 never had it.
+- The install did **not** restart the app: `/service/concentrator` still pid 321, up since boot (15:18:06, logged V 1.01.08). ppp0 MTU still 1500.
+  The new binary (and its MTU 1420 setting) only takes effect after `svc -t /service/concentrator` or a reboot.
+  22:41 got the new binary through its reboots at 12/02 10:28 and 10:32 CT.
