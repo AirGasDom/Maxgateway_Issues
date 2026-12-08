@@ -848,3 +848,14 @@ and adds `@reboot /etc/iptables-config.sh`. The nightly sync will try to install
   A Cat-M1 search can take longer than 5 minutes, so the watchdog can keep a modem that is searching from ever registering.
   Same mechanism likely behind the field reconnect churn (Telit sessions every few minutes).
 - Started `/home/root/rssi_sampler.sh`: 120 one-minute samples (oFono Strength + QMI RSSI/RSRQ/RSRP/SNR) → `/home/root/logs/rssi_sampler.csv`.
+
+## 12/08: e335 signal loss was the antenna
+
+- 16:34 UTC: RSRP −82 → −138 dBm within a minute, same cell (13321745). 16:38: lost registration (oFono 0, "searching").
+  Stayed at about −135 dBm RSRP / −5 to −8 dB SNR for 1 h 35 min, with gaps in the samples every 5 min (modem_watchdog power-cycling the modem).
+- Anti-static bag over the unit: no visible change (already at the floor).
+- **~18:12 UTC antenna reinstalled → within about 1 minute: registered, ppp0 up, RSRP −83 dBm, RSRQ −11 dB, SNR 16.2 dB, oFono 100.**
+- Signature of an antenna fault: a sudden ~55 dB step on the same cell, then the modem hears the cell only at about −135 dBm and can't register.
+  The 5-min modem_watchdog adds reset churn on top; the 03:30 ping watchdog would reboot the gateway if this spans 03:30.
+- Compare 21:F0 (East Dubuque): 0% / NetState idle stretches 11/10–11/19, incl. 23:00–05:00 nightly 11/15–11/19, and 03:30 reboots inside those windows.
+  The nightly recovery argues for a marginal (not a disconnected) antenna/cable or a network/environment cause; worth checking 21:F0's antenna and cable.
