@@ -46,6 +46,7 @@ th:first-child,td:first-child{text-align:left}
 <li><b>22:41</b>: flat 100% 11/07–11/19 looks like a stuck value, not a measurement. Powered off 11/19–12/01; last report 12/06 00:00; still silent on 12/09 after the 12/07 power cycle.</li>
 <li><b>22:5B</b>: steady 74–83% throughout, 80% since 12/07; the gateway that kept working through both outages. Last report 12/09 00:00.</li>
 <li>Markers: concentrator package changes (22:5B 1.1.7-r19 → 1.2.0-4 about 11/09; 22:41 → 1.2.1-3 on 12/02 and back to 1.2.0-4 on 12/09; 21:F0 → 1.1.7-r19 on 12/08; 21:F0 was already on 1.2.0-4 before 11/03), the 12/01 antenna change (raised above the building line, re-oriented horizontal), and the two 17-mote drops.</li>
+<li>Shaded 11/21–11/30: no gateway posted a reading. 22:41 and 22:5B were switched off 11/19–12/01; 21:F0 was running (motes reported through it to 11/23 and 11/29, Telit shows 15–21 MB/day on 11/27–29) but sent no signal reports after 11/21 00:00 EST.</li>
 <li>Gaps in a line mean the gateway posted nothing that day.</li>
 </ul>
 <details><summary>Table view</summary><div id="table"></div></details>
@@ -77,6 +78,11 @@ function draw(){
  host.insertBefore(svg,host.firstChild);
  for(const v of [0,20,40,60,80,100]){el('line',{x1:m.l,x2:m.l+iw,y1:Y(v),y2:Y(v),stroke:css(v?'--grid':'--axis'),'stroke-width':1},svg);
   const t=el('text',{x:m.l-8,y:Y(v)+4,'text-anchor':'end',class:'lbl'},svg);t.textContent=v+'%';}
+ // shade stretches where no gateway posted anything
+ for(let i=1;i<allDays.length;i++){const p=day(allDays[i-1]),n=day(allDays[i]);if(n-p>DAY){
+  const xa=X(p),xb=X(n);el('rect',{x:xa,y:m.t,width:xb-xa,height:ih,fill:css('--text-secondary'),'fill-opacity':0.1},svg);
+  const cx=(xa+xb)/2,lines=['No reports','22:41, 22:5B off','21:F0 not reporting'];
+  lines.forEach((s,j)=>{const t=el('text',{x:cx,y:m.t+ih/2-14+j*16,'text-anchor':'middle',class:'lbl'},svg);t.textContent=s;});}}
  for(let t=x0;t<=x1;t+=7*DAY){const tx=el('text',{x:X(t),y:H-12,'text-anchor':'middle',class:'lbl'},svg);tx.textContent=fmt(t);}
  const evCol=e=>e[2]==='ver'?css(SERIES.find(s=>s[0]===e[3])[2]):e[2]==='ant'?css('--text-primary'):css('--mark');
  const rowsEnd=[];
