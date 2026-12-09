@@ -2,10 +2,10 @@ add 7A to NOX
 # E Dubuque Nitrogen Fertilizer: gateways connect, then drop offline (missed readings)
 
 **Ticket:** 2671
-**Status:** open, monitoring. 18 of 21 motes were reporting again on 12/02, after the site raised the external antenna (12/01) and brought the original gateways `0010EC022241` / `0010EC02225B` back online.
-The replacement `0010EC0221F0` used 16–45 MB/day of cellular data from 11/12 to 11/24, 10–20× normal, and has been silent since about 11/30. Its logs are now the main lead (see "Update 12/02: Telit data usage").
+**Status:** open. As of 12/09: 4 of 21 motes reporting (via 22:5B); the 17 on 22:41 stopped 12/06 ~09:45. 22:41 came back 12/08 and was downgraded 12/09 to concentrator 1.2.0-4. 21:F0 was rolled back 12/08 to 1.1.7-r19 (see the 12/08–12/09 sections at the end).
+Earlier lead (11/12–11/24): the replacement `0010EC0221F0` used 16–45 MB/day of cellular data, 10–20× normal (see "Update 12/02: Telit data usage").
 Two earlier claims are corrected: a 0 in the signal log does **not** mean the modem was offline, and "Session: Active" does **not** mean data is flowing.
-**Opened:** 2026-11-18 · **Last updated:** 2026-12-02 · **Log date:** none yet
+**Opened:** 2026-11-18 · **Last updated:** 2026-12-09 · **Log date:** none yet
 
 ## Symptom
 
@@ -859,3 +859,51 @@ and adds `@reboot /etc/iptables-config.sh`. The nightly sync will try to install
   The 5-min modem_watchdog adds reset churn on top; the 03:30 ping watchdog would reboot the gateway if this spans 03:30.
 - Compare 21:F0 (East Dubuque): 0% / NetState idle stretches 11/10–11/19, incl. 23:00–05:00 nightly 11/15–11/19, and 03:30 reboots inside those windows.
   The nightly recovery argues for a marginal (not a disconnected) antenna/cable or a network/environment cause; worth checking 21:F0's antenna and cable.
+
+## 12/08–12/09: 21:F0 rolled back to concentrator 1.1.7-r19
+
+Job `0b2f70c150f143bd8c776bc1032e7217` (queue 1820219–21), queued 12/08 20:55 UTC; 21:F0 took it off the queue by 21:05 UTC.
+The result didn't arrive that evening (REST timeouts); probe 1820223 was queued and later taken too. Result record **1820484** found 12/09 13:10 UTC:
+- Before: concentrator 1.2.0-4, RSSI_FIX 1.0.3-b0, remote-command 1.0.4-b1.
+- **`Downgraded: concentrator-1.1.7-r19 … Complete!`**, `rpm -q` → 1.1.7-r19. exit_code 0.
+- Output cut off at 642 bytes during "== restart app", so the app restart and its version line (expected V 1.01.07) are **not confirmed**.
+- The job also scheduled `dnf -y remove RSSI_FIX remote-command` 120 s after posting (log `/home/root/rollback_remove.log`). Nothing has posted since,
+  which fits remote-command being gone. If so, 21:F0 takes no more REST jobs and sends no RSSI/NetState records.
+- Confirm on site / serial: `rpm -q concentrator RSSI_FIX remote-command`, `cat /home/root/rollback_remove.log`, `grep "V 1.0" /var/log/concentrator.log | tail -1`.
+- Other operator activity on 21:F0 12/08: job `0b14fdf1…` (status/boots, 15:51 EST, up 0:12, Strength 100 / −51 dBm) and probe `61ac00ef…` ("unknown" twice).
+- Lesson: keep job output under ~600 bytes (write the full output to a file on the gateway) so the result isn't truncated.
+
+## 12/09: RSSI refreshed (`rssi_east_dubuque_all.csv`, 28,428 readings, read 13:22 UTC)
+
+| Gateway | Readings | Covers (CST) | Last reading |
+|---|---|---|---|
+| 22:5B | 13,710 | 08/21/25 → **12/09 00:00** | 80% (83% to 12/07 midday, 80% since 12/07 18:00) |
+| 22:41 | 13,667 | 02/18 → 12/06 00:00 | 80% |
+| 21:F0 | 1,051 | 11/03 → 11/20 23:00 | 80% |
+
+Only 22:5B added readings (8). `rssi_east_dubuque_chart.html` redrawn through 12/09.
+
+## 12/09: 22:41 back online; downgraded to concentrator 1.2.0-4 (RSSI_FIX and remote-command kept)
+
+**22:41 answered after a `GetMessages` text (~14:28 UTC) and ran the 7 Dec queue (results 1820485–92):**
+- **Up since ~15:32 CT 12/08** (`up 16:29` at 08:01 CT 12/09), yet it posted nothing to REST overnight and missed the 12/09 00:02 upload until texted.
+- **`/var/log -> /run/log` (tmpfs, RAM), link dated 11/14 20:01.** Unlike 22:5B (`/var/log -> /misc/log` on flash). So **the 12/06 logs were lost** at the reboot,
+  and there's no previous-boot journal ("No such boot ID"). The log-extract job 93ee8b7b failed (exit 1) for that reason.
+  The 11/14 date matches the fleet-wide `/var/log -> /run/log` change noted earlier; check which other units have it.
+- Memory fine: 1 GB total, 41 MB used, 893 MB available; `/run` 3% used; root fs 59%.
+- `/home/root/logs/archived` listing (job bea18708, truncated) shows upload files back to February; only one December file seen (12/02 00:02) before the cut.
+- Tarball fetch job 3ebc2d33 failed (exit 66).
+
+**Downgrade job `fbe8bb252de442bfa69315ff0f23ac13`** (queue 1820493–95, queued 14:27 UTC, result 1820496 at ~14:34 UTC, exit 0):
+- `dnf install concentrator-1.2.0-4` → `Downgraded … Complete!`. Packages now: **concentrator 1.2.0-4, RSSI_FIX 1.0.3-b0, remote-command 1.0.4-b1**.
+- `svc -t` restart: `up (pid 26316) 10 seconds` after a 100 s wait, consistent with the ~90 s shutdown stall seen on e335.
+- App line V 1.01.08 (same for every build since 2023, so not proof of the running build).
+- **ppp0 MTU still 1420**, left over from 1.2.1-3. 1.2.0-4 doesn't set it, so it should revert to 1500 at the next ppp reconnect.
+  Then we'll see whether 1.2.0-4 can POST from this site at 1500 (21:F0 and 22:5B did; the bench e335 couldn't).
+- `sms.service` doesn't exist on the unit (1.2.1-3's `%post` disabled it; nothing to re-enable).
+- Full dnf output on the gateway: `/home/root/downgrade_1204.log`.
+
+Next:
+- Check ACS for the 17 motes after ~14:35 UTC 12/09.
+- Watch 22:41's 00:02 upload on 12/10 and its RSSI records, and the ppp0 MTU after the next reconnect.
+- Move 22:41's `/var/log` back to flash (or copy logs off regularly) so the next hang leaves evidence.
