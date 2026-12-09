@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>East Dubuque gateways: daily signal strength</title>
-<meta name="claude:search" content="Interactive line chart of the daily mean cellular signal strength reported by three MaxGateway units at one site, November to December 2026. Hover a day to read each gateway's value; dashed markers show outage and antenna events. Includes a table view of the same daily figures.">
+<meta name="claude:search" content="Interactive line chart of the daily mean cellular signal strength reported by three MaxGateway units at one site, November to December 2026. Hover a day to read each gateway's value; vertical markers show software updates, an antenna change and outages. Includes a table view of the same daily figures.">
 <style>
 .viz-root{color-scheme:light;--surface-1:#ffffff;--text-primary:#191919;--text-secondary:#666666;--grid:#e6e6e6;--axis:#bdbdbd;--mark:#8a8a8a;
  --series-1:#257de0;--series-2:#f47230;--series-3:#00b894;}
@@ -45,6 +45,7 @@ th:first-child,td:first-child{text-align:left}
 <li><b>21:F0</b>: drops to 0% on 11/11 and 11/18 (long overnight 0% runs, 11/08–11/19). Silent after 11/20; concentrator rolled back to 1.1.7-r19 on 12/08, RSSI_FIX probably removed.</li>
 <li><b>22:41</b>: flat 100% 11/07–11/19 looks like a stuck value, not a measurement. Powered off 11/19–12/01; last report 12/06 00:00; still silent on 12/09 after the 12/07 power cycle.</li>
 <li><b>22:5B</b>: steady 74–83% throughout, 80% since 12/07; the gateway that kept working through both outages. Last report 12/09 00:00.</li>
+<li>Markers: concentrator package changes (22:5B 1.1.7-r19 → 1.2.0-4 about 11/09; 22:41 → 1.2.1-3 on 12/02 and back to 1.2.0-4 on 12/09; 21:F0 → 1.1.7-r19 on 12/08; 21:F0 was already on 1.2.0-4 before 11/03), the 12/01 antenna change (raised above the building line, re-oriented horizontal), and the two 17-mote drops.</li>
 <li>Gaps in a line mean the gateway posted nothing that day.</li>
 </ul>
 <details><summary>Table view</summary><div id="table"></div></details>
@@ -52,13 +53,21 @@ th:first-child,td:first-child{text-align:left}
 <script>
 const DATA={"21:F0": [["2026-11-03", 79], ["2026-11-04", 76], ["2026-11-05", 80], ["2026-11-06", 80], ["2026-11-07", 80], ["2026-11-08", 72], ["2026-11-09", 76], ["2026-11-10", 73], ["2026-11-11", 0], ["2026-11-12", 70], ["2026-11-13", 30], ["2026-11-14", 80], ["2026-11-15", 60], ["2026-11-16", 40], ["2026-11-17", 58], ["2026-11-18", 0], ["2026-11-19", 60], ["2026-11-20", 80]], "22:5B": [["2026-11-03", 80], ["2026-11-04", 80], ["2026-11-05", 80], ["2026-11-06", 80], ["2026-11-07", 80], ["2026-11-08", 80], ["2026-11-09", 80], ["2026-11-10", 80], ["2026-11-11", 80], ["2026-11-12", 80], ["2026-11-13", 80], ["2026-11-14", 81], ["2026-11-15", 80], ["2026-11-16", 80], ["2026-11-17", 80], ["2026-11-18", 74], ["2026-11-19", 80], ["2026-12-01", 80], ["2026-12-02", 80], ["2026-12-03", 80], ["2026-12-04", 83], ["2026-12-05", 83], ["2026-12-06", 83], ["2026-12-07", 82], ["2026-12-08", 80], ["2026-12-09", 80]], "22:41": [["2026-11-07", 100], ["2026-11-08", 100], ["2026-11-09", 100], ["2026-11-10", 100], ["2026-11-11", 100], ["2026-11-12", 100], ["2026-11-13", 100], ["2026-11-14", 100], ["2026-11-15", 100], ["2026-11-16", 100], ["2026-11-17", 100], ["2026-11-18", 100], ["2026-11-19", 100], ["2026-12-01", 80], ["2026-12-02", 80], ["2026-12-03", 60], ["2026-12-04", 80], ["2026-12-05", 82], ["2026-12-06", 80]]};
 const SERIES=[["21:F0","21:F0 (replacement)","--series-1"],["22:41","22:41 (SB6/Lab)","--series-2"],["22:5B","22:5B (Inlet #1)","--series-3"]];
-const EVENTS=[["2026-11-17","17 motes drop"],["2026-12-01","Antenna work"],["2026-12-06","17 motes drop"]];
+const EVENTS=[
+ ["2026-11-09","22:5B → 1.2.0-4","ver","22:5B"],
+ ["2026-11-17","17 motes drop","drop"],
+ ["2026-12-01","Antenna raised","ant"],
+ ["2026-12-02","22:41 → 1.2.1-3","ver","22:41"],
+ ["2026-12-06","17 motes drop","drop"],
+ ["2026-12-08","21:F0 → 1.1.7-r19","ver","21:F0"],
+ ["2026-12-09","22:41 → 1.2.0-4","ver","22:41"]];
+const EV_STYLE={drop:{dash:'3 3',w:1},ant:{dash:'',w:2},ver:{dash:'6 3',w:1.5}};
 const css=n=>getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(n).trim();
 const day=s=>Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10));
 const DAY=864e5, fmt=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
 const allDays=[...new Set(Object.values(DATA).flat().map(d=>d[0]))].sort();
 const x0=day(allDays[0]), x1=day(allDays[allDays.length-1]);
-const W=960,H=400,m={l:44,r:120,t:28,b:36}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+const W=960,H=440,m={l:44,r:120,t:66,b:36}, iw=W-m.l-m.r, ih=H-m.t-m.b;
 const X=t=>m.l+(t-x0)/(x1-x0)*iw, Y=v=>m.t+ih-(v/100)*ih;
 const NS='http://www.w3.org/2000/svg';
 const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
@@ -69,8 +78,16 @@ function draw(){
  for(const v of [0,20,40,60,80,100]){el('line',{x1:m.l,x2:m.l+iw,y1:Y(v),y2:Y(v),stroke:css(v?'--grid':'--axis'),'stroke-width':1},svg);
   const t=el('text',{x:m.l-8,y:Y(v)+4,'text-anchor':'end',class:'lbl'},svg);t.textContent=v+'%';}
  for(let t=x0;t<=x1;t+=7*DAY){const tx=el('text',{x:X(t),y:H-12,'text-anchor':'middle',class:'lbl'},svg);tx.textContent=fmt(t);}
- for(const [d,l] of EVENTS){const x=X(day(d));el('line',{x1:x,x2:x,y1:m.t,y2:m.t+ih,stroke:css('--mark'),'stroke-width':1,'stroke-dasharray':'3 3'},svg);
-  const t=el('text',{x:x+4,y:m.t-8,class:'lbl'},svg);t.textContent=l;}
+ const evCol=e=>e[2]==='ver'?css(SERIES.find(s=>s[0]===e[3])[2]):e[2]==='ant'?css('--text-primary'):css('--mark');
+ const rowsEnd=[];
+ for(const e of EVENTS){const [d,l,k]=e,x=X(day(d)),st=EV_STYLE[k],c=evCol(e);
+  el('line',{x1:x,x2:x,y1:m.t-4,y2:m.t+ih,stroke:c,'stroke-width':st.w,'stroke-dasharray':st.dash},svg);
+  const t=el('text',{x:x+4,y:0,class:'lbl',style:'fill:'+c},svg);t.textContent=l;
+  const w=t.getComputedTextLength?t.getComputedTextLength():l.length*7;
+  let anchorRight=x+4+w>m.l+iw+m.r-4; let x0l=anchorRight?x-4-w:x+4;
+  if(anchorRight){t.setAttribute('text-anchor','end');t.setAttribute('x',x-4);}
+  let r=0;while(rowsEnd[r]!==undefined&&rowsEnd[r]>x0l-6)r++;rowsEnd[r]=x0l+w;
+  t.setAttribute('y',m.t-10-r*15);}
  for(const [k,label,c] of SERIES){
   const pts=DATA[k]; let d='',prev=null;
   for(const [s,v] of pts){const t=day(s);d+=(prev!==null&&t-prev<=DAY?'L':'M')+X(t).toFixed(1)+' '+Y(v).toFixed(1);prev=t;}
@@ -95,12 +112,15 @@ function draw(){
   SERIES.forEach(([k,label,c],i)=>{const p=DATA[k].find(d=>d[0]===s);
    if(p){dots[i].setAttribute('cx',x);dots[i].setAttribute('cy',Y(p[1]));dots[i].setAttribute('visibility','visible');}else dots[i].setAttribute('visibility','hidden');
    html+='<div class="row"><i style="background:'+css(c)+'"></i>'+label+': '+(p?p[1]+'%':'no data')+'</div>';});
-  const ev=EVENTS.find(v=>v[0]===s); if(ev) html+='<div style="margin-top:4px">'+ev[1]+'</div>';
+  for(const ev of EVENTS.filter(v=>v[0]===s)) html+='<div style="margin-top:4px">'+ev[1]+'</div>';
   tip.innerHTML=html;tip.style.display='block';
   const hx=(x/W)*r.width; tip.style.left=(hx>r.width*0.6?hx-tip.offsetWidth-12:hx+12)+'px'; tip.style.top='10px';
  });
  hit.addEventListener('pointerleave',()=>{tip.style.display='none';cross.setAttribute('visibility','hidden');dots.forEach(d=>d.setAttribute('visibility','hidden'));});
- document.getElementById('legend').innerHTML=SERIES.map(([k,l,c])=>'<span><i style="background:'+css(c)+'"></i>'+l+'</span>').join('');
+ document.getElementById('legend').innerHTML=SERIES.map(([k,l,c])=>'<span><i style="background:'+css(c)+'"></i>'+l+'</span>').join('')+
+  '<span><i style="background:none;border-top:2px dashed '+css('--text-secondary')+';height:0"></i>Concentrator update (gateway colour)</span>'+
+  '<span><i style="background:'+css('--text-primary')+'"></i>Antenna</span>'+
+  '<span><i style="background:none;border-top:1px dotted '+css('--mark')+';height:0"></i>Motes drop</span>';
 }
 draw();
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
