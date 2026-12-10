@@ -1,0 +1,83 @@
+# Bench test: concentrator 1.2.1-3 through a total cellular signal loss
+
+**Started:** 2026-12-09 · **Unit:** bench gateway `CellConcentrator-0010ec01e335` (e335), SIM 533-744-9804, registered with `mgwctl` · **ACS:** BAM prod-test (bamprodtest.airgas-rd.com)
+
+## Purpose
+
+Check how a gateway on concentrator **1.2.1-3** (the build 22:41 ran when it hung at E Dubuque on 12/06) behaves when it loses all cellular signal overnight
+and then gets it back:
+- Does it stay up, or hang the way 22:41 did?
+- Do the base-image watchdogs (`modem_watchdog.sh` every 5 min, `ping_watchdog.sh` at 03:30) cause resets or reboots?
+- When signal returns, does it re-register, bring up ppp0 with MTU 1420, and resume mote reporting on its own?
+
+Background: `../2026-11-18_missed_reading_dubuque/findings.txt` (12/02 upgrade of 22:41, 12/06 hang, 12/08 e335 antenna test and watchdog findings).
+
+## Access: mgwctl
+
+Run from `~/work/maxgateway/apps/mgw-unified`. Every command below uses the same prefix:
+
+```sh
+M="python3 mgwctl.py --insecure -g CellConcentrator-0010ec01e335"
+```
+
+Each command only **queues** a job and prints `QUEUED <job id>`. To run it now, text `GetMessages` to **533-744-9804**
+(otherwise it waits for the gateway's hourly poll). Then collect the reply:
+
+```sh
+python3 mgwctl.py --insecure status <job id> --wait 180
+```
+
+- `$M shell '<bash>'` for one-liners; `$M script <file.sh>` for longer scripts (scripts in `scripts/` beside this file).
+- Keep replies under ~600 bytes, or they are cut off; write long output to a file under `/home/root/logs/` and print only a summary.
+- `mgwctl` reaches the gateway over cellular. **From step 7 to step 11 it can't reach e335 at all**: the flash logger (step 6b) records that period,
+  and step 12 reads it back. (The serial console, `tools/gw.py` on `/dev/ttyUSB1`, is an optional live view during the outage; it is not needed.)
+
+## Procedure
+
+| # | Step | Done via | mgwctl command | Pass criteria |
+|---|---|---|---|---|
+| 0 | Record start state | mgwctl | `$M shell 'hostname; uptime; rpm -q concentrator RSSI_FIX remote-command; ls -l /var/log \| cut -c40-; ip link show ppp0 \| grep -o "mtu [0-9]*"'` | Recorded below |
+| 1 | Install 1.2.1-3 | mgwctl | `$M shell 'dnf -y --disablerepo=oe-packages-vpn-dev,oe-package-local-dev install concentrator-1.2.1-3 2>&1 \| grep -E "Upgraded\|Downgraded\|Installed\|Nothing to do\|Complete\|Error"; rpm -q concentrator; svc -t /service/concentrator'` (use `reinstall` if already on 1.2.1-3). 1.2.1-3 does **not** restart the app on install; the old app takes ~90 s to stop | `rpm -q concentrator` = 1.2.1-3; `mtu 1420`; `svstat` up |
+| 2 | Connect one or more motes | Bench | — (power motes near the gateway) | — |
+| 3 | Provision on BAM prod-test | BAM | — (add the gateway and motes in BAM prod-test) | Gateway and motes listed |
+| 4 | Ensure motes are connected | mgwctl + BAM | `$M script scripts/motelist.sh` (connect line, then `MoteList`; see note 3) | Each mote state 1 (joined); readings in BAM |
+| 5 | Note RSSI (baseline) | mgwctl | `$M script scripts/signal.sh` (oFono Strength, QMI RSSI/RSRQ/RSRP/SNR, ppp0, app state, last POST) | RSRP / RSRQ / SNR recorded below |
+| 6 | Monitor mote signal for 2 h | mgwctl | `$M script scripts/signal.sh` at intervals; POST results: `$M shell 'grep -o "HTTP/1.0 [0-9]* [A-Za-z]*" /var/log/concentrator.log \| sort \| uniq -c'` | No resets; all mote readings reach BAM |
+| 6b | Start flash logger (before step 7) | mgwctl | `$M script scripts/start_logger.sh`: every minute appends oFono/QMI signal, ppp0 state, `svstat`, and new `concentrator.log` / `syslog` lines to `/home/root/logs/test_*.log` (flash); restarts itself after a reboot (`@reboot` cron) | Reply shows logger running; first lines written |
+| 7 | Remove cellular signal | Bench | — (disconnect the cellular antenna; place the gateway in an antistatic bag) | — |
+| 8 | Verify no cellular signal | Flash log (read in step 12) | **Not reachable by mgwctl.** Confirmed afterwards from the flash log (step 12); optional live check on serial | Log shows oFono searching, no ppp0, RSRP ≈ −135 dBm or none, modem resets every 5 min |
+| 9 | Verify motes not reporting | BAM | — (no new readings in BAM prod-test) | No readings in BAM after the signal loss |
+| 10 | Leave overnight | — | — (logger keeps running; expect `ping_watchdog.sh` to reboot e335 at 03:30) | From the log: whether the app hung, restarted or rebooted, and when |
+| 11 | Restore signal | Bench | — (remove the bag; reconnect the antenna) | — |
+| 12 | Verify recovery and read the night's log | mgwctl + BAM | Text `GetMessages` until e335 answers; then `$M shell 'uptime; ip link show ppp0 \| grep -o "mtu [0-9]*"; svstat /service/concentrator; grep -o "HTTP/1.0 [0-9]* [A-Za-z]*" /var/log/concentrator.log \| tail -1'` and `$M script scripts/log_summary.sh`; fetch the full log with `$M get /home/root/logs/<file>` | Recovers with no manual reboot; ppp0 mtu 1420; POSTs 200 OK; motes in BAM; record minutes from restore to first BAM reading |
+
+## Notes
+
+1. **Logs in RAM.** e335's `/var/log -> volatile/log` (tmpfs). The 03:30 reboot wipes `concentrator.log` and `syslog`, so step 6b copies them to flash.
+2. **Uploads.** RSSI records go to REST only once a day (00:02), so use the flash logger and job replies during the test, not REST records.
+3. **CLI pipe.** The app's first message on `/tmp/ConcCLI_IN` only opens `/tmp/ConcCLI_OUT`; the command in it is dropped. Send a connect line first.
+   The app doesn't ignore SIGPIPE. Since 12/09 a background reader on e335 copies `/tmp/ConcCLI_OUT` to `/home/root/logs/cli_out.log`, so an app write
+   can't kill it. It doesn't survive a reboot: re-run `scripts/motelist.sh` after one.
+4. **oFono Strength is pinned near 100 on Cat-M1.** Use QMI RSRP/RSRQ/SNR for the real signal.
+5. **Watchdogs** (base image `/etc/crontab`): `modem_watchdog.sh` */5 power-cycles the modem when there is no ppp; `ping_watchdog.sh` 03:30 reboots
+   when 5 pings to 8.8.8.8 fail; `check_uptime.sh` 02:30 reboots after 30 days of uptime.
+6. **App restart clears the mote list.** A mote's firmware version shows in `MoteList` only after it sends a powerup since the app last started.
+
+## Results
+
+| # | Time (UTC) | Observation |
+|---|---|---|
+| 0 | 12/09 (job 4845d425) | Packages: concentrator 1.2.1-3, RSSI_FIX 1.0.3-b0, remote-command 1.0.4-b1. Up 0:13 at gateway clock 17:01 (rebooted shortly before; cause not known). ppp0 mtu 1420. **`/var/log -> volatile/log` (tmpfs, RAM): note 1 applies.** |
+| 1 | 12/09 18:34 gateway clock (job 5a525cd2) | Was already on 1.2.1-3; **reinstalled** (`Reinstalled … Complete!`), app restarted (pid 3906), ppp0 mtu 1420, last POST `HTTP/1.0 200 OK`. Log `/home/root/logs/update_1213_1209_1834.log` |
+| 4 | | |
+| 5 | | Baseline: oFono __ · RSRP __ dBm · RSRQ __ dB · SNR __ dB |
+| 6 | | |
+| 6b | | |
+| 8 | | |
+| 9 | | |
+| 10 | | |
+| 12 | | Time from restore to first BAM reading: __ min |
+
+## Conclusion
+
+(fill in after step 12)
