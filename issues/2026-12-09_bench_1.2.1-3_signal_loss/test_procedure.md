@@ -69,10 +69,11 @@ python3 mgwctl.py --insecure status <job id> --wait 180
 |---|---|---|
 | 0 | 12/09 (job 4845d425) | Packages: concentrator 1.2.1-3, RSSI_FIX 1.0.3-b0, remote-command 1.0.4-b1. Up 0:13 at gateway clock 17:01 (rebooted shortly before; cause not known). ppp0 mtu 1420. **`/var/log -> volatile/log` (tmpfs, RAM): note 1 applies.** |
 | 1 | 12/09 18:34 gateway clock (job 5a525cd2) | Was already on 1.2.1-3; **reinstalled** (`Reinstalled … Complete!`), app restarted (pid 3906), ppp0 mtu 1420, last POST `HTTP/1.0 200 OK`. Log `/home/root/logs/update_1213_1209_1834.log` |
-| 4 | | |
-| 5 | | Baseline: oFono __ · RSRP __ dBm · RSRQ __ dB · SNR __ dB |
-| 6 | | |
-| 6b | | |
+| 4 | 12/10 12:32 (file `motelist_1210_1232.txt`; read by job f07a22a8) | 3 motes, all state 1 (joined): `00:17:0D:00:00:31:61:96` 1.04.00 p201, `…31:62:74` 1.04.00 p201, `…68:49:22` 3.01.03 p204. The motelist job itself (6e1b6957) ran but never posted a result. e335 has no `pgrep`/`pkill` (`killall`, `timeout`, `setsid` present). |
+| 5 | 12/10 18:02–18:03 (flash logger) | Baseline: oFono blank (`getOfonoRSSI.bash` returns nothing) · RSRP −77 dBm · RSRQ −11 dB · SNR 13.2–15.8 dB. ppp0 mtu 1420. App up, pid 318, 75,497 s: started ~12/09 21:04, just after a reboot e335 reported at 12/09 21:02 (`Powered_on` record 1820560; cause not known) |
+| 6 | 12/09 21:04 → 12/10 16:35 (BAM plots `Plot_00170D0000316196_…csv`, `Plot_00170D0000316274_…csv`) | Both motes reported every 5 min all night: 230 and 233 readings, longest gap 10–10.5 min (6 and 4 single missed readings). **No reboot gap around 03:30 EST (08:30 UTC).** BAM plot times are UTC. |
+| 6b | 12/10 18:02 (job 8bfaa72c) | Logger running, `/etc/cron.d/testlogger` written (@reboot). First lines in `/home/root/logs/test_signal.log` at 18:02:05 and 18:03:05. "running: 0 proc" is wrong: e335 has no `pgrep`. **Started late:** the antenna was first removed ~17:03 before the logger was running, then put back ~17:30–18:00 to start it. |
+| 7 | **12/10 18:09** (13:09 EST) | Antenna removed (second time); gateway left on the bench for the overnight run. |
 | 8 | | |
 | 9 | | |
 | 10 | | |
