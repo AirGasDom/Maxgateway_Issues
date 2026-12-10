@@ -38,13 +38,14 @@ th:first-child,td:first-child{text-align:left}
 <body>
 <div class="viz-root">
 <h1>East Dubuque MaxGateways: daily mean cellular signal strength</h1>
-<p class="sub">Daily mean of the RSSI % each gateway posts to REST (every 15 min, later every 6 h). Days in CST. Source: <code>rssi_east_dubuque_all.csv</code>, read 12/09/2026.</p>
+<p class="sub">Daily mean of the RSSI % each gateway posts to REST (every 15 min, later every 6 h). Days in CST. Source: <code>rssi_east_dubuque_all.csv</code>, read 12/09/2026. Data-session lanes below the chart: Telit Cinterion Cloud pages for the three SIMs, saved 12/10/2026 06:47 CST.</p>
 <div class="legend" id="legend"></div>
 <div class="chart" id="chart"><div class="tip" id="tip"></div></div>
 <ul class="notes">
-<li><b>21:F0</b>: drops to 0% on 11/11 and 11/18 (long overnight 0% runs, 11/08–11/19). Silent after 11/20; concentrator rolled back to 1.1.7-r19 on 12/08, RSSI_FIX probably removed.</li>
-<li><b>22:41</b>: flat 100% 11/07–11/19 looks like a stuck value, not a measurement. Powered off 11/19–12/01; last report 12/06 00:00; still silent on 12/09 after the 12/07 power cycle.</li>
-<li><b>22:5B</b>: steady 74–83% throughout, 80% since 12/07; the gateway that kept working through both outages. Last report 12/09 00:00.</li>
+<li><b>21:F0</b>: drops to 0% on 11/11 and 11/18 (long overnight 0% runs, 11/08–11/19). Silent after 11/20; concentrator rolled back to 1.1.7-r19 on 12/08, RSSI_FIX probably removed. Telit: one unbroken data session since 12/08 14:39 CST (just after the rollback), only 5.2 MB in the last 7 days and 0.46 MB in the last day, but still no signal reports.</li>
+<li><b>22:41</b>: flat 100% 11/07–11/19 looks like a stuck value, not a measurement. Powered off 11/19–12/01; last report 12/06 00:00. Back up from about 15:32 CST 12/08 and downgraded to 1.2.0-4 on 12/09, but no new signal reports by 12/09. Telit: 26 short data sessions from 12/03 to 12/10, 10 of them in two hours on 12/03 (the day after the 1.2.1-3 install), and two more on 12/10 after the downgrade. 105 MB in the last 7 days, the most of the three.</li>
+<li><b>22:5B</b>: steady 74–83% throughout, 80% since 12/07; the gateway that kept working through both outages. Last report 12/09 00:00. Telit: one unbroken data session since 12/01 12:16 CST, 29 MB in the last 7 days.</li>
+<li>Session lanes: each tick is a new Telit data (RADIUS) session; a bar is one session still open when the pages were saved. Telit lists sessions only back to 12/01–12/03, so an empty lane before that means no record, not no session.</li>
 <li>Markers: concentrator package changes (22:5B 1.1.7-r19 → 1.2.0-4 about 11/09; 22:41 → 1.2.1-3 on 12/02 and back to 1.2.0-4 on 12/09; 21:F0 → 1.1.7-r19 on 12/08; 21:F0 was already on 1.2.0-4 before 11/03), the 12/01 antenna change (raised above the building line, re-oriented horizontal), and the two 17-mote drops.</li>
 <li>Shaded 11/21–11/30: no gateway posted a reading. 22:41 and 22:5B were switched off 11/19–12/01; 21:F0 was running (motes reported through it to 11/23 and 11/29, Telit shows 15–21 MB/day on 11/27–29) but sent no signal reports after 11/21 00:00 EST.</li>
 <li>Gaps in a line mean the gateway posted nothing that day.</li>
@@ -62,13 +63,24 @@ const EVENTS=[
  ["2026-12-06","17 motes drop","drop"],
  ["2026-12-08","21:F0 → 1.1.7-r19","ver","21:F0"],
  ["2026-12-09","22:41 → 1.2.0-4","ver","22:41"]];
+// Telit RADIUS data sessions (UTC) [start, last update], from the 12/10 12:47 UTC page captures
+const SESS={"21:F0":[["2026-12-08T20:39:12Z","2026-12-10T12:39:12Z"]],
+ "22:5B":[["2026-12-01T18:16:55Z","2026-12-10T12:16:55Z"]],
+ "22:41":["2026-12-03T18:00:21Z","2026-12-03T18:00:30Z","2026-12-03T18:05:20Z","2026-12-03T18:15:29Z","2026-12-03T18:25:20Z","2026-12-03T18:30:20Z",
+  "2026-12-03T18:45:20Z","2026-12-03T18:55:20Z","2026-12-03T19:00:30Z","2026-12-03T20:00:21Z","2026-12-05T15:25:30Z","2026-12-06T13:50:21Z",
+  "2026-12-06T20:25:20Z","2026-12-07T05:35:30Z","2026-12-07T10:10:19Z","2026-12-07T10:15:19Z","2026-12-08T02:20:48Z","2026-12-08T03:20:58Z",
+  "2026-12-08T04:30:49Z","2026-12-08T08:05:57Z","2026-12-08T13:15:57Z","2026-12-08T19:45:58Z","2026-12-09T02:50:56Z","2026-12-09T06:20:47Z",
+  "2026-12-10T08:10:43Z","2026-12-10T12:35:34Z"].map(s=>[s,s])};
+const CAPTURE="2026-12-10T12:47:49Z";
+const cst=s=>Date.parse(s)-6*36e5; // CST wall-clock ms on the same axis as day()
 const EV_STYLE={drop:{dash:'3 3',w:1},ant:{dash:'',w:2},ver:{dash:'6 3',w:1.5}};
 const css=n=>getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(n).trim();
 const day=s=>Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10));
 const DAY=864e5, fmt=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
 const allDays=[...new Set(Object.values(DATA).flat().map(d=>d[0]))].sort();
-const x0=day(allDays[0]), x1=day(allDays[allDays.length-1]);
-const W=960,H=440,m={l:44,r:120,t:66,b:36}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+const x0=day(allDays[0]), x1=Math.max(day(allDays[allDays.length-1]),cst(CAPTURE));
+const LANE=18, LANES_TOP=34; // session lanes sit below the x-axis labels
+const W=960,H=440+LANES_TOP+3*LANE,m={l:44,r:120,t:66,b:36+LANES_TOP+3*LANE}, iw=W-m.l-m.r, ih=H-m.t-m.b;
 const X=t=>m.l+(t-x0)/(x1-x0)*iw, Y=v=>m.t+ih-(v/100)*ih;
 const NS='http://www.w3.org/2000/svg';
 const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
@@ -83,7 +95,16 @@ function draw(){
   const xa=X(p),xb=X(n);el('rect',{x:xa,y:m.t,width:xb-xa,height:ih,fill:css('--text-secondary'),'fill-opacity':0.1},svg);
   const cx=(xa+xb)/2,lines=['No reports','22:41, 22:5B off','21:F0 not reporting'];
   lines.forEach((s,j)=>{const t=el('text',{x:cx,y:m.t+ih/2-14+j*16,'text-anchor':'middle',class:'lbl'},svg);t.textContent=s;});}}
- for(let t=x0;t<=x1;t+=7*DAY){const tx=el('text',{x:X(t),y:H-12,'text-anchor':'middle',class:'lbl'},svg);tx.textContent=fmt(t);}
+ for(let t=x0;t<=x1;t+=7*DAY){const tx=el('text',{x:X(t),y:m.t+ih+20,'text-anchor':'middle',class:'lbl'},svg);tx.textContent=fmt(t);}
+ // Telit data-session lanes
+ const lt0=m.t+ih+LANES_TOP;
+ const hd=el('text',{x:m.l,y:lt0+4,class:'lbl'},svg);hd.textContent='Telit data sessions (tick = new session, bar = one open session)';
+ SERIES.forEach(([k,,c],i)=>{const yc=lt0+14+i*LANE;
+  el('line',{x1:m.l,x2:m.l+iw,y1:yc,y2:yc,stroke:css('--grid'),'stroke-width':1},svg);
+  const lb=el('text',{x:m.l+iw+8,y:yc+4,class:'lbl'},svg);lb.textContent=k;
+  for(const [a,b] of SESS[k]){const xa=X(cst(a)),xb=X(cst(b));
+   if(xb-xa>3)el('rect',{x:xa,y:yc-4,width:xb-xa,height:8,rx:2,fill:css(c),'fill-opacity':0.85},svg);
+   else el('line',{x1:xa,x2:xa,y1:yc-6,y2:yc+6,stroke:css(c),'stroke-width':1.5},svg);}});
  const evCol=e=>e[2]==='ver'?css(SERIES.find(s=>s[0]===e[3])[2]):e[2]==='ant'?css('--text-primary'):css('--mark');
  const rowsEnd=[];
  for(const e of EVENTS){const [d,l,k]=e,x=X(day(d)),st=EV_STYLE[k],c=evCol(e);
@@ -108,7 +129,7 @@ function draw(){
  for(let i=1;i<labels.length;i++){const p=+labels[i-1].getAttribute('y'),y=+labels[i].getAttribute('y');if(y-p<14)labels[i].setAttribute('y',p+14);}
  const cross=el('line',{y1:m.t,y2:m.t+ih,stroke:css('--axis'),'stroke-width':1,visibility:'hidden'},svg);
  const dots=SERIES.map(([k,,c])=>el('circle',{r:5,fill:css(c),stroke:css('--surface-1'),'stroke-width':2,visibility:'hidden'},svg));
- const hit=el('rect',{x:m.l,y:m.t,width:iw,height:ih,fill:'transparent'},svg);
+ const hit=el('rect',{x:m.l,y:m.t,width:iw,height:ih+LANES_TOP+3*LANE+8,fill:'transparent'},svg);
  const tip=document.getElementById('tip');
  hit.addEventListener('pointermove',e=>{
   const r=svg.getBoundingClientRect(), px=(e.clientX-r.left)*W/r.width;
@@ -119,6 +140,8 @@ function draw(){
    if(p){dots[i].setAttribute('cx',x);dots[i].setAttribute('cy',Y(p[1]));dots[i].setAttribute('visibility','visible');}else dots[i].setAttribute('visibility','hidden');
    html+='<div class="row"><i style="background:'+css(c)+'"></i>'+label+': '+(p?p[1]+'%':'no data')+'</div>';});
   for(const ev of EVENTS.filter(v=>v[0]===s)) html+='<div style="margin-top:4px">'+ev[1]+'</div>';
+  const ses=SERIES.map(([k])=>[k,SESS[k].filter(([a])=>Math.floor(cst(a)/DAY)*DAY===t).length]).filter(v=>v[1]);
+  if(ses.length) html+='<div style="margin-top:4px">Telit new sessions: '+ses.map(([k,n])=>k+' ×'+n).join(', ')+'</div>';
   tip.innerHTML=html;tip.style.display='block';
   const hx=(x/W)*r.width; tip.style.left=(hx>r.width*0.6?hx-tip.offsetWidth-12:hx+12)+'px'; tip.style.top='10px';
  });
