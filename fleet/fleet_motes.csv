@@ -1,0 +1,972 @@
+mote,gateway,company,address,gateway_rpm_concentrator,gateway_activity
+00:17:0D:00:00:68:49:42,00:10:EC:00:00:00,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,Jun–Nov 2026
+00:17:0D:00:00:58:14:CC,00:10:EC:01:DB:0B,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:49:0D,00:10:EC:01:DB:0C,HCA Normandy Park ER,"5773 Normandy Blvd Jacksonville, FL, United States",,
+00:17:0D:00:00:73:F9:5E,00:10:EC:01:DB:0C,HCA Normandy Park ER,"5773 Normandy Blvd Jacksonville, FL, United States",,
+00:17:0D:00:00:74:00:D2,00:10:EC:01:DB:0C,HCA Normandy Park ER,"5773 Normandy Blvd Jacksonville, FL, United States",,
+00:17:0D:00:00:74:01:3C,00:10:EC:01:DB:0C,HCA Normandy Park ER,"5773 Normandy Blvd Jacksonville, FL, United States",,
+00:17:0D:00:00:75:99:9E,00:10:EC:01:DB:12,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:75:C7:99,00:10:EC:01:DB:12,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:75:C7:DA,00:10:EC:01:DB:12,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:75:CC:D0,00:10:EC:01:DB:12,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:59:AB:D8,00:10:EC:01:DB:1C,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",1.1.7-r19,No record
+00:17:0D:00:00:68:73:51,00:10:EC:01:DB:1D,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",1.2.0-4,Silent >6 mo
+00:17:0D:00:00:74:01:29,00:10:EC:01:DB:1E,BASF,"2655 Route 22 West Union, NJ, United States",,
+00:17:0D:00:00:75:CC:FC,00:10:EC:01:DB:1E,BASF,"2655 Route 22 West Union, NJ, United States",,
+00:17:0D:00:00:69:1D:B2,00:10:EC:01:DB:1F,UF Health Shands,"11251 Lamb Tail Lane Jacksonville, FL, United States",,
+00:17:0D:00:00:74:00:F9,00:10:EC:01:DB:1F,UF Health Shands,"11251 Lamb Tail Lane Jacksonville, FL, United States",,
+00:17:0D:00:00:75:9C:06,00:10:EC:01:DB:1F,UF Health Shands,"11251 Lamb Tail Lane Jacksonville, FL, United States",,
+00:17:0D:00:00:75:C7:A6,00:10:EC:01:DB:1F,UF Health Shands,"11251 Lamb Tail Lane Jacksonville, FL, United States",,
+00:17:0D:00:00:74:00:94,00:10:EC:01:E3:18,HCA Park West ER,"6477 103rd St Jacksonville, FL, United States",,
+00:17:0D:00:00:74:00:CE,00:10:EC:01:E3:18,HCA Park West ER,"6477 103rd St Jacksonville, FL, United States",,
+00:17:0D:00:00:74:01:0F,00:10:EC:01:E3:18,HCA Park West ER,"6477 103rd St Jacksonville, FL, United States",,
+00:17:0D:00:00:75:9C:64,00:10:EC:01:E3:18,HCA Park West ER,"6477 103rd St Jacksonville, FL, United States",,
+00:17:0D:00:00:75:CC:9E,00:10:EC:01:E3:18,UF Health Shands,"11277 New Kings Jacksonville, FL, United States",,
+00:17:0D:00:00:75:99:88,00:10:EC:01:E3:19,McLaren Greater Lansing,"2900 Collins Road Lansing, MI, US",,
+00:17:0D:00:00:75:99:B0,00:10:EC:01:E3:19,McLaren Greater Lansing,"2900 Collins Road Lansing, MI, US",,
+00:17:0D:00:00:75:99:BE,00:10:EC:01:E3:19,McLaren Greater Lansing,"2900 Collins Road Lansing, MI, US",,
+00:17:0D:00:00:75:9C:B7,00:10:EC:01:E3:19,McLaren Greater Lansing,"2900 Collins Road Lansing, MI, US",,
+00:17:0D:00:00:75:9D:A4,00:10:EC:01:E3:19,McLaren Greater Lansing,"2900 Collins Road Lansing, MI, US",,
+00:17:0D:00:00:75:CB:8C,00:10:EC:01:E3:19,McLaren Greater Lansing,"2900 Collins Road Lansing, MI, US",,
+00:17:0D:00:00:75:9C:1C,00:10:EC:01:E3:1A,Georgia Bone Surgery,"1755 Georgia Hwy 34 Newnan, GA, United States",,
+00:17:0D:00:00:75:9D:80,00:10:EC:01:E3:1A,Georgia Bone Surgery,"1755 Georgia Hwy 34 Newnan, GA, United States",,
+00:17:0D:00:00:59:D6:AB,00:10:EC:01:E3:1D,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:68:5F:D1,00:10:EC:01:E3:1D,AIRGAS R&D,"185 Sandbank Rd Cheshire, CT, US",,
+00:17:0D:00:00:68:68:B8,00:10:EC:01:E3:1D,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:31:5C:CF,00:10:EC:01:E3:1E,AIRGAS R&D,"184a Sandbank Rd Cheshire, CT, US",,
+00:17:0D:00:00:68:47:7F,00:10:EC:01:E3:1E,Covestro,"8500 W Bay Rd Baytown, TX 77523, United States",,
+00:17:0D:00:00:68:48:F3,00:10:EC:01:E3:1E,Covestro,"8500 W Bay Rd Baytown, TX 77523, United States",,
+00:17:0D:00:00:68:67:A2,00:10:EC:01:E3:1E,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:68:77:8C,00:10:EC:01:E3:1E,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:98:F8,00:10:EC:01:E3:1E,Community Hospice of NE Florida - Worrall Way,"4715 Worrall Way Jacksonville, FL 32224, United States",,
+00:17:0D:00:00:75:99:6E,00:10:EC:01:E3:1E,HCA Florida Orange Park Inpatient Rehab,"1883 Kingsley Ave Orange Park, FL 32073, United States",,
+00:17:0D:00:00:75:9C:03,00:10:EC:01:E3:1E,JBS USA,"4780 Alliance Dr Mason, OH 45040, United States",,
+00:17:0D:00:00:75:CC:C5,00:10:EC:01:E3:1E,JBS USA,"4780 Alliance Dr Mason, OH 45040, United States",,
+00:17:0D:00:00:31:7A:07,00:10:EC:01:E3:20,Airgas R&D Test,"185 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:31:7A:1E,00:10:EC:01:E3:20,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:A3:67,00:10:EC:01:E3:20,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:A3:88,00:10:EC:01:E3:20,AIRGAS R&D,"185 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:A5:1C,00:10:EC:01:E3:20,AIRGAS R&D,"180b Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:A6:5F,00:10:EC:01:E3:20,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:A6:62,00:10:EC:01:E3:20,Airgas Cheshire,"180 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:59:AA:74,00:10:EC:01:E3:20,AIRGAS R&D,"180b Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:AC:C3,00:10:EC:01:E3:20,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:AE:FA,00:10:EC:01:E3:20,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:07:8C,00:10:EC:01:E3:21,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:0D:E8,00:10:EC:01:E3:21,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:0D:EC,00:10:EC:01:E3:21,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:0D:F8,00:10:EC:01:E3:21,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:A3:A9,00:10:EC:01:E3:22,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:AD:17,00:10:EC:01:E3:22,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:31:5D:60,00:10:EC:01:E3:26,Airgas R&D Test,"12722 S Wentworth Ave Chicago, IL, United States",,
+00:17:0D:00:00:59:A3:A0,00:10:EC:01:E3:27,Airgas,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:AA:13,00:10:EC:01:E3:27,AIRGAS R&D,"180b Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:AA:BE,00:10:EC:01:E3:27,NETID-3201,"1  1, CT, US",,
+00:17:0D:00:00:59:AF:00,00:10:EC:01:E3:27,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:68:72:10,00:10:EC:01:E3:28,Chevron SLC Lab,"2398 N 1100 West Salt Lake City, UT, United States",,
+00:17:0D:00:00:69:1D:6D,00:10:EC:01:E3:28,Chevron SLC Lab,"2398 N 1100 West Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:C7:C4,00:10:EC:01:E3:28,Chevron SLC Lab,"2398 N 1100 West Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:C7:CF,00:10:EC:01:E3:28,Chevron SLC Lab,"2398 N 1100 West Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:CC:34,00:10:EC:01:E3:28,Chevron SLC Lab,"2398 N 1100 West Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:CC:FA,00:10:EC:01:E3:28,Chevron SLC Lab,"2398 N 1100 West Salt Lake City, UT, United States",,
+00:17:0D:00:00:69:1D:30,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:C7:C2,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:C7:D6,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:CB:78,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:CC:33,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:CC:60,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:CC:84,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:CC:93,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:CD:01,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:CD:0D,00:10:EC:01:E3:29,Chevron SLC Lab,"875 Standard Ave Salt Lake City, UT, United States",,
+00:17:0D:00:00:74:00:B6,00:10:EC:01:E3:2A,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:9D:43,00:10:EC:01:E3:2A,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:C7:E3,00:10:EC:01:E3:2B,Isuzu Technical Center,"46401 Commerce Center Drive Plymouth, MI, United States",,
+00:17:0D:00:00:75:CB:71,00:10:EC:01:E3:2B,Isuzu Technical Center,"46401 Commerce Center Drive Plymouth, MI, United States",,
+00:17:0D:00:00:75:CB:81,00:10:EC:01:E3:2B,Isuzu Technical Center,"46401 Commerce Center Drive Plymouth, MI, United States",,
+00:17:0D:00:00:75:CB:F7,00:10:EC:01:E3:2B,Isuzu Technical Center,"46401 Commerce Center Drive Plymouth, MI, United States",,
+00:17:0D:00:00:75:CC:C7,00:10:EC:01:E3:2B,Isuzu Technical Center,"46401 Commerce Center Drive Plymouth, MI, United States",,
+00:17:0D:00:00:75:CC:DD,00:10:EC:01:E3:2B,Isuzu Technical Center,"46401 Commerce Center Drive Plymouth, MI, United States",,
+00:17:0D:00:00:75:CC:E8,00:10:EC:01:E3:2B,Isuzu Technical Center,"46401 Commerce Center Drive Plymouth, MI, United States",,
+00:17:0D:00:00:75:CF:16,00:10:EC:01:E3:2B,Isuzu Technical Center,"46401 Commerce Center Drive Plymouth, MI, United States",,
+00:17:0D:00:00:74:01:0D,00:10:EC:01:E3:2C,Sound Biologics,"21720 23rd Dr SE Suite 200 Bothell, WA, United States",,
+00:17:0D:00:00:75:CB:94,00:10:EC:01:E3:2C,Sound Biologics,"21720 23rd Dr SE Suite 200 Bothell, WA, United States",,
+00:17:0D:00:00:75:CC:7A,00:10:EC:01:E3:2C,Sound Biologics,"21720 23rd Dr SE Suite 200 Bothell, WA, United States",,
+00:17:0D:00:00:68:49:10,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:73:F9:5F,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:74:00:A9,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:74:00:B5,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:74:00:D3,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:74:00:EA,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:74:01:04,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:99:D1,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:9C:79,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:9D:24,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:9D:E5,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:9D:FE,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:C7:77,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:C7:BE,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:C7:CA,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:C7:DB,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CB:56,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CB:F6,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CC:09,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CC:7F,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CC:D5,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CC:DB,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CD:2B,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CF:1F,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CF:3C,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:CF:44,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:75:D2:14,00:10:EC:01:E3:2D,Cummins Emissions Solutions - CES Emissions Lab Op,"1801 US Hwy 51-138 Stoughton, WI, United States",,
+00:17:0D:00:00:31:5C:62,00:10:EC:01:E3:2E,AIRGAS R&D,"1 WallyWorld Cheshire, CT, US",,Jun–Nov 2026
+00:17:0D:00:00:31:7C:CE,00:10:EC:01:E3:2E,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,Jun–Nov 2026
+00:17:0D:00:00:59:07:A4,00:10:EC:01:E3:2E,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,Jun–Nov 2026
+00:17:0D:00:00:59:A7:AB,00:10:EC:01:E3:2E,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,Jun–Nov 2026
+00:17:0D:00:00:68:68:CF,00:10:EC:01:E3:2E,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,Jun–Nov 2026
+00:17:0D:00:00:68:73:4F,00:10:EC:01:E3:2E,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,Jun–Nov 2026
+00:17:0D:00:00:69:1D:4A,00:10:EC:01:E3:2E,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,Jun–Nov 2026
+00:17:0D:00:00:30:68:DD,00:10:EC:01:E3:30,Airgas,"180 SANDBANK RD. CHESHIRE, CT, US",,
+00:17:0D:00:00:59:0D:EE,00:10:EC:01:E3:30,AIRGAS R&D,"SANDBANK ROAD CHESHIRE, CT, US",,
+00:17:0D:00:00:59:B0:50,00:10:EC:01:E3:30,Airgas_r_N_d,"184 Sandbank Cheshire, CT, US",,
+00:17:0D:00:00:68:68:8E,00:10:EC:01:E3:30,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:68:7E:12,00:10:EC:01:E3:30,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:70:D9:AB,00:10:EC:01:E3:30,Altec Twinburg,"9155 Dutton Drive Twinburg, OH, United States",,
+00:17:0D:00:00:70:D9:B8,00:10:EC:01:E3:30,Altec Twinburg,"9155 Dutton Drive Twinburg, OH, United States",,
+00:17:0D:00:00:59:AA:3B,00:10:EC:01:E3:33,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:7A:E6,00:10:EC:01:E3:33,Airgas,"1 WallyWorld Cheshire, CT, United States",,
+00:17:0D:00:00:31:79:B3,00:10:EC:01:E3:35,Airgas R&D Test,"185 Sandbank Rd CHESHIRE, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:59:AA:64,00:10:EC:01:E3:35,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:59:AA:9C,00:10:EC:01:E3:35,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:59:AD:3E,00:10:EC:01:E3:35,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:68:49:22,00:10:EC:01:E3:35,Airgas Cheshire,"184 Sandbank Rd Cheshire, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:68:6E:E7,00:10:EC:01:E3:35,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:68:82:55,00:10:EC:01:E3:35,AIRGAS R&D,"180b Sandbank Rd CHESHIRE, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:69:1C:79,00:10:EC:01:E3:35,Test Company,"184 Sandbank Rd Cheshire, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:75:CB:50,00:10:EC:01:E3:35,Test Company,"184 Sandbank Rd Cheshire, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:75:CB:99,00:10:EC:01:E3:35,Test Company,"184 Sandbank Rd Cheshire, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:75:CC:56,00:10:EC:01:E3:35,Test Company,"184 Sandbank Rd Cheshire, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:75:CC:79,00:10:EC:01:E3:35,Test Company,"184 Sandbank Rd Cheshire, CT, United States",1.2.1-3,Active ≤2 wk
+00:17:0D:00:00:75:9C:2A,00:10:EC:01:E3:36,JL Haley,"3510 Luyung Dr Rancho Cordova, CA, US",,
+00:17:0D:00:00:75:9C:97,00:10:EC:01:E3:36,JL Haley,"3510 Luyung Dr Rancho Cordova, CA, US",,
+00:17:0D:00:00:59:A8:67,00:10:EC:02:08:4F,Airgas_r_N_d,"185 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:68:69:71,00:10:EC:02:08:4F,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:7A:9E,00:10:EC:02:08:4F,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:70:D9:CF,00:10:EC:02:08:4F,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:74:00:A7,00:10:EC:02:08:52,UF Health Shands,"11277 New Kings Jacksonville, FL, United States",,
+00:17:0D:00:00:74:00:FC,00:10:EC:02:08:52,UF Health Shands,"11277 New Kings Jacksonville, FL, United States",,
+00:17:0D:00:00:75:99:54,00:10:EC:02:08:52,UF Health Shands,"11277 New Kings Jacksonville, FL, United States",,
+00:17:0D:00:00:74:01:0E,00:10:EC:02:08:54,Cepheid,"121 North Guild Ave Lodi, CA, United States",,
+00:17:0D:00:00:75:9C:5D,00:10:EC:02:08:54,Cepheid,"121 North Guild Ave Lodi, CA, United States",,
+00:17:0D:00:00:74:01:39,00:10:EC:02:08:55,Hussmann Corp,"2700 Crestridge Court Suwanne, GA, United States",,
+00:17:0D:00:00:75:CD:0E,00:10:EC:02:08:55,Hussmann Corp,"2700 Crestridge Court Suwanne, GA, United States",,
+00:17:0D:00:00:31:5D:7C,00:10:EC:02:08:58,Airgas AT&S Demo,"184 Sandbank Road Cheshire, CT 06410, United States",,Active ≤2 wk
+00:17:0D:00:00:59:07:79,00:10:EC:02:08:58,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,Active ≤2 wk
+00:17:0D:00:00:69:1D:A3,00:10:EC:02:08:58,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:18,00:10:EC:02:08:59,Altec Twinburg,"9155 Dutton Drive Twinburg, OH, United States",,
+00:17:0D:00:00:75:C7:C5,00:10:EC:02:08:59,Altec Twinburg,"9155 Dutton Drive Twinburg, OH, United States",,
+00:17:0D:00:00:75:CB:5F,00:10:EC:02:08:59,Altec Twinburg,"9155 Dutton Drive Twinburg, OH, United States",,
+00:17:0D:00:00:75:CB:F8,00:10:EC:02:08:59,Altec Twinburg,"9155 Dutton Drive Twinburg, OH, United States",,
+00:17:0D:00:00:75:CC:D2,00:10:EC:02:08:59,Altec Twinburg,"9155 Dutton Drive Twinburg, OH, United States",,
+00:17:0D:00:00:75:CC:39,00:10:EC:02:08:5A,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:1D,00:10:EC:02:08:5A,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:12,00:10:EC:02:08:5C,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:6E,00:10:EC:02:08:5C,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:3B,00:10:EC:02:08:5C,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:9C:62,00:10:EC:02:08:5D,ADM Crosswind Pet Foods,"24525 W. 43rd Street Shawnee, KS 66226, United States",,
+00:17:0D:00:00:75:9D:BB,00:10:EC:02:08:5D,ADM Crosswind Pet Foods,"24525 W. 43rd Street Shawnee, KS 66226, United States",,
+00:17:0D:00:00:75:9C:41,00:10:EC:02:08:5E,OH Health Emergency Care - Powell,"4141 North Hampton Dr Powell, OH, United States",,
+00:17:0D:00:00:75:9D:8B,00:10:EC:02:08:5E,OH Health Emergency Care - Powell,"4141 North Hampton Dr Powell, OH, United States",,
+00:17:0D:00:00:75:C7:FA,00:10:EC:02:08:60,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:4D,00:10:EC:02:08:60,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:99,00:10:EC:02:08:60,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CD:40,00:10:EC:02:08:60,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:0C,00:10:EC:02:08:60,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:9C,00:10:EC:02:08:62,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:CB,00:10:EC:02:08:62,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:DE,00:10:EC:02:08:62,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:5C,00:10:EC:02:08:62,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:C6,00:10:EC:02:08:62,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:CE,00:10:EC:02:08:62,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CD:10,00:10:EC:02:08:62,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:70:E1:9E,00:10:EC:02:08:64,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:9C:95,00:10:EC:02:08:66,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:75:99:78,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:9C:F7,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:BE:7E,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:BE:B1,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:C7:7D,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:C7:8F,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:C7:D9,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CB:80,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CB:92,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CC:19,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CC:1E,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CC:46,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CC:72,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CC:94,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CC:C4,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CC:CF,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CD:22,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:CF:14,00:10:EC:02:08:68,Marathon Petroleum Lab,"1801 East Sepulveda Carson, CA, United States",,
+00:17:0D:00:00:75:9C:02,00:10:EC:02:08:69,Chevron Oronite Company LLC at RTC,"100 Chevron Way Bldg 71 Lab 7629 Richmond, CA, United States",,
+00:17:0D:00:00:75:9D:78,00:10:EC:02:08:69,Chevron Oronite Company LLC at RTC,"100 Chevron Way Bldg 71 Lab 7629 Richmond, CA, United States",,
+00:17:0D:00:00:75:9D:79,00:10:EC:02:08:69,Chevron Oronite Company LLC at RTC,"100 Chevron Way Bldg 71 Lab 7629 Richmond, CA, United States",,
+00:17:0D:00:00:75:CF:25,00:10:EC:02:08:69,Chevron Oronite Company LLC at RTC,"100 Chevron Way Bldg 71 Lab 7629 Richmond, CA, United States",,
+00:17:0D:00:00:68:48:0B,00:10:EC:02:08:6A,Exxon Mobil Lube,"3305 Sycamore St Beaumont, TX, United States",,
+00:17:0D:00:00:75:C7:B3,00:10:EC:02:08:6A,Exxon Mobil Lube,"3305 Sycamore St Beaumont, TX, United States",,
+00:17:0D:00:00:68:73:4A,00:10:EC:02:08:6C,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:75:C7:B8,00:10:EC:02:08:6D,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:2B,00:10:EC:02:08:6D,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:50,00:10:EC:02:08:6D,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:68,00:10:EC:02:08:6D,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:A6,00:10:EC:02:08:6D,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CD:44,00:10:EC:02:08:6D,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:31:5D:0C,00:10:EC:02:08:6E,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:68:48:05,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:68:48:1B,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:68:48:CB,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:73:F9:5A,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:73:F9:67,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:74:00:A6,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:74:00:BD,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:74:00:ED,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:98:FE,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CB:7E,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:31,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:73,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0d:00:00:71:74:b7,00:10:EC:02:08:6E,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:74:01:0C,00:10:EC:02:08:6F,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:74:01:3B,00:10:EC:02:08:6F,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:75:9C:6D,00:10:EC:02:08:6F,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:75:CC:CD,00:10:EC:02:08:6F,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:75:CD:45,00:10:EC:02:08:6F,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:68:48:19,00:10:EC:02:08:70,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:68:70:DB,00:10:EC:02:08:70,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:68:73:3B,00:10:EC:02:08:70,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:70:D9:BF,00:10:EC:02:08:70,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:71:74:25,00:10:EC:02:08:70,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:75:99:7C,00:10:EC:02:08:71,OH Health Emergency Care - Hilliard,"3880 Fishinger Blvd Hilliard, OH, United States",,
+00:17:0D:00:00:75:9D:6F,00:10:EC:02:08:71,OH Health Emergency Care - Hilliard,"3880 Fishinger Blvd Hilliard, OH, United States",,
+00:17:0D:00:00:75:9D:F4,00:10:EC:02:08:75,92 BIO Inc,"1190 Zephyr Rd Hayward, CA, United States",,
+00:17:0D:00:00:75:C7:8E,00:10:EC:02:08:75,92 BIO Inc,"1190 Zephyr Rd Hayward, CA, United States",,
+00:17:0D:00:00:75:C7:A9,00:10:EC:02:08:76,Ametek Inc,"150 Freeport RD Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:CC:0F,00:10:EC:02:08:76,Ametek Inc,"150 Freeport RD Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:CC:67,00:10:EC:02:08:76,Ametek Inc,"150 Freeport RD Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:CC:EF,00:10:EC:02:08:76,Ametek Inc,"150 Freeport RD Pittsburgh, PA, United States",,
+00:17:0D:00:00:74:01:19,00:10:EC:02:08:77,Southern Plains Medical Center,"2222 W Iowa Ave Chickasha, OK, United States",,
+00:17:0D:00:00:74:01:27,00:10:EC:02:08:77,Southern Plains Medical Center,"2222 W Iowa Ave Chickasha, OK, United States",,
+00:17:0D:00:00:75:CF:06,00:10:EC:02:08:78,First Solar,"28157 Cedar Park Blvd Perrysburg, OH, United States",,
+00:17:0D:00:00:74:00:DE,00:10:EC:02:08:7A,Alloy Piping - Texas Pipe & Supply Co.,"740 N Market St Shreveport, LA, United States",,
+00:17:0D:00:00:74:01:31,00:10:EC:02:08:7A,Alloy Piping - Texas Pipe & Supply Co.,"740 N Market St Shreveport, LA, United States",,
+00:17:0D:00:00:75:C7:A5,00:10:EC:02:08:80,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:6C,00:10:EC:02:08:80,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CD:06,00:10:EC:02:08:80,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:59:AE:EE,00:10:EC:02:08:81,test1234,"184 Sandbank Road Cheshire, CT, US",,
+00:17:0D:00:00:75:CB:7C,00:10:EC:02:08:81,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:04,00:10:EC:02:08:81,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:3D,00:10:EC:02:08:81,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:5F,00:10:EC:02:08:81,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:8C,00:10:EC:02:08:81,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:EB,00:10:EC:02:08:81,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CD:00,00:10:EC:02:08:81,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CD:08,00:10:EC:02:08:81,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:99:8B,00:10:EC:02:08:84,OH Health Emergency Care - New Albany,"5868 North Hamilton Rd Columnbus, OH, United States",,
+00:17:0D:00:00:75:9D:C6,00:10:EC:02:08:84,OH Health Emergency Care - New Albany,"5868 North Hamilton Rd Columnbus, OH, United States",,
+00:17:0D:00:00:68:47:E2,00:10:EC:02:08:86,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:69:1D:31,00:10:EC:02:08:86,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:69:1D:8F,00:10:EC:02:08:86,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:71:74:F0,00:10:EC:02:08:86,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:99:7A,00:10:EC:02:08:86,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:DC,00:10:EC:02:08:86,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:1F,00:10:EC:02:08:86,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:68:47:C3,00:10:EC:02:08:88,EZ-GAZ Demo,"259 N Radnor-Chester Rd Radnor, PA 19087, United States",,
+00:17:0D:00:00:68:48:0C,00:10:EC:02:08:88,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:69:1C:53,00:10:EC:02:08:88,EZ-GAZ Demo,"259 N Radnor-Chester Rd Radnor, PA 19087, United States",,
+00:17:0D:00:00:69:29:8E,00:10:EC:02:08:88,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:70:D9:C5,00:10:EC:02:08:88,EZ-GAZ Demo,"259 N Radnor-Chester Rd Radnor, PA 19087, United States",,
+00:17:0D:00:00:71:73:39,00:10:EC:02:08:88,EZ-GAZ Demo,"259 N Radnor-Chester Rd Radnor, PA 19087, United States",,
+00:17:0D:00:00:75:99:CF,00:10:EC:02:08:89,Mercy Hospital - Guthrie,"200 S Academy Road Guthrie, OK, United States",,
+00:17:0D:00:00:75:99:E4,00:10:EC:02:08:89,Mercy Hospital - Guthrie,"200 S Academy Road Guthrie, OK, United States",,
+00:17:0D:00:00:73:F9:7E,00:10:EC:02:08:8A,First Solar,"28157 Cedar Park Blvd Perrysburg, OH, United States",,
+00:17:0D:00:00:74:00:B8,00:10:EC:02:08:8A,First Solar,"28157 Cedar Park Blvd Perrysburg, OH, United States",,
+00:17:0D:00:00:74:01:0B,00:10:EC:02:08:8A,First Solar,"28157 Cedar Park Blvd Perrysburg, OH, United States",,
+00:17:0D:00:00:75:99:53,00:10:EC:02:08:8C,Grady Memorial Hospital,"2220 West Iowa Chickasha, OK, United States",,
+00:17:0D:00:00:75:9C:4C,00:10:EC:02:08:8C,Grady Memorial Hospital,"2220 West Iowa Chickasha, OK, United States",,
+00:17:0D:00:00:75:9C:E9,00:10:EC:02:08:8C,Grady Memorial Hospital,"2220 West Iowa Chickasha, OK, United States",,
+00:17:0D:00:00:75:9D:58,00:10:EC:02:08:8C,Grady Memorial Hospital,"2220 West Iowa Chickasha, OK, United States",,
+00:17:0D:00:00:68:47:C2,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:73:F9:61,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:73:F9:70,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:74:01:15,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:74:01:2D,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:75:C7:BC,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:75:C7:FB,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:75:CB:4F,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:75:CB:76,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:75:CB:7A,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:75:CB:9F,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:75:CC:17,00:10:EC:02:08:8D,CVR Wynnewood Refinery Lab,"906 S. Powell Ave Wynnewood, OK, United States",,
+00:17:0D:00:00:75:9D:B5,00:10:EC:02:08:8F,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CB:A1,00:10:EC:02:08:8F,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:98:DA,00:10:EC:02:08:90,Intuitive Surgical,"25 Executive Blvd Orange, CT, United States",,
+00:17:0D:00:00:75:99:AE,00:10:EC:02:08:90,Intuitive Surgical,"25 Executive Blvd Orange, CT, United States",,
+00:17:0D:00:00:75:9B:54,00:10:EC:02:08:90,Intuitive Surgical,"25 Executive Blvd Orange, CT, United States",,
+00:17:0D:00:00:75:9B:ED,00:10:EC:02:08:90,Intuitive Surgical,"25 Executive Blvd Orange, CT, United States",,
+00:17:0D:00:00:75:9C:C3,00:10:EC:02:08:90,Intuitive Surgical,"25 Executive Blvd Orange, CT, United States",,
+00:17:0D:00:00:68:47:65,00:10:EC:02:08:92,Enerfab,"11861 Mosteller Cincinnati, OH, United States",,
+00:17:0D:00:00:68:47:69,00:10:EC:02:08:92,Enerfab,"11861 Mosteller Cincinnati, OH, United States",,
+00:17:0D:00:00:68:49:0C,00:10:EC:02:08:92,Enerfab,"11861 Mosteller Cincinnati, OH, United States",,
+00:17:0D:00:00:74:00:C1,00:10:EC:02:08:92,Enerfab,"11861 Mosteller Cincinnati, OH, United States",,
+00:17:0D:00:00:75:99:8C,00:10:EC:02:08:99,Chevron RTC Lab 31-3514,"100 Chevron Way Building 31 Richmond, CA, United States",,
+00:17:0D:00:00:75:CC:90,00:10:EC:02:08:99,Chevron RTC Lab 31-3514,"100 Chevron Way Building 31 Richmond, CA, United States",,
+00:17:0D:00:00:73:F4:D7,00:10:EC:02:08:9A,UF Health Shands,"888 Lane Jacksonville, FL, United States",,
+00:17:0D:00:00:74:00:A8,00:10:EC:02:08:9A,UF Health Shands,"888 Lane Jacksonville, FL, United States",,
+00:17:0D:00:00:75:9C:27,00:10:EC:02:08:9A,UF Health Shands,"888 Lane Jacksonville, FL, United States",,
+00:17:0D:00:00:75:C7:B0,00:10:EC:02:08:9A,UF Health Shands,"888 Lane Jacksonville, FL, United States",,
+00:17:0D:00:00:68:47:71,00:10:EC:02:08:A1,Albert Einstein College of Medicine Chanin Bld.,"1300 Morris Park Ave The Bronx, NY, United States",,
+00:17:0D:00:00:68:49:12,00:10:EC:02:08:A1,Albert Einstein College of Medicine Chanin Bld.,"1300 Morris Park Ave The Bronx, NY, United States",,
+00:17:0D:00:00:75:CD:38,00:10:EC:02:08:A1,Albert Einstein College of Medicine Chanin Bld.,"1300 Morris Park Ave The Bronx, NY, United States",,
+00:17:0D:00:00:74:01:34,00:10:EC:02:08:A4,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:99:30,00:10:EC:02:08:A4,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:8D,00:10:EC:02:08:A4,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:B7,00:10:EC:02:08:A4,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:BA,00:10:EC:02:08:A4,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:74:00:B7,00:10:EC:02:08:A5,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:99:90,00:10:EC:02:08:A5,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:9C:7C,00:10:EC:02:08:A5,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:97,00:10:EC:02:08:A5,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CD:02,00:10:EC:02:08:A5,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:74:00:A1,00:10:EC:02:08:A6,Our Next Energy,"42060 Ecorse Rd Van Buren TWP, MI, United States",,
+00:17:0D:00:00:75:CD:2D,00:10:EC:02:08:A6,Our Next Energy,"42060 Ecorse Rd Van Buren TWP, MI, United States",,
+00:17:0D:00:00:75:99:BF,00:10:EC:02:08:A7,Mercy Hospital - Watonga,"500 N Clarence Nash Blvd Watonga, OK, United States",,
+00:17:0D:00:00:75:99:D0,00:10:EC:02:08:A7,Mercy Hospital - Watonga,"500 N Clarence Nash Blvd Watonga, OK, United States",,
+00:17:0D:00:00:74:00:BB,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:75:99:93,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:75:9A:F5,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:75:9C:07,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:75:9C:D6,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:75:9D:34,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:75:9D:82,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:75:9D:B0,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:75:C7:EE,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:75:CF:32,00:10:EC:02:08:A8,Marathon Refining - Martinez Laboratory,"150 Solano Way Pacheco, CA, United States",1.1.8-r0,Active ≤2 wk
+00:17:0D:00:00:73:F9:5D,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:74:00:DF,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:9C:33,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:9C:AC,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:9D:E1,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:AC,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:B1,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:ED,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CB:4E,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CB:58,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CB:6C,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:E1,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:E3,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:F3,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:1C,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:27,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:31,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:38,00:10:EC:02:08:A9,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:9C:4E,00:10:EC:02:08:AA,OH Health Emergency Care - Obetz,"4335 Alum Creek Dr Columbus, OH, United States",,
+00:17:0D:00:00:75:9D:1A,00:10:EC:02:08:AA,OH Health Emergency Care - Obetz,"4335 Alum Creek Dr Columbus, OH, United States",,
+00:17:0D:00:00:68:69:80,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:68:77:52,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:71:74:B6,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:92,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:A3,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:C7:C6,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:11,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:F2,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CC:F8,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CD:14,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:04,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:13,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:CF:39,00:10:EC:02:08:AB,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",,
+00:17:0D:00:00:75:99:9F,00:10:EC:02:08:AC,OH Health Emergency Care - Reynoldsburg,"6960 East Main Reynoldsburg, OH, United States",,
+00:17:0D:00:00:75:9C:C5,00:10:EC:02:08:AC,OH Health Emergency Care - Reynoldsburg,"6960 East Main Reynoldsburg, OH, United States",,
+00:17:0D:00:00:75:99:08,00:10:EC:02:08:AD,HCA Florida Orange Park Inpatient Rehab,"1883 Kingsley Ave Orange Park, FL 32073, United States",,
+00:17:0D:00:00:75:99:C8,00:10:EC:02:08:AD,HCA Florida Orange Park Inpatient Rehab,"1883 Kingsley Ave Orange Park, FL 32073, United States",,
+00:17:0D:00:00:75:9C:49,00:10:EC:02:08:AD,HCA Florida Middleburg Emergency,"2560 Blanding BLVD Middleburg, FL 32068, United States",,
+00:17:0D:00:00:75:9C:52,00:10:EC:02:08:AD,HCA Florida Middleburg Emergency,"2560 Blanding BLVD Middleburg, FL 32068, United States",,
+00:17:0D:00:00:75:9C:54,00:10:EC:02:08:AD,HCA Florida Orange Park Inpatient Rehab,"1883 Kingsley Ave Orange Park, FL 32073, United States",,
+00:17:0D:00:00:75:9D:90,00:10:EC:02:08:AD,HCA Florida Middleburg Emergency,"2560 Blanding BLVD Middleburg, FL 32068, United States",,
+00:17:0D:00:00:75:9D:B3,00:10:EC:02:08:AD,HCA Florida Middleburg Emergency,"2560 Blanding BLVD Middleburg, FL 32068, United States",,
+00:17:0D:00:00:31:7E:AD,00:10:EC:02:08:AE,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",,Silent >6 mo
+00:17:0D:00:00:68:47:B5,00:10:EC:02:08:B0,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:69:1E:CB,00:10:EC:02:08:B0,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:74:00:B9,00:10:EC:02:08:B0,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:74:00:C2,00:10:EC:02:08:B0,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:74:00:F1,00:10:EC:02:08:B0,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:75:CC:D3,00:10:EC:02:08:B0,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:75:CD:0A,00:10:EC:02:08:B0,Forge Biologics,"3900 Grantz Rd Grove City, OH, United States",,
+00:17:0D:00:00:75:9B:55,00:10:EC:02:21:D5,UW-Madison-WIMR,"1111 Highland Ave Madison, WI 53705, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9B:59,00:10:EC:02:21:D5,UW-Madison-WIMR,"1111 Highland Ave Madison, WI 53705, United States",,Active ≤2 wk
+00:17:0D:00:00:75:CD:36,00:10:EC:02:21:D5,UW-Madison-WIMR,"1111 Highland Ave Madison, WI 53705, United States",,Active ≤2 wk
+00:17:0D:00:00:75:CC:1A,00:10:EC:02:21:D7,Minova,"585 Lodestone Way Tooele, UT 84074, United States",1.2.0-4,Jun–Nov 2026
+00:17:0D:00:00:75:CC:2D,00:10:EC:02:21:D7,Minova,"585 Lodestone Way Tooele, UT 84074, United States",1.2.0-4,Jun–Nov 2026
+00:17:0D:00:00:75:98:EB,00:10:EC:02:21:D8,Community Hospice of NE Florida - Worrall Way,"4715 Worrall Way Jacksonville, FL 32224, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:58,00:10:EC:02:21:D8,Community Hospice of NE Florida - Worrall Way,"4715 Worrall Way Jacksonville, FL 32224, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:4B,00:10:EC:02:21:D8,Community Hospice of NE Florida - Worrall Way,"4715 Worrall Way Jacksonville, FL 32224, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:01,00:10:EC:02:21:D8,Community Hospice of NE Florida - Ramona Blvd,"5450 Ramona Blvd Jacksonville, FL 32205, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:69:1D:75,00:10:EC:02:21:DB,Valen Labs,"2001 Junipero Serra Blvd Daly City, CA 94014, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:C7:D0,00:10:EC:02:21:DB,Valen Labs,"2001 Junipero Serra Blvd Daly City, CA 94014, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:74:00:F8,00:10:EC:02:21:DC,Hyliion Inc,"5130 River Valley Rd Milford, OH, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:68:47:FA,00:10:EC:02:21:DF,ST JOE WATER POLLUTN DEPT,"3500 State Route 759 Saint Joseph, MO 64504, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:6B,00:10:EC:02:21:DF,ST JOE WATER POLLUTN DEPT,"3500 State Route 759 Saint Joseph, MO 64504, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:FC,00:10:EC:02:21:E0,Daikin Faribault South Plant,"300 24th St NW Faribault, MN 55021, United States",,
+00:17:0D:00:00:75:9D:F1,00:10:EC:02:21:E0,Daikin Faribault South Plant,"300 24th St NW Faribault, MN 55021, United States",,
+00:17:0D:00:00:75:CB:75,00:10:EC:02:21:E6,UC Davis Health System - MidTown,"3160 Folsom Blvd Sacramento, CA 95816-5205, United States",1.2.0-4,No record
+00:17:0D:00:00:75:CC:87,00:10:EC:02:21:E6,UC Davis Health System - MidTown,"3160 Folsom Blvd Sacramento, CA 95816-5205, United States",1.2.0-4,No record
+00:17:0D:00:00:75:CC:C8,00:10:EC:02:21:E6,UC Davis Health System - MidTown,"3160 Folsom Blvd Sacramento, CA 95816-5205, United States",1.2.0-4,No record
+00:17:0D:00:00:75:CD:47,00:10:EC:02:21:E6,UC Davis Health System - MidTown,"3160 Folsom Blvd Sacramento, CA 95816-5205, United States",1.2.0-4,No record
+00:17:0D:00:00:68:47:E7,00:10:EC:02:21:EA,AIRGAS R&D,"184b Sandbank Rd Cheshire, CT, US",,Silent >6 mo
+00:17:0D:00:00:68:47:83,00:10:EC:02:21:EB,Profluent Bio,"5980 Horton St Ste 500 Emeryville, CA 94608, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:8B,00:10:EC:02:21:EB,Profluent Bio,"5980 Horton St Ste 500 Emeryville, CA 94608, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CD:18,00:10:EC:02:21:EB,Profluent Bio,"5980 Horton St Ste 500 Emeryville, CA 94608, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CD:1D,00:10:EC:02:21:EB,Profluent Bio,"5980 Horton St Ste 500 Emeryville, CA 94608, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:71:70:AD,00:10:EC:02:21:EE,Motiva,"2555 Savannah Avenue Port Arthur, TX, United States",,
+00:17:0D:00:00:75:98:F9,00:10:EC:02:21:F2,Stadler US,"5880 W 150 S Salt Lake City, UT 84104, United States",1.2.0-4,Jun–Nov 2026
+00:17:0D:00:00:75:99:C1,00:10:EC:02:21:F2,Stadler US,"5880 W 150 S Salt Lake City, UT 84104, United States",1.2.0-4,Jun–Nov 2026
+00:17:0D:00:00:75:9C:29,00:10:EC:02:21:F3,McLaren Oakland - Oxford ER,"385 N Lapeer Rd Oxford, MI, United States",,
+00:17:0D:00:00:75:9C:72,00:10:EC:02:21:F3,McLaren Oakland - Oxford ER,"385 N Lapeer Rd Oxford, MI, United States",,
+00:17:0D:00:00:75:9D:CC,00:10:EC:02:21:F3,McLaren Oakland - Oxford ER,"385 N Lapeer Rd Oxford, MI, United States",,
+00:17:0D:00:00:75:9D:D3,00:10:EC:02:21:F3,McLaren Oakland - Oxford ER,"385 N Lapeer Rd Oxford, MI, United States",,
+00:17:0D:00:00:75:9C:17,00:10:EC:02:21:F5,Varex Imaging Corporation,"1678 S Pioneer Rd Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:9C:60,00:10:EC:02:21:F5,Varex Imaging Corporation,"1678 S Pioneer Rd Salt Lake City, UT, United States",,
+00:17:0D:00:00:75:9C:9D,00:10:EC:02:21:F6,Motiva,"4241 Savannah Ave Port Arthur, TX, United States",,
+00:17:0D:00:00:75:9D:CE,00:10:EC:02:21:F6,Motiva,"4241 Savannah Ave Port Arthur, TX, United States",,
+00:17:0D:00:00:75:C7:C1,00:10:EC:02:21:F7,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:CC:AF,00:10:EC:02:21:F7,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:CD:1E,00:10:EC:02:21:F7,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:CD:26,00:10:EC:02:21:F7,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:9C:DF,00:10:EC:02:21:FB,Warm Springs Pet Hospital,"43962 Fremont Blvd Fremont, CA 94538, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CD:3C,00:10:EC:02:21:FB,Warm Springs Pet Hospital,"43962 Fremont Blvd Fremont, CA 94538, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:F0,00:10:EC:02:21:FD,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:FD,00:10:EC:02:21:FD,HF Sinclair Navajo,"501 E Main Artesia, NM, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:25,00:10:EC:02:21:FE,CP Chemical - Cedar Bayou Lab,"9500 East Freeway Baytown, TX 77521, United States",1.1.7-r19,Active ≤2 wk
+00:17:0D:00:00:75:9C:2F,00:10:EC:02:21:FE,CP Chemical - Cedar Bayou Lab,"9500 East Freeway Baytown, TX 77521, United States",1.1.7-r19,Active ≤2 wk
+00:17:0D:00:00:75:99:6D,00:10:EC:02:22:01,Harbor Hospice - Leila and Cyrus,"2065 E. Mt. Garfield Rd Muskegon, MI 49444, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:F8,00:10:EC:02:22:01,Harbor Hospice - Leila and Cyrus,"2065 E. Mt. Garfield Rd Muskegon, MI 49444, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:F9,00:10:EC:02:22:01,Harbor Hospice - Leila and Cyrus,"2065 E. Mt. Garfield Rd Muskegon, MI 49444, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:10,00:10:EC:02:22:05,ExxonMobil BTR BAM Weld Shop,"1001 S Airhart Drive Baytown, TX 77520, United States",,Jun–Nov 2026
+00:17:0D:00:00:75:9D:22,00:10:EC:02:22:05,ExxonMobil BTR BAM Weld Shop,"1001 S Airhart Drive Baytown, TX 77520, United States",,Jun–Nov 2026
+00:17:0D:00:00:75:9C:0D,00:10:EC:02:22:07,YESAC,"40 Yesac Dr Tallasee, AL 36078, United States",,
+00:17:0D:00:00:75:9C:0F,00:10:EC:02:22:07,YESAC,"40 Yesac Dr Tallasee, AL 36078, United States",,
+00:17:0D:00:00:74:01:26,00:10:EC:02:22:0D,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:C0,00:10:EC:02:22:0D,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:C7:FD,00:10:EC:02:22:0D,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:D4,00:10:EC:02:22:0D,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:84,00:10:EC:02:22:13,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:C7:8C,00:10:EC:02:22:13,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:C7:D3,00:10:EC:02:22:13,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:C7:D4,00:10:EC:02:22:13,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:B5,00:10:EC:02:22:13,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CF:24,00:10:EC:02:22:13,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:6A,00:10:EC:02:22:15,SEA Wire,"451 Lanier Rd Madison, AL, United States",,
+00:17:0D:00:00:75:9D:D8,00:10:EC:02:22:15,SEA Wire,"451 Lanier Rd Madison, AL, United States",,
+00:17:0D:00:00:75:9C:9F,00:10:EC:02:22:16,McLaren Greater Lansing - Grand Ledge Emergency,"6900 E Saginaw Hwy Grand Ledge, MI 48832, United States",,
+00:17:0D:00:00:75:9C:C9,00:10:EC:02:22:16,McLaren Greater Lansing - Grand Ledge Emergency,"6900 E Saginaw Hwy Grand Ledge, MI 48832, United States",,
+00:17:0D:00:00:75:9C:CA,00:10:EC:02:22:16,McLaren Greater Lansing - Grand Ledge Emergency,"6900 E Saginaw Hwy Grand Ledge, MI 48832, United States",,
+00:17:0D:00:00:75:9D:B9,00:10:EC:02:22:16,McLaren Greater Lansing - Grand Ledge Emergency,"6900 E Saginaw Hwy Grand Ledge, MI 48832, United States",,
+00:17:0D:00:00:74:01:17,00:10:EC:02:22:19,Three Bond,"6082 Schumacher Park Dr West Chester, OH, US",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CF:3A,00:10:EC:02:22:19,Three Bond,"6082 Schumacher Park Dr West Chester, OH, US",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:C7:86,00:10:EC:02:22:1A,Exalta,"130 Durham Dr Athens, AL 35611, United States",,
+00:17:0D:00:00:75:CC:6F,00:10:EC:02:22:1A,Exalta,"130 Durham Dr Athens, AL 35611, United States",,
+00:17:0D:00:00:75:9C:65,00:10:EC:02:22:20,Voith US Inc,"375 Byrd Ave Neenah, WI, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:FA,00:10:EC:02:22:20,Voith US Inc,"375 Byrd Ave Neenah, WI, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:AF,00:10:EC:02:22:21,Lincoln Tech - Grand Prairie,"2501 Arkansas Ln Grand Prairie, TX 75052, United States",,Silent >6 mo
+00:17:0D:00:00:75:C7:F1,00:10:EC:02:22:21,Lincoln Tech - Grand Prairie,"2501 Arkansas Ln Grand Prairie, TX 75052, United States",,Silent >6 mo
+00:17:0D:00:00:75:99:89,00:10:EC:02:22:25,Dupont,"693 Washington St Midland, MI 48640, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:BC,00:10:EC:02:22:25,Dupont,"693 Washington St Midland, MI 48640, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:D3,00:10:EC:02:22:25,Dupont,"693 Washington St Midland, MI 48640, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:DD,00:10:EC:02:22:25,Dupont,"693 Washington St Midland, MI 48640, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:E8,00:10:EC:02:22:25,Dupont,"693 Washington St Midland, MI 48640, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:A7,00:10:EC:02:22:25,Dupont,"693 Washington St Midland, MI 48640, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:74:01:11,00:10:EC:02:22:2A,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:99:73,00:10:EC:02:22:2A,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:99:85,00:10:EC:02:22:2A,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:9C:26,00:10:EC:02:22:2B,UCSF Reproductive Health Center,"499 Illinois St San Fancisco, CA 94158, United States",,
+00:17:0D:00:00:75:9D:C4,00:10:EC:02:22:2B,UCSF Reproductive Health Center,"499 Illinois St San Fancisco, CA 94158, United States",,
+00:17:0D:00:00:74:00:C4,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:99:55,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:99:B5,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9B:0D,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9C:2C,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9C:53,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9C:5F,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9C:96,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9C:F2,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9D:AC,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9D:EE,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9D:EF,00:10:EC:02:22:33,Monroe Energy LLC,"4101 Post Rd Trainer, PA 19061, United States",,
+00:17:0D:00:00:75:9C:7B,00:10:EC:02:22:34,OHIOHEALTH CANAL WINCHESTER,"625 West Waterloo St Canal Winchester, OH 43110, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9E:00,00:10:EC:02:22:34,OHIOHEALTH CANAL WINCHESTER,"625 West Waterloo St Canal Winchester, OH 43110, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:68:47:9E,00:10:EC:02:22:36,First Solar,"28157 Cedar Park Blvd Perrysburg, OH, United States",,Active ≤2 wk
+00:17:0D:00:00:68:7A:D3,00:10:EC:02:22:36,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,Active ≤2 wk
+00:17:0D:00:00:73:F9:5B,00:10:EC:02:22:36,First Solar,"28157 Cedar Park Blvd Perrysburg, OH, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:1A,00:10:EC:02:22:3E,Newport Animal Hospital,"333 Valley Road Middleton, RI 02842, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9D:DA,00:10:EC:02:22:3E,Newport Animal Hospital,"333 Valley Road Middleton, RI 02842, United States",,Active ≤2 wk
+00:17:0D:00:00:75:99:56,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:99:63,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:28,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:2B,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:34,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:36,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:50,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:57,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:E2,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9D:DF,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9E:05,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9E:08,00:10:EC:02:22:3F,Amspec Services LLC,"350 I-10 N Frontage Rd Sulphur, LA 70663, United States",,Active ≤2 wk
+00:17:0D:00:00:68:47:6C,00:10:EC:02:22:40,Erlanger Kennedy Outpatient,"900 East 3rd St Chattanooga, TN 37403, United States",,Active ≤2 wk
+00:17:0D:00:00:75:99:B3,00:10:EC:02:22:40,Erlanger Kennedy Outpatient,"900 East 3rd St Chattanooga, TN 37403, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9B:EC,00:10:EC:02:22:40,Erlanger Kennedy Outpatient,"900 East 3rd St Chattanooga, TN 37403, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9D:70,00:10:EC:02:22:40,Erlanger Kennedy Outpatient,"900 East 3rd St Chattanooga, TN 37403, United States",,Active ≤2 wk
+00:17:0D:00:00:75:C7:DF,00:10:EC:02:22:40,Erlanger Kennedy Outpatient,"900 East 3rd St Chattanooga, TN 37403, United States",,Active ≤2 wk
+00:17:0D:00:00:74:00:B4,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:19,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:48,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:5C,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:6C,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:89,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:0D,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:25,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:59,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:86,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:BF,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:E6,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:F5,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CB:59,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:42,00:10:EC:02:22:41,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:9F,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:FE,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CF:2F,00:10:EC:02:22:41,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:98:D9,00:10:EC:02:22:44,Opto International,"1325 N.Mittel Blvd Wood Dale, IL, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:06,00:10:EC:02:22:44,Opto International,"1325 N.Mittel Blvd Wood Dale, IL, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:45,00:10:EC:02:22:46,Abbott Laboratories NOC,"177 East County RD B St. Paul, MN 55117, United States",,Jun–Nov 2026
+00:17:0D:00:00:75:CC:22,00:10:EC:02:22:46,Abbott Laboratories NOC,"177 East County RD B St. Paul, MN 55117, United States",,Jun–Nov 2026
+00:17:0D:00:00:75:CC:C3,00:10:EC:02:22:46,Abbott Laboratories NOC,"177 East County RD B St. Paul, MN 55117, United States",,Jun–Nov 2026
+00:17:0D:00:00:75:CD:3A,00:10:EC:02:22:46,Abbott Laboratories NOC,"177 East County RD B St. Paul, MN 55117, United States",,Jun–Nov 2026
+00:17:0D:00:00:75:9C:82,00:10:EC:02:22:48,Ford EV Plant,"13700 W Michigan AVE Marshall, MI 49068, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:0F,00:10:EC:02:22:48,Ford EV Plant,"13700 W Michigan AVE Marshall, MI 49068, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:00,00:10:EC:02:22:4A,Woodard Curran,"20 Polhemus Ave Bridgewater, NJ 08807, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9D:BE,00:10:EC:02:22:4A,Woodard Curran,"20 Polhemus Ave Bridgewater, NJ 08807, United States",,Active ≤2 wk
+00:17:0D:00:00:75:99:62,00:10:EC:02:22:55,Valpo Health Center,"3800 Saint Mary Road Valparaiso, IN 46383, United States",,Jun–Nov 2026
+00:17:0D:00:00:75:CC:29,00:10:EC:02:22:55,Valpo Health Center,"3800 Saint Mary Road Valparaiso, IN 46383, United States",,Jun–Nov 2026
+00:17:0D:00:00:75:9D:1C,00:10:EC:02:22:57,GM Chemico Pontiac,"895 Joslyn Ave Pontiac, MI, United States",,
+00:17:0D:00:00:75:9D:FC,00:10:EC:02:22:57,GM Chemico Pontiac,"895 Joslyn Ave Pontiac, MI, United States",,
+00:17:0D:00:00:75:9C:3E,00:10:EC:02:22:5B,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:4B,00:10:EC:02:22:5B,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:7A,00:10:EC:02:22:5B,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:F3,00:10:EC:02:22:5B,E Dubuque Nitrogen Fertilizers,"16675 Hwy 20W East Dubuque, IL 61025, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:C7:DD,00:10:EC:02:22:61,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:75:CC:24,00:10:EC:02:22:61,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:75:CC:47,00:10:EC:02:22:61,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,Silent >6 mo
+00:17:0D:00:00:74:00:BC,00:10:EC:02:22:72,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:D4,00:10:EC:02:22:72,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:F0,00:10:EC:02:22:72,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9D:C3,00:10:EC:02:22:72,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:2E,00:10:EC:02:22:77,Laredo Emergency Room,"7510 McPhearson Laredo, TX 78045, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9D:F7,00:10:EC:02:22:77,Laredo Emergency Room,"7510 McPhearson Laredo, TX 78045, United States",,Active ≤2 wk
+00:17:0D:00:00:74:00:B3,00:10:EC:02:22:79,Friesland Campina,"40196 State Highway 10 Delhi, NY, United States",,
+00:17:0D:00:00:75:99:8D,00:10:EC:02:22:79,Friesland Campina,"40196 State Highway 10 Delhi, NY, United States",,
+00:17:0D:00:00:75:9C:56,00:10:EC:02:22:7F,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:E5,00:10:EC:02:22:7F,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9C:F9,00:10:EC:02:22:7F,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9D:CD,00:10:EC:02:22:7F,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:75:CC:E6,00:10:EC:02:22:7F,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:75:CD:27,00:10:EC:02:22:7F,Valero Ardmore,"1 Valero Way Ardmore, OK 73401, United States",,Active ≤2 wk
+00:17:0D:00:00:74:01:1A,00:10:EC:02:22:A3,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:75,00:10:EC:02:22:A3,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:C7:A8,00:10:EC:02:22:A3,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:86,00:10:EC:02:22:A3,Marathon Petroleum Corp,"8030 Crider Lane Catlettsburg, KY, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:70:D9:E6,00:10:EC:02:22:A8,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:75:98:E3,00:10:EC:02:22:CF,Immuno Mycologics,"2701 Corporate Center Drive Norman, OK 73069, United States",,Active ≤2 wk
+00:17:0D:00:00:75:9B:4B,00:10:EC:02:22:CF,Immuno Mycologics,"2701 Corporate Center Drive Norman, OK 73069, United States",,Active ≤2 wk
+00:17:0D:00:00:68:47:BF,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:2D,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:5B,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:7A,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:68,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:F0,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:C9,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CC:F9,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CD:04,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:CF:23,00:10:EC:02:22:D1,Deer Park Refinery Main Lab,"5900 TX 225 Deer Park, TX, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:0E,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:99:10,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9B:4A,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:63,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:A9,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9C:E0,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:02,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:03,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9D:B8,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:75:9E:06,00:10:EC:02:22:D2,Seaboard Energy,"1043 Road P Hugoton, KS 67951, United States",1.2.0-4,Active ≤2 wk
+00:17:0D:00:00:31:5B:80,00:10:EC:02:22:D3,Airgas AT&S Demo,"184 Sandbank Road Cheshire, CT 06410, United States",1.1.7-r19,Active ≤2 wk
+00:17:0D:00:00:59:C2:22,00:10:EC:02:22:D3,Airgas AT&S Demo,"184 Sandbank Road Cheshire, CT 06410, United States",1.1.7-r19,Active ≤2 wk
+00:17:0D:00:00:59:D6:C9,00:10:EC:02:22:D3,Airgas AT&S Demo,"184 Sandbank Road Cheshire, CT 06410, United States",1.1.7-r19,Active ≤2 wk
+00:17:0D:00:00:30:EB:D5,20:91:48:7C:E1:DA,Dollar Tree,"2505 S H ST BAKERSFIELD, CA, United States",,
+00:17:0D:00:00:59:A4:FA,20:91:48:7C:E1:DA,Dollar Tree,"2505 S H ST BAKERSFIELD, CA, United States",,
+00:17:0D:00:00:59:0D:C2,20:91:48:7D:12:46,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:68:47:BE,20:91:48:7D:12:46,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:59:0D:D7,20:91:48:7D:1E:37,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:30:68:E6,20:91:48:7D:64:A0,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:31:79:C6,20:91:48:7D:EA:AA,Dollar Tree,"1210 N LONG BEACH BLVD COMPTON, CA, United States",,
+00:17:0D:00:00:31:79:E0,50:65:83:27:2E:DF,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:31:7D:5A,50:65:83:27:2E:DF,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:75:9C:AA,50:65:83:27:2E:DF,Shinobi,"270 Littlefield Ave South San Francisco, CA, United States",,
+00:17:0D:00:00:75:9C:D3,50:65:83:27:2E:DF,Shinobi,"270 Littlefield Ave South San Francisco, CA, United States",,
+00:17:0D:00:00:59:AA:7B,5C:31:3E:03:20:64,NETID-3301,"NETID-3301  NETID-3301, CT, US",,
+00:17:0D:00:00:30:69:19,98:7B:F3:D5:3F:38,PARTY CITY,"215 DORSET STREET SOUTH BURLINGTON, VT, US",,
+00:17:0D:00:00:30:64:08,98:7B:F3:D9:60:4B,Airgas,"180 Sandbank RD Wallyworld, CT, US",,
+00:17:0D:00:00:30:64:88,98:7B:F3:D9:60:4B,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:68:47:E3,98:7B:F3:D9:7B:A8,Rave Gear,"425 Strempel Rd Seguin, TX, United States",,
+00:17:0D:00:00:69:1C:4A,98:7B:F3:D9:7B:A8,Rave Gear,"425 Strempel Rd Seguin, TX, United States",,
+00:17:0D:00:00:70:D9:D7,98:7B:F3:D9:7B:A8,Rave Gear,"425 Strempel Rd Seguin, TX, United States",,
+00:17:0D:00:00:70:E1:72,98:7B:F3:D9:7B:A8,Rave Gear,"425 Strempel Rd Seguin, TX, United States",,
+00:17:0D:00:00:75:98:F7,98:7B:F3:D9:A8:F0,Bay Metal Works,"2929 Walker Dr Green Bay, WI, United States",,
+00:17:0D:00:00:75:CB:65,98:7B:F3:D9:A8:F0,Bay Metal Works,"2929 Walker Dr Green Bay, WI, United States",,
+00:17:0D:00:00:75:CD:46,98:7B:F3:D9:A8:F0,Bay Metal Works,"2929 Walker Dr Green Bay, WI, United States",,
+00:17:0D:00:00:73:F9:72,98:7B:F3:D9:A8:F8,Cimolai HY LLC,"500 Paul Clark Dr Olean, NY, United States",,
+00:17:0D:00:00:75:CC:1C,98:7B:F3:D9:A8:F8,Cimolai HY LLC,"500 Paul Clark Dr Olean, NY, United States",,
+00:17:0D:00:00:74:00:E2,A8:1B:6A:64:5D:FF,Corteva Agriscience,"9330 Zionsville Rd Indianapolis, IN, US",,
+00:17:0D:00:00:74:00:EC,A8:1B:6A:64:5D:FF,Corteva Agriscience,"9330 Zionsville Rd Indianapolis, IN, US",,
+00:17:0D:00:00:68:47:DD,A8:1B:6A:74:11:DE,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:72:0F,A8:1B:6A:7A:7B:07,AIRGAS R&D,"180 sandbanjk st CHESHIRE, CT, United States",,
+00:17:0D:00:00:73:F9:7D,A8:1B:6A:7A:7B:07,University of Dayton Research Institute,"1700 S Patterson Blvd. Dayton, OH, US",,
+00:17:0D:00:00:31:7A:FB,A8:1B:6A:7A:7F:01,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:47:9B,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:68:47:D0,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:69:1D:73,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:70:E5:52,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:71:73:65,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:74:00:BE,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:75:CB:8D,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:75:CB:93,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:75:CC:41,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:75:CC:DF,A8:1B:6A:7A:80:DD,Amspec Services LLC,"4665 Jerry Ware Drive Beaumont, TX, United States",,
+00:17:0D:00:00:75:9D:B4,A8:1B:6A:7A:84:D8,Rice Lake Weighing Systems,"265 Logan St Fernley, NV, United States",,
+00:17:0D:00:00:75:CC:14,A8:1B:6A:7A:84:D8,Rice Lake Weighing Systems,"265 Logan St Fernley, NV, United States",,
+00:17:0D:00:00:59:AB:E1,A8:1B:6A:7A:E5:AD,AirLiquide GPC,"11 rue de la croix blanche Les Loges en Josas, PA, US",,
+00:17:0D:00:00:59:AD:FA,A8:1B:6A:7A:E5:AD,AirLiquide GPC,"11 rue de la croix blanche Les Loges en Josas, France",,
+AP:0C:AM:00:00:00:00:08,AP:CO:NC:00:00:05,1Airgas1,"14 Cheshire Lane Cheshire, CT, United States",,
+AP:0C:AM:00:00:00:00:10,AP:CO:NC:00:00:06,1Airgas1,"1 Aidan Street Town, IL, United States",,
+00:17:0D:00:00:30:0C:83,C4:BE:84:E0:62:64,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:31:5B:98,C4:BE:84:E0:62:64,Airgas_r_N_d,"30 30 30, CT, US",,
+00:17:0D:00:00:30:65:46,C4:BE:84:E9:F3:81,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:59:A6:A0,C4:BE:84:F2:A3:B4,Dollar Tree,"2970 COCHRAN ST SIMI VALLEY, CA, United States",,
+00:17:0D:00:00:59:AA:60,C4:BE:84:F2:A3:B4,Tester,"1  1, CT, US",,
+00:17:0D:00:00:30:0E:43,C4:BE:84:F2:A3:EE,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:58:16:42,C4:BE:84:F2:A3:EE,NETID-1033,"1 Main Street WallyWorld, CT, US",,
+00:17:0D:00:00:59:07:84,C4:BE:84:F2:A3:EE,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:59:AA:8F,C4:BE:84:F2:A3:EE,NETID-1033,"1 Wallyworld Cheshire, CT, US",,
+00:17:0D:00:00:59:B0:57,C4:BE:84:F2:A3:EE,Airgas,"1 WallyWorld Cheshire, CT, United States",,
+00:17:0D:00:00:30:68:B5,C4:BE:84:F2:AD:65,1Airgas1,"16 Pearl North Branford, CT, United States",,
+00:17:0D:00:00:30:EC:14,C4:BE:84:F2:F7:7C,Airgas R&D Test,"180a Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:A9:2C,C4:BE:84:F2:F7:7C,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:B0:28,C4:BE:84:F2:F7:7C,Airgas_r_N_d,"180b Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:68:69:F7,C4:BE:84:F2:F7:7C,AIRGAS R&D,"180b Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:0D:F3,C4:BE:84:F2:FA:5C,HEB,"646 SOUTH FLORES STREET SAN ANTONIO, TX, US",,
+00:17:0D:00:00:59:0D:F6,C4:BE:84:F3:01:A1,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:68:C6,C4:BE:84:F3:01:A1,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:68:7B:D5,C4:BE:84:F3:01:A1,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:01:23:45:67:D1,CS:XX:XX:XX:XX:XX,Me Inc 23 accel,"180 Sandbank Rd Cheshire, CT, US",,
+00:01:23:45:67:D2,CS:XX:XX:XX:XX:XX,Me Inc 24 accel,"180 Sandbank Rd Cheshire, CT, US",,
+TE:ST:AS:18:07:11:00:AA,CS:XX:XX:XX:XX:XX,Airgas,"180 Sandbank Rd Cheshire, CT, US",,
+TE:ST:PC:18:07:10:00:AA,CS:XX:XX:XX:XX:XX,1Airgas1,"14 Cheshire Lane Cheshire, CT, United States",,
+TE:ST:18:07:16:03,D0:5F:B8:1B:BC:0F,Airgas_r_N_d,"180 sandbank rd cheshire, CT, US",,
+00:17:0D:00:00:31:7A:30,D0:5F:B8:1B:BD:B3,Airgas_r_N_d,"30 30 30, CT, US",,
+00:17:0D:00:00:30:64:E9,D0:5F:B8:1B:CB:BB,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:30:68:9E,D0:5F:B8:1B:CB:BB,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:69:1D:77,D0:5F:B8:1B:CB:BB,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:75:CC:DE,D0:5F:B8:1B:CB:BB,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:59:AA:4D,D0:5F:B8:1B:E5:FE,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:59:D6:E9,D0:5F:B8:1B:F7:FA,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:AE:09,E0:E5:CF:12:66:FD,Dollar Tree,"7890 WHITE LN BAKERSFIELD, CA, United States",,
+00:17:0D:00:00:59:AE:33,E0:E5:CF:12:66:FD,Dollar Tree,"7890 WHITE LN BAKERSFIELD, CA, United States",,
+00:17:0D:00:00:59:A3:CB,E0:E5:CF:12:69:23,Dollar Tree,"19339 SOLEDAD CANYON RD SANTA CLARITA, CA, United States",,
+00:17:0D:00:00:59:A7:58,E0:E5:CF:12:69:23,Dollar Tree,"19339 SOLEDAD CANYON RD SANTA CLARITA, CA, United States",,
+00:17:0D:00:00:59:A9:76,E0:E5:CF:12:6B:67,Dollar Tree,"15867 PINES BLVD PEMBROKE PINES, FL, United States",,
+00:17:0d:00:00:31:5c:e1,E0:E5:CF:12:96:31,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0d:00:00:59:c2:1c,E0:E5:CF:12:96:31,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0D:00:00:59:A9:C1,E0:E5:CF:12:B2:C1,Dollar Tree,"801 EAST AVE CHICO, CA, United States",,
+00:17:0D:00:00:59:AB:B2,E0:E5:CF:12:B2:C1,Dollar Tree,"801 EAST AVE CHICO, CA, United States",,
+00:17:0D:00:00:59:AB:C8,E0:E5:CF:12:D0:24,Dollar Tree,"2025 RIVER RD EUGENE, OR, United States",,
+00:17:0D:00:00:59:B0:3B,E0:E5:CF:12:D0:24,Dollar Tree,"2025 RIVER RD EUGENE, OR, United States",,
+00:17:0D:00:00:68:47:A0,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:68:47:AF,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:68:47:B3,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:73:F4:EA,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:73:F9:71,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:73:F9:73,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:74:00:91,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:74:00:BF,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:74:00:CD,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:74:00:DD,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:74:00:F4,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:74:01:2A,E0:E5:CF:12:D2:76,Leco,"3000 Lakeview Ave St. Joseph, MI, United States",,
+00:17:0D:00:00:75:99:8A,E0:E5:CF:12:E0:82,Propeller Bio Inc,"1400 Bridge PKWY Ste 202 Redwood City, CA, United States",,
+00:17:0D:00:00:75:9D:23,E0:E5:CF:12:E0:82,Propeller Bio Inc,"1400 Bridge PKWY Ste 202 Redwood City, CA, United States",,
+00:17:0D:00:00:75:9C:F1,E0:E5:CF:13:68:5F,Rockslide Engineering,"2561 North 200 West Logan, UT, US",,
+00:17:0D:00:00:75:9D:76,E0:E5:CF:13:68:5F,Rockslide Engineering,"2561 North 200 West Logan, UT, US",,
+00:17:0D:00:00:59:A9:39,E0:E5:CF:14:3C:FB,Dollar Tree,"1321 MARVIN RD NE LACEY, WA, United States",,
+00:17:0D:00:00:59:AE:51,E0:E5:CF:14:62:8F,Dollar Tree,"596 W 49TH ST HIALEAH, FL, United States",,
+00:17:0D:00:00:59:B0:45,E0:E5:CF:14:62:8F,Dollar Tree,"596 W 49TH ST HIALEAH, FL, United States",,
+00:17:0D:00:00:59:A5:0F,E0:E5:CF:14:67:1C,Dollar Tree,"17930 MAGNOLIA ST FOUNTAIN VALLEY, CA, United States",,
+00:17:0D:00:00:31:7A:28,E0:E5:CF:14:87:2F,Dollar Tree,"7610 ALAMEDA ST WALNUT PARK, CA, United States",,
+00:17:0D:00:00:59:A8:5E,E0:E5:CF:14:87:2F,Dollar Tree,"7610 ALAMEDA ST WALNUT PARK, CA, United States",,
+00:17:0D:00:00:59:A8:1D,E0:E5:CF:15:25:CF,Dollar Tree,"9000 RAINER AVE S SEATTLE, WA, United States",,
+00:17:0D:00:00:30:EB:ED,E0:E5:CF:15:74:DE,Airgas,"184 Sandbank Cheshire, CT 06410, United States",,
+00:17:0D:00:00:59:AA:41,E0:E5:CF:15:74:DE,NETID-3201,"1  1, CT, US",,
+00:17:0D:00:00:59:AA:4A,E0:E5:CF:15:74:DE,Airgas,"180 Sandbank RD Wallyworld, CT, US",,
+00:17:0D:00:00:59:AA:86,E0:E5:CF:15:74:DE,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:AA:91,E0:E5:CF:15:74:DE,NETID-1033,"1 1 Wallyworld, CT, United States",,
+00:17:0D:00:00:59:D6:B4,E0:E5:CF:15:74:DE,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:68:48:1A,E0:E5:CF:17:11:6B,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:AF:88,E0:E5:CF:17:13:D1,Dollar Tree,"19709 HIGHWAY 99 LYNNWOOD, WA, United States",,
+00:17:0D:00:00:59:AE:F9,E0:E5:CF:17:1D:E2,Dollar Tree,"1010 MAIN ST WATSONVILLE, CA, United States",,
+00:17:0D:00:00:59:A5:08,E0:E5:CF:19:02:F7,Dollar Tree,"20936 Roscoe Blvd Canoga Park, CAM, US",,
+00:17:0D:00:00:59:A9:CA,E0:E5:CF:19:0D:95,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:47:AE,E0:E5:CF:19:50:63,Cimolai HY LLC,"500 Paul Clark Dr Olean, NY, United States",,
+00:17:0D:00:00:68:47:B0,E0:E5:CF:19:50:63,Cimolai HY LLC,"500 Paul Clark Dr Olean, NY, United States",,
+00:17:0D:00:00:59:A9:0E,E0:E5:CF:19:53:4C,Dollar Tree,"2769 WOLFCREEK PKWY MEMPHIS, TN, United States",,
+00:17:0D:00:00:59:A6:A1,E0:E5:CF:19:DA:38,Dollar Tree,"150 N SAN TOMAS AQUINO RD CAMPBELL, CA, United States",,
+00:17:0D:00:00:59:D6:66,E0:E5:CF:19:DA:38,Dollar Tree,"150 N SAN TOMAS AQUINO RD CAMPBELL, CA, United States",,
+00:17:0D:00:00:31:7A:1A,E0:E5:CF:19:DA:46,Dollar Tree,"19337 VICTORY BLVD TARZANA, CA, United States",,
+00:17:0D:00:00:59:AB:C0,E0:E5:CF:19:DA:46,Dollar Tree,"19337 VICTORY BLVD TARZANA, CA, United States",,
+00:17:0D:00:00:31:7A:34,E0:E5:CF:19:DE:47,Dollar Tree,"5041 ALMADEN EXPY SAN JOSE, CA, United States",,
+00:17:0D:00:00:59:A3:61,E0:E5:CF:19:DE:47,Dollar Tree,"5041 ALMADEN EXPY SAN JOSE, CA, United States",,
+00:17:0D:00:00:59:A4:A6,E0:E5:CF:19:EB:C1,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:30:EB:DB,E0:E5:CF:19:FE:EB,JORDANS FLOWER STORE,"123 ABC STREET LARGO, FL, US",,
+00:17:0D:00:00:30:EB:EB,E0:E5:CF:19:FE:EB,ARS LARGO,"1234 TEST ST LARGO, FL, US",,
+00:17:0D:00:00:30:EB:EC,E0:E5:CF:19:FE:EB,ARS LARGO,"1 TEST ST LARGO, FL, US",,
+00:17:0D:00:00:30:EC:01,E0:E5:CF:19:FE:EB,ARS LARGO,"1234 TEST ST LARGO, FL, US",,
+00:17:0D:00:00:30:ED:0E,E0:E5:CF:19:FE:EB,ARS LARGO,"123 TEST ST LARGO, FL, US",,
+00:17:0D:00:00:59:A3:C5,E0:E5:CF:19:FE:EB,PHOTOSHOOT,"1 WEST HWY 1 CHERRY HILL, PA, US",,
+00:17:0D:00:00:59:AF:9E,E0:E5:CF:19:FE:EB,PHOTOSHOOT,"123 WEST STREET CHERRY HILL, PA, US",,
+00:17:0D:00:00:59:A3:C4,E0:E5:CF:1A:2C:FC,PHOTOSHOOT,"12 XYZ STREET CHERRY HILL, PA, US",,
+00:17:0D:00:00:31:7A:31,E0:E5:CF:1A:4D:82,Dollar Tree,"12110 S US HIGHWAY 71 GRANDVIEW, MO, US",,
+00:17:0D:00:00:59:CC:52,E0:E5:CF:1A:4D:82,Dollar Tree,"12110 S US HIGHWAY 71 GRANDVIEW, MO, US",,
+00:17:0D:00:00:59:A5:19,E0:E5:CF:1A:4D:8E,Dollar Tree,"801 S UNIVERSITY DR PLANTATION, FL, United States",,
+00:17:0D:00:00:59:A3:84,E0:E5:CF:1A:52:DD,Dollar Tree,"560 TRES PINOS RD HOLISTER, CA, United States",,
+00:17:0D:00:00:59:A3:DA,E0:E5:CF:1A:55:81,Dollar Tree,"3842 AUSTIN PEAY HWY MEMPHIS, TN, United States",,
+00:17:0D:00:00:59:A8:52,E0:E5:CF:1A:55:81,Dollar Tree,"3842 AUSTIN PEAY HWY MEMPHIS, TN, United States",,
+00:17:0D:00:00:59:A5:9D,E0:E5:CF:1A:55:9B,Primoris Belgium - BE,"90 Zone A6 Technologiepark 9052 Gent, Belgium",,
+00:17:0D:00:00:59:A7:59,E0:E5:CF:1A:55:9B,Primoris Belgium - BE,"90 Zone A6 Technologiepark 9052 Ghent, Belgium",,
+00:17:0D:00:00:59:A8:48,E0:E5:CF:1A:55:E2,Dollar Tree,"1039 BETHEL AVE PORT ORCHARD, WA, United States",,
+00:17:0D:00:00:31:79:AC,E0:E5:CF:1A:55:F1,Dollar Tree,"900 SAN FERNANDO RD SAN FERNANDO, CA, United States",,
+00:17:0D:00:00:31:7A:F6,E0:E5:CF:1A:55:F1,Dollar Tree,"12144 MAGNOLIA BLVD VALLEY VILLAGE, CA, United States",,
+00:17:0D:00:00:59:AF:E2,E0:E5:CF:1A:55:F2,Dollar Tree,"132 E COMPTON BLVD COMPTON, CA, United States",,
+00:17:0D:00:00:59:A9:03,E0:E5:CF:1A:5B:06,Dollar Tree,"3345 BUFORD HWY NE ATLANTA, GA, United States",,
+0C:00:0D:00:00:30:68:F2,E0:E5:CF:1A:5B:06,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:59:A3:B7,E0:E5:CF:1A:5B:41,Dollar Tree,"5939 S GOLDENROD RD ORLANDO, FL, United States",,
+00:17:0D:00:00:59:A3:3B,E0:E5:CF:1A:60:3C,Dollar Tree,"1000 PLAZA DR KISSIMMEE, FL, United States",,
+00:17:0D:00:00:59:A3:DB,E0:E5:CF:1A:60:3C,Dollar Tree,"1000 PLAZA DR KISSIMMEE, FL, United States",,
+00:17:0D:00:00:59:A9:51,E0:E5:CF:1A:60:54,Dollar Tree,"811 N LA BREA AVE INGLEWOOD, CA, United States",,
+00:17:0D:00:00:59:AF:F5,E0:E5:CF:1A:62:8B,Dollar Tree,"3907 BRIDGEPORT WAY W UNIVERSITY PLACE, WA, United States",,
+00:17:0D:00:00:59:D7:04,E0:E5:CF:1A:66:38,Dollar Tree,"7810 PORTLAND AVE S Bloomington, MN, US",,
+00:17:0D:00:00:59:A7:5E,E0:E5:CF:1A:66:46,Dollar Tree,"1441 N MAIN ST SALINAS, CA, US",,
+00:17:0D:00:00:59:A8:EF,E0:E5:CF:1A:66:6E,Dollar Tree,"10432 SE KENT KANGLEY RD KENT, WA, United States",,
+00:17:0D:00:00:59:AA:56,E0:E5:CF:1A:66:76,Dollar Tree,"4880 LOWER ROSWELL RD MARIETTA, GA, United States",,
+00:17:0D:00:00:59:AE:05,E0:E5:CF:1A:66:76,Dollar Tree,"4880 LOWER ROSWELL RD MARIETTA, GA, United States",,
+00:17:0D:00:00:59:B0:37,E0:E5:CF:1A:67:42,Dollar Tree,"1901 S TELEPHONE RD MOORE, OK, United States",,
+00:17:0D:00:00:30:EB:B2,E0:E5:CF:1A:67:5B,Dollar Tree,"3476 PLAZA AVE STE 101 MEMPHIS, TN, United States",,
+00:17:0D:00:00:59:A8:ED,E0:E5:CF:1A:67:5B,Dollar Tree,"3476 PLAZA AVE STE 101 MEMPHIS, TN, United States",,
+00:17:0D:00:00:59:AA:9E,E0:E5:CF:1A:B4:DC,NETID-3101,"1  1, CT, US",,
+00:17:0D:00:00:59:B0:4A,E0:E5:CF:1A:B4:DC,NETID-3101,"1  1, CT, US",,
+00:17:0D:00:00:59:A4:B4,E0:E5:CF:1A:B8:0A,Dollar Tree,"2340 N IMPERIAL AVE CALEXICO, CA, United States",,
+00:17:0D:00:00:59:CD:EF,E0:E5:CF:1A:B8:0A,Dollar Tree,"2340 N IMPERIAL AVE CALEXICO, CA, United States",,
+00:17:0D:00:00:68:47:63,E0:E5:CF:1A:C5:8D,UC Berkeley,"2000 Carleton St Berkeley, CA 94720, United States",,
+00:17:0D:00:00:75:9C:3D,E0:E5:CF:1A:C5:8D,UC Berkeley,"2000 Carleton St Berkeley, CA 94720, United States",,
+00:17:0D:00:00:75:9C:4F,E0:E5:CF:1B:27:6A,Ensign Bickford Simsbury,"640 Hopmeadow St. Simsbury, CT, US",,
+00:17:0D:00:00:75:9D:98,E0:E5:CF:1B:27:6A,Ensign Bickford Simsbury,"640 Hopmeadow St. Simsbury, CT, US",,
+00:17:0D:00:00:75:9C:09,E0:E5:CF:1B:34:66,EZ-GAZ Testing Remotes,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:59:0D:F9,E0:E5:CF:1B:7A:C9,CLOSE HARBOUR,"CLOSE HARBOUR CHESHIRE, CT, US",,
+00:17:0D:00:00:59:AD:5B,E0:E5:CF:1B:7F:A1,Dollar Tree,"2789 LANCASTER DR NE SALEM, OR, United States",,
+00:17:0D:00:00:31:79:D9,E0:E5:CF:1B:91:0C,Dollar Tree,"10337 FOLSOM BLVD RANCHO CORDOVA, CA, United States",,
+00:17:0D:00:00:59:D0:23,E0:E5:CF:1B:91:0C,Dollar Tree,"10337 FOLSOM BLVD RANCHO CORDOVA, CA, United States",,
+00:17:0D:00:00:31:5C:B8,E0:E5:CF:1B:BA:E9,Dollar Tree,"2525 W WHEATLAND RD DALLAS, TX, United States",,
+00:17:0D:00:00:30:EB:BB,E0:E5:CF:1B:C1:3B,Dollar Tree,"3702 HWY 83 LAREDO, TX, United States",,
+00:17:0D:00:00:59:AE:62,E0:E5:CF:1B:C1:3B,Dollar Tree,"3702 HWY 83 LAREDO, TX, United States",,
+00:17:0D:00:00:59:A9:23,E0:E5:CF:1B:C3:3D,Dollar Tree,"2104 HARRISON AVE NW OLYMPIA, WA, United States",,
+00:17:0D:00:00:59:AB:B1,E0:E5:CF:1B:C3:61,Dollar Tree,"2601 OAKDALE RD MODESTO, CA, United States",,
+00:17:0D:00:00:59:A6:90,E0:E5:CF:1B:C5:90,Dollar Tree,"20721 S DIXIE HWY MIAMI, FL, United States",,
+00:17:0D:00:00:59:A9:45,E0:E5:CF:1B:C5:90,Dollar Tree,"20721 S DIXIE HWY MIAMI, FL, United States",,
+00:17:0D:00:00:59:A8:35,E0:E5:CF:1B:C5:D4,Dollar Tree,"4300 S CENTRAL AVE LOS ANGELES, CA, United States",,
+00:17:0D:00:00:59:AE:4F,E0:E5:CF:1B:C5:D4,Dollar Tree,"4300 S CENTRAL AVE LOS ANGELES, CA, United States",,
+00:17:0D:00:00:59:A7:DD,E0:E5:CF:1B:C5:D6,Dollar Tree,"968 SW 8TH ST MIAMI, FL, United States",,
+00:17:0D:00:00:59:AE:65,E0:E5:CF:1B:C5:D6,Dollar Tree,"968 SW 8TH ST MIAMI, FL, United States",,
+00:17:0D:00:00:59:A8:07,E0:E5:CF:1B:C5:DC,Dollar Tree,"1300 GATEWAY PLZ MIDWEST CITY, OK, United States",,
+00:17:0D:00:00:75:9C:DE,E0:E5:CF:1B:D8:96,Waupaca Foundry Inc,"406 N Division St Waupaca, WI 54981, United States",,
+00:17:0D:00:00:75:9D:33,E0:E5:CF:1B:D8:96,Waupaca Foundry Inc,"406 N Division St Waupaca, WI 54981, United States",,
+00:17:0D:00:00:68:48:02,E0:E5:CF:1C:18:77,Amspec Services LLC,"2004 Victoria Ln Freeport, TX, United States",,
+00:17:0D:00:00:69:1C:3C,E0:E5:CF:1C:18:77,Amspec Services LLC,"2004 Victoria Ln Freeport, TX, United States",,
+00:17:0D:00:00:69:1C:52,E0:E5:CF:1C:18:77,Amspec Services LLC,"2004 Victoria Ln Freeport, TX, United States",,
+00:17:0D:00:00:69:29:5C,E0:E5:CF:1C:18:77,Amspec Services LLC,"2004 Victoria Ln Freeport, TX, United States",,
+00:17:0D:00:00:70:D9:C9,E0:E5:CF:1C:18:77,Amspec Services LLC,"2004 Victoria Ln Freeport, TX, United States",,
+00:17:0D:00:00:70:D9:D2,E0:E5:CF:1C:18:77,Amspec Services LLC,"2004 Victoria Ln Freeport, TX, United States",,
+00:17:0D:00:00:70:E4:2C,E0:E5:CF:1C:18:77,Amspec Services LLC,"2004 Victoria Ln Freeport, TX, United States",,
+00:17:0D:00:00:75:9B:49,E0:E5:CF:1C:18:77,Amspec Services LLC,"2004 Victoria Ln Freeport, TX, United States",,
+00:17:0D:00:00:75:99:99,E0:E5:CF:1C:8F:1C,Lyten,"145 Baytech Drive San Jose, CA, United States",,
+00:17:0D:00:00:75:99:A0,E0:E5:CF:1C:8F:1C,Lyten,"145 Baytech Drive San Jose, CA, United States",,
+00:17:0D:00:00:69:1D:B5,E0:E5:CF:1C:96:11,AIRGAS R&D,"184 Sandbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:75:CD:37,E0:E5:CF:1C:96:11,Test Company,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:30:EB:B9,E0:E5:CF:1C:E9:9F,Dollar Tree,"1075 S GREEN VALLEY RD WATSONVILLE, CA, United States",,
+00:17:0D:00:00:59:A5:21,E0:E5:CF:1C:E9:9F,Dollar Tree,"1075 S GREEN VALLEY RD WATSONVILLE, CA, United States",,
+00:17:0D:00:00:59:A9:2F,E0:E5:CF:1C:F4:AF,Dollar Tree,"1614 SW 74TH ST OKLAHOMA CITY, OK, United States",,
+00:17:0D:00:00:59:AD:79,E0:E5:CF:1C:F4:AF,Dollar Tree,"1614 SW 74TH ST OKLAHOMA CITY, OK, United States",,
+00:17:0D:00:00:31:6F:93,E0:E5:CF:1D:0F:65,Airgas_r_N_d,"30 30 30, CT, US",,
+00:17:0D:00:00:30:F1:C6,E0:E5:CF:B7:C4:4F,Dollar Tree,"4445 N EXPRESSWAY BROWNSVILLE, TX, United States",,
+00:17:0D:00:00:59:A8:B1,E0:E5:CF:B7:C4:4F,Dollar Tree,"4445 N EXPRESSWAY BROWNSVILLE, TX, United States",,
+00:17:0D:00:00:59:D6:F9,E0:E5:CF:B7:C9:9D,Dollar Tree,"5540 SNELL AVE SAN JOSE, CA, United States",,
+00:17:0D:00:00:59:D6:E1,E0:E5:CF:B7:C9:C2,Dollar Tree,"16933 SE 272ND ST COVINGTON, WA, United States",,
+00:17:0D:00:00:30:63:F1,E0:E5:CF:B7:D5:22,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:59:B0:1C,E0:E5:CF:B7:DB:AD,Dollar Tree,"4041 SW 152ND AVE MIAMI, FL, United States",,
+00:17:0D:00:00:59:CC:73,E0:E5:CF:B7:DB:AD,R&D,"180 Sand Bank Road Cheshire, CT, US",,
+00:17:0D:00:00:75:98:D7,E0:E5:CF:BC:32:56,Caribou Biosciences,"2929 7th St Ste 105 Berkeley, CA, United States",,
+00:17:0D:00:00:75:99:9D,E0:E5:CF:BC:32:56,Caribou Biosciences,"2929 7th St Ste 105 Berkeley, CA, United States",,
+00:17:0D:00:00:75:99:D5,E0:E5:CF:BC:32:56,Caribou Biosciences,"2929 7th St Ste 105 Berkeley, CA, United States",,
+00:17:0D:00:00:75:9C:08,E0:E5:CF:BC:32:56,Caribou Biosciences,"2929 7th St Ste 105 Berkeley, CA, United States",,
+00:17:0D:00:00:75:9C:12,E0:E5:CF:BC:32:56,Caribou Biosciences,"2929 7th St Ste 105 Berkeley, CA, United States",,
+00:17:0D:00:00:75:9D:81,E0:E5:CF:BC:32:56,Caribou Biosciences,"2929 7th St Ste 105 Berkeley, CA, United States",,
+00:17:0D:00:00:75:9D:83,E0:E5:CF:BC:32:56,Caribou Biosciences,"2929 7th St Ste 105 Berkeley, CA, United States",,
+00:17:0D:00:00:75:9D:C7,E0:E5:CF:BC:32:56,Caribou Biosciences,"2929 7th St Ste 105 Berkeley, CA, United States",,
+00:17:0D:00:00:31:7E:B3,E0:E5:CF:BC:32:60,Airgas Cheshire,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0d:00:00:68:77:dd,E0:E5:CF:BC:32:60,Airgas Cheshire,"184 Sandbank Rd Cheshire, CT, United States",,
+00:17:0D:00:00:71:35:F7,E0:E5:CF:BC:33:7A,Yale University Animal Research Center,"1 Gilbert St New Haven, CT 06519, United States",,
+00:17:0D:00:00:71:75:19,E0:E5:CF:BC:33:7A,Yale University Animal Research Center,"1 Gilbert St New Haven, CT 06519, United States",,
+00:17:0D:00:00:75:CC:66,E0:E5:CF:BC:35:4B,Yale University Animal Research Center,"300 George St Room 1114 New Haven, CT, United States",,
+00:17:0D:00:00:75:CD:0F,E0:E5:CF:BC:35:4B,Yale University Animal Research Center,"300 George St Room 1114 New Haven, CT, United States",,
+00:17:0D:00:00:75:9D:92,E0:E5:CF:BC:3B:AA,Central Ohio Urology Surgery Center,"701 Tech Center Dr Gahanna, OH, United States",,
+00:17:0D:00:00:75:BE:7F,E0:E5:CF:BC:3B:AA,Central Ohio Urology Surgery Center,"701 Tech Center Dr Gahanna, OH, United States",,
+00:17:0D:00:00:59:AD:2C,E0:E5:CF:BC:43:0E,PTC,"1 1 1, ID, US",,
+00:17:0D:00:00:59:AF:CF,E0:E5:CF:BF:A6:14,Dollar Tree,"175 GOODMAN RD W SOUTHAVEN, MS, United States",,
+00:17:0D:00:00:59:A5:7F,E0:E5:CF:BF:A6:42,Dollar Tree,"13120 US HIGHWAY 301 S RIVERVIEW, FL, United States",,
+00:17:0D:00:00:59:AB:DE,E0:E5:CF:BF:A6:42,Dollar Tree,"13120 US HIGHWAY 301 S RIVERVIEW, FL, United States",,
+00:17:0D:00:00:59:AB:7B,E0:E5:CF:BF:A7:86,Dollar Tree,"4041 SW 152ND AVE MIAMI, FL, United States",,
+00:17:0D:00:00:31:5E:82,E0:E5:CF:BF:A7:96,Carmans - BE,"42A Nijverheidspark 3580 Beringen, Netherlands",,
+00:17:0D:00:00:31:62:AB,E0:E5:CF:BF:A7:96,Carmans - BE,"42A Nijverheidspark 3580 Beringen, Netherlands",,
+00:17:0D:00:00:31:62:AF,E0:E5:CF:BF:A7:96,Carmans - BE,"42A Nijverheidspark 3580 Beringen, Netherlands",,
+00:17:0D:00:00:59:A4:A1,E0:E5:CF:BF:A7:96,Janssen Pharmaceutica - BE,"30 Turnhoutseweg 2340 Beerse, Netherlands",,
+00:17:0D:00:00:59:A7:90,E0:E5:CF:BF:A7:96,Janssen Pharmaceutica - BE,"30 Turnhoutseweg 2340 Beerse, Netherlands",,
+00:17:0D:00:00:59:AE:04,E0:E5:CF:BF:A7:96,Carmans - BE,"42A Nijverheidspark 3580 Beringen, Netherlands",,
+00:17:0D:00:00:59:A3:A1,E0:E5:CF:BF:AB:6B,Dollar Tree,"708 W POPLAR AVE COLLIERVILLE, TN, United States",,
+00:17:0D:00:00:59:A7:81,E0:E5:CF:BF:AE:1C,Dollar Tree,"9525 W FLAGLER ST MIAMI, FL, United States",,
+00:17:0D:00:00:59:A9:14,E0:E5:CF:BF:AE:1C,Dollar Tree,"9525 W FLAGLER ST MIAMI, FL, United States",,
+00:17:0D:00:00:59:A5:09,E0:E5:CF:BF:AE:70,Dollar Tree,"7900 NW 27TH AVE MIAMI, FL, United States",,
+00:17:0D:00:00:30:F4:53,E0:E5:CF:BF:B0:9E,Dollar Tree,"31014 PACIFIC HWY S FEDERAL WAY, WA, United States",,
+00:17:0D:00:00:59:AD:40,E0:E5:CF:BF:B0:9E,Dollar Tree,"31014 PACIFIC HWY S FEDERAL WAY, WA, United States",,
+00:17:0D:00:00:59:AF:F3,E0:E5:CF:BF:B0:A4,Dollar Tree,"1495 NW LOUISIANA AVE CHEHALIS, WA, United States",,
+00:17:0D:00:00:68:47:68,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:67:1B,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:70:C6,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:68:74:66,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:69:1C:3B,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:69:1C:51,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:69:1D:4B,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:69:1D:67,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:70:E6:65,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:71:73:3B,E0:E5:CF:BF:B2:C5,Airgas AT&S,"184 Sanbank Road Cheshire, CT, United States",,
+00:17:0D:00:00:31:5B:8B,E0:E5:CF:BF:B5:5A,Jones Co - JPQ18000,"Na Na Na, CT, US",,
+00:17:0D:00:00:31:68:84,E0:E5:CF:BF:B5:5A,AIRGAS R&D,"180 SANDBANK ROAD TEST CHESHIRE, CT, US",,
+00:17:0D:00:00:59:AD:4E,E0:E5:CF:BF:B5:5A,Air Liquide Australia Pilot,"759 Progress Road Wacol, CT, US",,
+00:17:0D:00:00:59:A3:76,E0:E5:CF:BF:B5:61,Dollar Tree,"900 SAN FERNANDO RD SAN FERNANDO, CA, United States",,
+00:17:0D:00:00:31:5D:EB,E0:E5:CF:BF:BC:E0,The Prince Consort - Elephant Hotel - TIQ37600,"230 Wickham St Fortitude Valley, QLD, Australia",,
+00:17:0D:00:00:31:5F:98,E0:E5:CF:BF:BC:E0,The Prince Consort - Elephant Hotel - TIQ37600,"230 Wickham St Fortitude Valley, QLD, Australia",,
+00:17:0D:00:00:59:D6:94,E0:E5:CF:BF:BC:E0,The Prince Consort - Elephant Hotel - TIQ37600,"230 Wickham St Fortitude Valley, QLD, Australia",,
+00:17:0D:00:00:31:5C:94,E0:E5:CF:BF:C0:D3,Dollar Tree,"19173 S DIXIE HWY CUTLER BAY, FL, United States",,
+00:17:0D:00:00:59:A7:5A,E0:E5:CF:BF:C0:D3,Dollar Tree,"19173 S DIXIE HWY CUTLER BAY, FL, United States",,
+00:17:0D:00:00:59:AD:21,E0:E5:CF:C2:5F:C2,Dollar Tree,"7190 US HWY 19 N PINELLAS PARK, FL, US",,
+00:17:0D:00:00:68:47:AD,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:68:47:D3,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:71:74:DA,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:74:00:9F,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:75:99:33,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:75:9D:05,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:75:9D:1D,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:75:C7:F4,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:75:CC:10,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:75:CC:3E,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:75:CC:E4,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:75:CC:F7,F4:5E:AB:0F:87:84,Amspec Services LLC,"4117 Montgomery St Savannah, GA, United States",,
+00:17:0D:00:00:75:9D:2C,F4:5E:AB:0F:88:8E,ELVE,"1440 Drew Avenue Davis, CA 95618, United States",,
+00:17:0D:00:00:75:9D:AE,F4:5E:AB:0F:88:8E,ELVE,"1440 Drew Avenue Davis, CA 95618, United States",,
+00:17:0D:00:00:75:9D:F2,F4:5E:AB:0F:88:8E,ELVE,"1440 Drew Avenue Davis, CA 95618, United States",,
+00:17:0D:00:00:69:1E:77,F4:5E:AB:80:21:AD,Chemtech-Ford,"9632 S 500 West Sandy, UT, US",,
+00:17:0D:00:00:74:00:D0,F4:5E:AB:80:21:AD,Chemtech-Ford,"9632 S 500 West Sandy, UT, US",,
+00:17:0D:00:00:75:99:A3,F4:5E:AB:81:1F:CE,JLabs,"329 Oyster Point Blvd 3rd Floor South San Francisco, CA, United States",,
+00:17:0D:00:00:75:99:D2,F4:5E:AB:81:1F:CE,JLabs,"329 Oyster Point Blvd 3rd Floor South San Francisco, CA, United States",,
+00:17:0D:00:00:75:9C:0C,F4:5E:AB:81:1F:CE,JLabs,"329 Oyster Point Blvd 3rd Floor South San Francisco, CA, United States",,
+00:17:0D:00:00:75:9D:6E,F4:5E:AB:81:1F:CE,JLabs,"329 Oyster Point Blvd 3rd Floor South San Francisco, CA, United States",,
+00:17:0D:00:00:68:47:B6,F4:5E:AB:92:E3:BC,TCI OF NY LLC,"99 INDUSTRIAL PARK LN COEYMANS, NY, United States",,
+00:17:0D:00:00:70:E4:35,F4:5E:AB:92:E3:BC,TCI OF NY LLC,"99 INDUSTRIAL PARK LN COEYMANS, NY, United States",,
+00:17:0D:00:00:75:9D:F6,F4:5E:AB:92:E3:BC,TCI OF NY LLC,"99 INDUSTRIAL PARK LN COEYMANS, NY, United States",,
+00:17:0D:00:00:75:CC:0E,F4:5E:AB:92:E3:BC,TCI OF NY LLC,"99 INDUSTRIAL PARK LN COEYMANS, NY, United States",,
+00:17:0D:00:00:75:CC:9A,F4:5E:AB:92:E3:BC,TCI OF NY LLC,"99 INDUSTRIAL PARK LN COEYMANS, NY, United States",,
+00:17:0D:00:00:68:49:20,F4:5E:AB:92:E6:35,CNPC,"22130 Merchants Way Katy, TX, United States",,
+00:17:0D:00:00:68:73:62,F4:5E:AB:92:E6:35,CNPC,"22130 Merchants Way Katy, TX, United States",,
+00:17:0D:00:00:69:1C:6A,F4:5E:AB:92:E6:35,CNPC,"22130 Merchants Way Katy, TX, United States",,
+00:17:0D:00:00:69:1D:5F,F4:5E:AB:92:E6:35,CNPC,"22130 Merchants Way Katy, TX, United States",,
+00:17:0D:00:00:75:99:9B,F4:5E:AB:92:E6:35,CNPC,"22130 Merchants Way Katy, TX, United States",,
+00:17:0D:00:00:75:CD:1C,F4:5E:AB:92:E6:35,CNPC,"22130 Merchants Way Katy, TX, United States",,
+00:17:0D:00:00:69:1E:C9,F4:5E:AB:92:E6:3B,Chemtech Consulting,"284 Sheffield Street Mountainside, NJ, United States",,
+00:17:0D:00:00:75:99:71,F4:5E:AB:92:E6:3B,Chemtech Consulting,"284 Sheffield Street Mountainside, NJ, United States",,
+00:17:0D:00:00:75:99:5F,F4:5E:AB:92:E8:1E,Blue Grass Metals,"1075 Fleet Ln Independence, KY 41051, United States",,
+00:17:0D:00:00:75:9C:5A,F4:5E:AB:92:E8:1E,Blue Grass Metals,"1075 Fleet Ln Independence, KY 41051, United States",,
+00:17:0D:00:00:74:01:0A,F4:5E:AB:92:E9:8E,Aker BioMarine,"4494 Campbell Rd Houston, TX, United States",,
+00:17:0D:00:00:74:01:28,F4:5E:AB:92:E9:8E,Aker BioMarine,"4494 Campbell Rd Houston, TX, United States",,
+00:17:0D:00:00:68:48:FF,F4:5E:AB:92:E9:CB,Bassett Mechanical,"1215 Hyland Ave Kaukauna, WI, United States",,
+00:17:0D:00:00:68:73:BA,F4:5E:AB:92:E9:CB,AIRGAS R&D,"180b Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:68:74:AC,F4:5E:AB:92:E9:CB,AIRGAS R&D,"184 Sand Cheshire, CT, US",,
+00:17:0D:00:00:68:7A:D2,F4:5E:AB:92:E9:CB,Airgas R&D Test,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:74:00:B2,F4:5E:AB:92:E9:CB,Bassett Mechanical,"1215 Hyland Ave Kaukauna, WI, United States",,
+00:17:0D:00:00:59:AA:AF,F4:5E:AB:96:F7:0E,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:B0:4F,F4:5E:AB:96:F7:0E,AIRGAS R&D,"180b Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:70:DE:4F,F4:5E:AB:96:F7:0E,Airgas_r_N_d,"184 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:71:75:6D,F4:5E:AB:96:F7:0E,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:75:9C:24,F4:5E:AB:9C:02:34,August Winter,"N850 CR-CB Appleton, WI 54914, United States",,
+00:17:0D:00:00:75:9D:C5,F4:5E:AB:9C:02:34,August Winter,"N850 CR-CB Appleton, WI 54914, United States",,
+00:17:0D:00:00:75:9D:D7,F4:5E:AB:9C:02:34,August Winter,"N850 CR-CB Appleton, WI 54914, United States",,
+00:17:0D:00:00:75:9D:EC,F4:5E:AB:9C:02:34,August Winter,"N850 CR-CB Appleton, WI 54914, United States",,
+00:17:0D:00:00:59:A5:5A,F4:5E:AB:9C:02:6B,AIRGAS R&D,"180b Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:59:AA:27,F4:5E:AB:9C:02:6B,Airgas_r_N_d,"185 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:68:47:91,F4:5E:AB:9C:02:6B,Airgas_r_N_d,"180 Sandbank Rd CHESHIRE, CT, United States",,
+00:17:0D:00:00:75:9C:6F,F4:5E:AB:9C:02:E8,Elegen Corporation,"3565 Haven Ave Ste 3 Menlo Park, CA 94025, United States",,
+00:17:0D:00:00:75:9C:81,F4:5E:AB:9C:02:E8,Elegen Corporation,"3565 Haven Ave Ste 3 Menlo Park, CA 94025, United States",,
+00:17:0D:00:00:75:99:46,F4:5E:AB:9C:02:ED,Phytoteq,"383 Van Ness Ave Ste 1601 Torrance, CA 90501-7230, United States",,
+00:17:0D:00:00:75:9D:E7,F4:5E:AB:9C:02:ED,Phytoteq,"383 Van Ness Ave Ste 1601 Torrance, CA 90501-7230, United States",,
+00:17:0D:00:00:69:29:3E,F4:5E:AB:9C:30:36,Oakwood Laboratories,"27070 Miles Rd Solon, OH, United States",,
+00:17:0D:00:00:68:47:CE,F4:5E:AB:9F:17:1C,Kepler Computing,"617 River Oaks Parkway San Jose, CA 95132-1907, United States",,
+00:17:0D:00:00:74:00:E7,F4:5E:AB:9F:17:1C,Kepler Computing,"617 River Oaks Parkway San Jose, CA 95132-1907, United States",,
+00:17:0D:00:00:75:98:DB,F4:5E:AB:9F:17:1C,Kepler Computing,"617 River Oaks Parkway San Jose, CA 95132-1907, United States",,
+00:17:0D:00:00:75:98:E8,F4:5E:AB:9F:17:1C,Kepler Computing,"617 River Oaks Parkway San Jose, CA 95132-1907, United States",,
+00:17:0D:00:00:75:99:65,F4:5E:AB:9F:17:1C,Kepler Computing,"617 River Oaks Parkway San Jose, CA 95132-1907, United States",,
+00:17:0D:00:00:75:9C:FE,F4:5E:AB:9F:17:1C,Kepler Computing,"617 River Oaks Parkway San Jose, CA 95132-1907, United States",,
+00:17:0D:00:00:75:C7:A7,F4:5E:AB:9F:17:1C,Kepler Computing,"617 River Oaks Parkway San Jose, CA 95132-1907, United States",,
+00:17:0D:00:00:75:99:03,F4:5E:AB:A0:B6:70,YALE Systems Biology Institute-Vascular - ISTC 3rd,"850 West Campus Drive West Haven, CT, United States",,
+00:17:0D:00:00:75:99:4A,F4:5E:AB:A0:B6:70,YALE Systems Biology Institute-Vascular - ISTC 3rd,"850 West Campus Drive West Haven, CT, United States",,
+00:17:0D:00:00:31:62:B5,F4:5E:AB:A2:57:C2,OTA Test,"OTA Test OTA Test OTA Test, CT, US",,
+00:17:0D:00:00:74:01:1B,F4:5E:AB:A3:2F:7F,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:99:9A,F4:5E:AB:A3:2F:7F,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:9C:37,F4:5E:AB:A3:2F:7F,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:9C:47,F4:5E:AB:A3:2F:7F,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:9C:59,F4:5E:AB:A3:2F:7F,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:9C:C6,F4:5E:AB:A3:2F:7F,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:9D:42,F4:5E:AB:A3:2F:7F,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:BE:81,F4:5E:AB:A3:2F:7F,Krystal Biotech Inc,"2100 Wharton St. Ste 210 Pittsburgh, PA, United States",,
+00:17:0D:00:00:75:CD:13,F4:5E:AB:A4:BA:4F,BLM,"46850 Cartier Dr Novi, MI 48377, United States",,
+00:17:0D:00:00:75:9C:FB,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+00:17:0D:00:00:75:C7:88,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+00:17:0D:00:00:75:C7:AB,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+00:17:0D:00:00:75:C8:07,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+00:17:0D:00:00:75:CB:85,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+00:17:0D:00:00:75:CC:8F,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+00:17:0D:00:00:75:CC:C0,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+00:17:0D:00:00:75:CC:CC,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+00:17:0D:00:00:75:CD:49,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+00:17:0D:00:00:75:CF:18,F4:5E:AB:A4:BA:71,Amspec Services LLC,"5803 Breckenridge Parkway Tampa, FL, United States",,
+XX:XX:XX:XX:MB:01,XX:XX:XX:XX:MB:01,AIRGAS R&D,"185 Sandbank Rd Cheshire, CT, US",,
+XX:XX:XX:XX:MB:02,XX:XX:XX:XX:MB:01,TESTTIMEZONEPROVISION,"180 SANDBANK RD CHESHIRE, CT, US",,
