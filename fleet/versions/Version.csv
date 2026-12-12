@@ -1,0 +1,88 @@
+Short,rpm_concentrator,App,Diagnostic app,Remote cmd,Version as of,Last REST,Activity,Flag,Site,Clock TZ,Gateway,Version source
+01:db:1c,1.1.7-r19,V 1.01.07,1.1.0-r5,not installed,46364.0,,No record,Bench; oldest FW; diag r5; remote_command not installed,"Airgas Cheshire (bench, ttyUSB0)",,0010ec01db1c,serial console 12/08
+01:e3:35,1.2.0-4,V 1.01.08,,,46363.0,46362.0,Active ≤2 wk,Bench; rolled back from 1.2.1-4 on 12/07; no diagnostic_app,Airgas Cheshire (bench),UTC,0010ec01e335,serial console 12/07 (rolled back from 1.2.1-4)
+02:21:f0,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46336.0,46347.0,Jun–Nov 2026,Versioned but quiet since 11-21,E Dubuque Nitrogen Fertilizers,EST,0010ec0221f0,REST job output
+02:22:5b,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46334.0,46363.0,Active ≤2 wk,,E Dubuque Nitrogen Fertilizers (Inlet #1),-06,0010ec02225b,REST job output
+02:22:41,1.2.1-3,V 1.01.08,1.1.0-r14,1.0.4-b1,46358.0,46362.0,Active ≤2 wk,1.2.1-3 in field while bench rolled back 1.2.1-4,E Dubuque Nitrogen Fertilizers (SB6/Lab),-06,0010ec022241,REST job output
+00:00:00,,,,,,46233.0,Jun–Nov 2026,All-zeros MAC: unprovisioned EEPROM?,,EDT,0010ec000000
+01:db:12,,,,,,46125.0,Silent >6 mo,,,-05,0010ec01db12
+01:db:1d,1.2.0-4,V 1.01.08,1.1.0-r14,,46119.0,46119.0,Silent >6 mo,Version stale (04-07); silent since April,,-04,0010ec01db1d,REST job output
+01:e3:2e,,,,,,46232.0,Jun–Nov 2026,,,UTC,0010ec01e32e
+02:08:53,,,,,,46198.0,Jun–Nov 2026,,,EDT,0010ec020853
+02:08:58,,,,,,46363.0,Active ≤2 wk,"Active, version unknown; TZ -04 in December",,-04,0010ec020858
+02:08:65,,,,,,45706.0,Silent >6 mo,,,UTC,0010ec020865
+02:08:66,,,,,,46108.0,Silent >6 mo,,,-04,0010ec020866
+02:08:6b,,,,,,46343.0,Jun–Nov 2026,,,UTC,0010ec02086b
+02:08:70,,,,,,45929.0,Silent >6 mo,,,-05,0010ec020870
+02:08:72,,,,,,45764.0,Silent >6 mo,,,EDT,0010ec020872
+02:08:91,,,,,,45950.0,Silent >6 mo,,,EDT,0010ec020891
+02:08:a8,1.1.8-r0,V 1.01.08 (probable),1.1.0-r14,,46335.0,46363.0,Active ≤2 wk,1.1.8-r0; app version only probable,,-07,0010ec0208a8,REST job output
+02:08:ae,,,,,,46155.0,Silent >6 mo,,,EDT,0010ec0208ae
+02:21:d5,,,,,,46363.0,Active ≤2 wk,"Active, version unknown: query",,-06,0010ec0221d5
+02:21:d7,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46341.0,46348.0,Jun–Nov 2026,Versioned but quiet since 11-22,,EST,0010ec0221d7,REST job output
+02:21:d8,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46342.0,46355.0,Active ≤2 wk,,,-05,0010ec0221d8,REST job output
+02:21:db,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46342.0,46360.0,Active ≤2 wk,,,EST,0010ec0221db,REST job output
+02:21:dc,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46343.0,46360.0,Active ≤2 wk,,,EST,0010ec0221dc,REST job output
+02:21:dd,,,,,,45887.0,Silent >6 mo,,,EDT,0010ec0221dd
+02:21:df,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46341.0,46360.0,Active ≤2 wk,,,EST,0010ec0221df,REST job output
+02:21:e6,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,,,No record,No dates,,,0010ec0221e6,REST job output
+02:21:e8,,,,,,46087.0,Silent >6 mo,,,EST,0010ec0221e8
+02:21:e9,,,,,,46084.0,Silent >6 mo,,,EST,0010ec0221e9
+02:21:ea,,,,,,46114.0,Silent >6 mo,,,EDT,0010ec0221ea
+02:21:eb,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46343.0,46363.0,Active ≤2 wk,,,-08,0010ec0221eb,REST job output
+02:21:f1,,,,,,46146.0,Silent >6 mo,,,EDT,0010ec0221f1
+02:21:f2,1.2.0-4,V 1.01.08,1.1.0-r14,,46341.0,46341.0,Jun–Nov 2026,Versioned but quiet since 11-15,,EST,0010ec0221f2,REST job output
+02:21:f9,,,,,,46086.0,Silent >6 mo,,,EST,0010ec0221f9
+02:21:fb,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46341.0,46363.0,Active ≤2 wk,,,-08,0010ec0221fb,REST job output
+02:21:fc,,,,,,46100.0,Silent >6 mo,,,EDT,0010ec0221fc
+02:21:fd,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46343.0,46363.0,Active ≤2 wk,,,-07,0010ec0221fd,REST job output
+02:21:fe,1.1.7-r19,V 1.01.07,1.1.0-r14,1.0.4-b1,46144.0,46363.0,Active ≤2 wk,Old FW 1.1.7-r19 but active; version read 05-02,,-05,0010ec0221fe,REST job output
+02:22:00,,,,,,46080.0,Silent >6 mo,,,EST,0010ec022200
+02:22:01,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46343.0,46363.0,Active ≤2 wk,TZ -04 in December (DST/zone misconfig?),,-04,0010ec022201,REST job output
+02:22:02,,,,,,46092.0,Silent >6 mo,,,EDT,0010ec022202
+02:22:05,,,,,,46247.0,Jun–Nov 2026,,,EDT,0010ec022205
+02:22:0d,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46343.0,46354.0,Active ≤2 wk,,,EST,0010ec02220d,REST job output
+02:22:0e,,,,,,46041.0,Silent >6 mo,,,-05,0010ec02220e
+02:22:10,,,,,,46246.0,Jun–Nov 2026,,,-08,0010ec022210
+02:22:13,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46343.0,46363.0,Active ≤2 wk,,,-05,0010ec022213,REST job output
+02:22:19,1.2.0-4,V 1.01.08,1.1.0-r14,,46342.0,46357.0,Active ≤2 wk,,,EST,0010ec022219,REST job output
+02:22:20,1.2.0-4,V 1.01.08,1.1.0-r14,,46338.0,46350.0,Active ≤2 wk,Versioned; last record 11-24,,-05,0010ec022220,REST job output
+02:22:21,,,,,,46163.0,Silent >6 mo,,,-05,0010ec022221
+02:22:22,,,,,,45890.0,Silent >6 mo,,,EDT,0010ec022222
+02:22:25,1.2.0-4,V 1.01.08,1.1.0-r14,,46337.0,46363.0,Active ≤2 wk,TZ -04 in December (DST/zone misconfig?),,-04,0010ec022225,REST job output
+02:22:28,,,,,,46027.0,Silent >6 mo,,,EST,0010ec022228
+02:22:2c,,,,,,45720.0,Silent >6 mo,,,UTC,0010ec02222c
+02:22:2d,,,,,,45806.0,Silent >6 mo,,,UTC,0010ec02222d
+02:22:2f,,,,,,45765.0,Silent >6 mo,,,EDT,0010ec02222f
+02:22:30,,,,,,45890.0,Silent >6 mo,,,UTC,0010ec022230
+02:22:34,1.2.0-4,V 1.01.08,1.1.0-r14,,46342.0,46356.0,Active ≤2 wk,,,EST,0010ec022234,REST job output
+02:22:36,,,,,,46360.0,Active ≤2 wk,"Active, version unknown: query",,EST,0010ec022236
+02:22:3e,,,,,,46355.0,Active ≤2 wk,"Active, version unknown: query",,-05,0010ec02223e
+02:22:3f,,,,,,46355.0,Active ≤2 wk,"Active, version unknown: query",,-05,0010ec02223f
+02:22:40,,,,,,46360.0,Active ≤2 wk,"Active, version unknown: query",,EST,0010ec022240
+02:22:44,1.2.0-4,V 1.01.08,1.1.0-r14,,46342.0,46363.0,Active ≤2 wk,,,-06,0010ec022244,REST job output
+02:22:45,,,,,,46100.0,Silent >6 mo,,,-06,0010ec022245
+02:22:46,,,,,,46212.0,Jun–Nov 2026,,,-05,0010ec022246
+02:22:48,1.2.0-4,V 1.01.08,1.1.0-r14,,46339.0,46358.0,Active ≤2 wk,,,EST,0010ec022248,REST job output
+02:22:4a,,,,,,46358.0,Active ≤2 wk,"Active, version unknown: query",,-05,0010ec02224a
+02:22:55,,,,,,46253.0,Jun–Nov 2026,,,EDT,0010ec022255
+02:22:61,,,,,,46148.0,Silent >6 mo,,,EDT,0010ec022261
+02:22:72,,,,,,46356.0,Active ≤2 wk,"Active, version unknown: query",,-05,0010ec022272
+02:22:77,,,,,,46360.0,Active ≤2 wk,"Active, version unknown: query",,-05,0010ec022277
+02:22:7f,,,,,,46360.0,Active ≤2 wk,"Active, version unknown: query",,-05,0010ec02227f
+02:22:8c,,,,,,46135.0,Silent >6 mo,,,UTC,0010ec02228c
+02:22:97,1.2.0-4,V 1.01.08,1.1.0-r14,1.0.4-b1,46338.0,46363.0,Active ≤2 wk,,,UTC,0010ec022297,REST job output
+02:22:98,,,,,,46266.0,Jun–Nov 2026,,,EDT,0010ec022298
+02:22:9a,,,,,,46266.0,Jun–Nov 2026,,,EDT,0010ec02229a
+02:22:a3,1.2.0-4,V 1.01.08,1.1.0-r14,,46335.0,46363.0,Active ≤2 wk,TZ -04 in December (DST/zone misconfig?),,-04,0010ec0222a3,REST job output
+02:22:a6,,,,,,46266.0,Jun–Nov 2026,,,EDT,0010ec0222a6
+02:22:ac,,,,,,46027.0,Silent >6 mo,,,,0010ec0222ac
+02:22:b5,,,,,,46357.0,Active ≤2 wk,"Active, version unknown: query",,EST,0010ec0222b5
+02:22:c5,,,,,,,No record,No dates,,,0010ec0222c5
+02:22:ca,,,,,,46146.0,Silent >6 mo,,,EDT,0010ec0222ca
+02:22:cf,,,,,,46363.0,Active ≤2 wk,"Active, version unknown: query",,-06,0010ec0222cf
+02:22:d1,1.2.0-4,V 1.01.08,1.1.0-r14,,46342.0,46354.0,Active ≤2 wk,,,-05,0010ec0222d1,REST job output
+02:22:d2,1.2.0-4,V 1.01.08,1.1.0-r14,,46342.0,46363.0,Active ≤2 wk,,,-06,0010ec0222d2,REST job output
+02:22:d3,1.1.7-r19,V 1.01.07,1.1.0-r14,,46239.0,46363.0,Active ≤2 wk,Old FW 1.1.7-r19 but active; version read 08-05; TZ -04 in Dec,,-04,0010ec0222d3,REST job output
+02:22:d7,,,,,,46098.0,Silent >6 mo,,,EDT,0010ec0222d7
+02:22:df,,,,,,45765.0,Silent >6 mo,,,EDT,0010ec0222df

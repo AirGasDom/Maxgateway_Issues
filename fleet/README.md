@@ -13,3 +13,5 @@ Rebuild:
 python3 -I xlsx2csv.py "<workbook>.xlsx" <dir>     # writes Summary.csv, Version.csv, conc-motes.csv
 python3 -I fleet_join.py <dir> .
 ```
+
+`versions/`: per-gateway version, last update date and last REST post, refreshed from the REST records (see `versions/README.md`).
