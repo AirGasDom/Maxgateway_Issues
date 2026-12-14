@@ -1,0 +1,1762 @@
+Dec 14 03:30:45 CellConcentrator-0010ec01e335 ofonod[154]: oFono version 1.31
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: Connection Manager version 1.36
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: Unknown option FallbackNameServers in main.conf
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: Adding configuration cammifi
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: Ignore group named 'global' because prefix is not 'service_'
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: Unknown configuration key AutoConnect in [service_wifi_cammifi]
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: Adding service configuration wifi_cammifi
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: Checking loopback interface settings
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: System hostname is CellConcentrator-0010ec01e335
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: Failed to open RFKILL control device
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 dbus-daemon[145]: [system] Activating systemd to hand-off: service name='fi.w1.wpa_supplicant1' unit='wpa_supplicant.service' requested by ':1.5' (uid=0 pid=151 comm="/usr/sbin/connmand -n ")
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: lo {newlink} index 1 address 00:00:00:00:00:00 mtu 65536
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: lo {newlink} index 1 operstate 0 <UNKNOWN>
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: eth0 {create} index 2 type 1 <ETHER>
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: eth0 {update} flags 4099 <UP>
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: eth0 {newlink} index 2 address 00:10:EC:01:E3:35 mtu 1500
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: eth0 {newlink} index 2 operstate 2 <DOWN>
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: Adding interface eth0 [ ethernet ]
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 dbus-daemon[145]: [system] Activating systemd to hand-off: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.5' (uid=0 pid=151 comm="/usr/sbin/connmand -n ")
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: sit0 {newlink} index 3 address 00:00:00:00:08:00 mtu 1480
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 connmand[151]: sit0 {newlink} index 3 operstate 2 <DOWN>
+Dec 14 03:30:46 CellConcentrator-0010ec01e335 dbus-daemon[145]: [system] Successfully activated service 'org.freedesktop.systemd1'
+Dec 14 03:30:50 CellConcentrator-0010ec01e335 dbus-daemon[145]: [system] Successfully activated service 'fi.w1.wpa_supplicant1'
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 ntpd[185]: ntpd 4.2.8p13@1.3847-o Tue Dec  8 19:50:35 UTC 2020 (2): Starting
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 ntpd[185]: Command line: /usr/sbin/ntpd -u ntp:ntp -p /run/ntpd.pid -g
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 ntpd[189]: proto: precision = 2.500 usec (-19)
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 ntpd[189]: basedate set to 2020-11-26
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 ntpd[189]: gps base set to 2020-11-29 (week 2134)
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 ntpd[189]: Listen normally on 0 lo 127.0.0.1:123
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 ntpd[189]: Listening on routing socket on fd #17 for interface updates
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 ntpd[189]: kernel reports TIME_ERROR: 0x41: Clock Unsynchronized
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 ntpd[189]: kernel reports TIME_ERROR: 0x41: Clock Unsynchronized
+Dec 14 03:30:51 CellConcentrator-0010ec01e335 dbus-daemon[145]: [system] Successfully activated service 'org.freedesktop.hostname1'
+Dec 14 03:30:52 CellConcentrator-0010ec01e335 rpc.statd[186]: Version 2.3.3 starting
+Dec 14 03:30:52 CellConcentrator-0010ec01e335 rpc.statd[186]: Flags: No-Daemon TI-RPC 
+Dec 14 03:30:52 CellConcentrator-0010ec01e335 ofonod[154]: Terminating
+Dec 14 03:30:52 CellConcentrator-0010ec01e335 dbus-daemon[145]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.2' (uid=0 pid=154 comm="/usr/sbin/ofonod -n ")
+Dec 14 03:30:52 CellConcentrator-0010ec01e335 ofonod[154]: Exit
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 rpcbind[165]: cannot open file = /var/run/rpcbind/rpcbind.xdr for writing
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 rpcbind[165]: cannot save any registration
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 rpcbind[165]: cannot open file = /var/run/rpcbind/portmap.xdr for writing
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 rpcbind[165]: cannot save any registration
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 bluetoothd[234]: Bluetooth daemon 5.50
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 dbus-daemon[145]: [system] Successfully activated service 'org.bluez'
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 bluetoothd[234]: Starting SDP server
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 connmand[151]: rpine0 {newlink} ignoring slave, index 4 address 00:00:00:00:00:00
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 bluetoothd[234]: Failed to open RFKILL control device
+Dec 14 03:30:53 CellConcentrator-0010ec01e335 bluetoothd[234]: Bluetooth management interface 1.14 initialized
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {create} index 5 type 1 <ETHER>
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {update} flags 4098 <DOWN>
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {newlink} index 5 address 88:DA:1A:52:79:5C mtu 1500
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {newlink} index 5 operstate 2 <DOWN>
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wlan1 [ wifi ]
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: rpine0 {newlink} ignoring slave, index 4 address 88:DA:1A:52:79:5C
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {update} flags 102467 <UP,RUNNING,LOWER_UP>
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {newlink} index 5 address 88:DA:1A:52:79:5C mtu 1500
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {newlink} index 5 operstate 0 <UNKNOWN>
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {add} route ff00:: gw :: scope 0 <UNIVERSE>
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {add} route fe80:: gw :: scope 0 <UNIVERSE>
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {update} flags 102403 <UP,LOWER_UP>
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {newlink} index 5 address 88:DA:1A:52:79:5C mtu 1500
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {newlink} index 5 operstate 5 <DORMANT>
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {newlink} index 5 address 88:DA:1A:52:79:5C mtu 1500
+Dec 14 03:30:57 CellConcentrator-0010ec01e335 connmand[151]: wlan1 {newlink} index 5 operstate 5 <DORMANT>
+Dec 14 03:31:05 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 6 type 1 <ETHER>
+Dec 14 03:31:05 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 03:31:05 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 6 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 03:31:05 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 6 operstate 2 <DOWN>
+Dec 14 03:31:05 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 03:31:17 CellConcentrator-0010ec01e335 ofonod[289]: oFono version 1.31
+Dec 14 03:31:18 CellConcentrator-0010ec01e335 ofonod[289]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 03:31:20 CellConcentrator-0010ec01e335 ofonod[289]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 03:35:01 CellConcentrator-0010ec01e335 ofonod[289]: Terminating
+Dec 14 03:35:02 CellConcentrator-0010ec01e335 ofonod[289]: Exit
+Dec 14 03:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 6 operstate 2 <DOWN>
+Dec 14 03:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 6
+Dec 14 03:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 03:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 7 type 1 <ETHER>
+Dec 14 03:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 03:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 7 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 03:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 7 operstate 2 <DOWN>
+Dec 14 03:35:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 03:35:26 CellConcentrator-0010ec01e335 ofonod[644]: oFono version 1.31
+Dec 14 03:35:28 CellConcentrator-0010ec01e335 ofonod[644]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 03:35:29 CellConcentrator-0010ec01e335 ofonod[644]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 03:40:01 CellConcentrator-0010ec01e335 ofonod[644]: Terminating
+Dec 14 03:40:01 CellConcentrator-0010ec01e335 ofonod[644]: Exit
+Dec 14 03:40:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 7 operstate 2 <DOWN>
+Dec 14 03:40:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 7
+Dec 14 03:40:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 03:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 8 type 1 <ETHER>
+Dec 14 03:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 03:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 8 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 03:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 8 operstate 2 <DOWN>
+Dec 14 03:40:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 03:40:26 CellConcentrator-0010ec01e335 ofonod[1117]: oFono version 1.31
+Dec 14 03:40:27 CellConcentrator-0010ec01e335 ofonod[1117]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 03:40:29 CellConcentrator-0010ec01e335 ofonod[1117]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 03:45:02 CellConcentrator-0010ec01e335 ofonod[1117]: Terminating
+Dec 14 03:45:02 CellConcentrator-0010ec01e335 ofonod[1117]: Exit
+Dec 14 03:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 8 operstate 2 <DOWN>
+Dec 14 03:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 8
+Dec 14 03:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 03:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 9 type 1 <ETHER>
+Dec 14 03:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 03:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 9 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 03:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 9 operstate 2 <DOWN>
+Dec 14 03:45:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 03:45:27 CellConcentrator-0010ec01e335 ofonod[1594]: oFono version 1.31
+Dec 14 03:45:28 CellConcentrator-0010ec01e335 ofonod[1594]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 03:45:29 CellConcentrator-0010ec01e335 ofonod[1594]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 03:50:01 CellConcentrator-0010ec01e335 ofonod[1594]: Terminating
+Dec 14 03:50:02 CellConcentrator-0010ec01e335 ofonod[1594]: Exit
+Dec 14 03:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 9 operstate 2 <DOWN>
+Dec 14 03:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 9
+Dec 14 03:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 03:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 10 type 1 <ETHER>
+Dec 14 03:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 03:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 10 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 03:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 10 operstate 2 <DOWN>
+Dec 14 03:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 03:50:26 CellConcentrator-0010ec01e335 ofonod[2068]: oFono version 1.31
+Dec 14 03:50:28 CellConcentrator-0010ec01e335 ofonod[2068]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 03:50:29 CellConcentrator-0010ec01e335 ofonod[2068]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 03:55:01 CellConcentrator-0010ec01e335 ofonod[2068]: Terminating
+Dec 14 03:55:01 CellConcentrator-0010ec01e335 ofonod[2068]: Exit
+Dec 14 03:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 10 operstate 2 <DOWN>
+Dec 14 03:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 10
+Dec 14 03:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 03:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 11 type 1 <ETHER>
+Dec 14 03:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 03:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 11 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 03:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 11 operstate 2 <DOWN>
+Dec 14 03:55:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 03:55:26 CellConcentrator-0010ec01e335 ofonod[2540]: oFono version 1.31
+Dec 14 03:55:27 CellConcentrator-0010ec01e335 ofonod[2540]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 03:55:29 CellConcentrator-0010ec01e335 ofonod[2540]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:00:02 CellConcentrator-0010ec01e335 ofonod[2540]: Terminating
+Dec 14 04:00:02 CellConcentrator-0010ec01e335 ofonod[2540]: Exit
+Dec 14 04:00:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 11 operstate 2 <DOWN>
+Dec 14 04:00:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 11
+Dec 14 04:00:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 12 type 1 <ETHER>
+Dec 14 04:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 12 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 12 operstate 2 <DOWN>
+Dec 14 04:00:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:00:27 CellConcentrator-0010ec01e335 ofonod[3029]: oFono version 1.31
+Dec 14 04:00:28 CellConcentrator-0010ec01e335 ofonod[3029]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:00:30 CellConcentrator-0010ec01e335 ofonod[3029]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:05:01 CellConcentrator-0010ec01e335 ofonod[3029]: Terminating
+Dec 14 04:05:02 CellConcentrator-0010ec01e335 ofonod[3029]: Exit
+Dec 14 04:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 12 operstate 2 <DOWN>
+Dec 14 04:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 12
+Dec 14 04:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 13 type 1 <ETHER>
+Dec 14 04:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 13 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 13 operstate 2 <DOWN>
+Dec 14 04:05:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:05:27 CellConcentrator-0010ec01e335 ofonod[3500]: oFono version 1.31
+Dec 14 04:05:28 CellConcentrator-0010ec01e335 ofonod[3500]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:05:29 CellConcentrator-0010ec01e335 ofonod[3500]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:10:01 CellConcentrator-0010ec01e335 ofonod[3500]: Terminating
+Dec 14 04:10:02 CellConcentrator-0010ec01e335 ofonod[3500]: Exit
+Dec 14 04:10:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 13 operstate 2 <DOWN>
+Dec 14 04:10:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 13
+Dec 14 04:10:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 14 type 1 <ETHER>
+Dec 14 04:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 14 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 14 operstate 2 <DOWN>
+Dec 14 04:10:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:10:27 CellConcentrator-0010ec01e335 ofonod[3974]: oFono version 1.31
+Dec 14 04:10:28 CellConcentrator-0010ec01e335 ofonod[3974]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:10:29 CellConcentrator-0010ec01e335 ofonod[3974]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:15:01 CellConcentrator-0010ec01e335 ofonod[3974]: Terminating
+Dec 14 04:15:02 CellConcentrator-0010ec01e335 ofonod[3974]: Exit
+Dec 14 04:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 14 operstate 2 <DOWN>
+Dec 14 04:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 14
+Dec 14 04:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 15 type 1 <ETHER>
+Dec 14 04:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 15 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 15 operstate 2 <DOWN>
+Dec 14 04:15:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:15:27 CellConcentrator-0010ec01e335 ofonod[4449]: oFono version 1.31
+Dec 14 04:15:28 CellConcentrator-0010ec01e335 ofonod[4449]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:15:29 CellConcentrator-0010ec01e335 ofonod[4449]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:20:01 CellConcentrator-0010ec01e335 ofonod[4449]: Terminating
+Dec 14 04:20:02 CellConcentrator-0010ec01e335 ofonod[4449]: Exit
+Dec 14 04:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 15 operstate 2 <DOWN>
+Dec 14 04:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 15
+Dec 14 04:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 16 type 1 <ETHER>
+Dec 14 04:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 16 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 16 operstate 2 <DOWN>
+Dec 14 04:20:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:20:26 CellConcentrator-0010ec01e335 ofonod[4922]: oFono version 1.31
+Dec 14 04:20:28 CellConcentrator-0010ec01e335 ofonod[4922]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:20:29 CellConcentrator-0010ec01e335 ofonod[4922]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:25:01 CellConcentrator-0010ec01e335 ofonod[4922]: Terminating
+Dec 14 04:25:01 CellConcentrator-0010ec01e335 ofonod[4922]: Exit
+Dec 14 04:25:01 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 16 operstate 2 <DOWN>
+Dec 14 04:25:01 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 16
+Dec 14 04:25:01 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 17 type 1 <ETHER>
+Dec 14 04:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 17 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 17 operstate 2 <DOWN>
+Dec 14 04:25:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:25:26 CellConcentrator-0010ec01e335 ofonod[5396]: oFono version 1.31
+Dec 14 04:25:27 CellConcentrator-0010ec01e335 ofonod[5396]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:25:29 CellConcentrator-0010ec01e335 ofonod[5396]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:30:01 CellConcentrator-0010ec01e335 ofonod[5396]: Terminating
+Dec 14 04:30:02 CellConcentrator-0010ec01e335 ofonod[5396]: Exit
+Dec 14 04:30:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 17 operstate 2 <DOWN>
+Dec 14 04:30:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 17
+Dec 14 04:30:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 18 type 1 <ETHER>
+Dec 14 04:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 18 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 18 operstate 2 <DOWN>
+Dec 14 04:30:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:30:27 CellConcentrator-0010ec01e335 ofonod[5870]: oFono version 1.31
+Dec 14 04:30:28 CellConcentrator-0010ec01e335 ofonod[5870]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:30:29 CellConcentrator-0010ec01e335 ofonod[5870]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:35:01 CellConcentrator-0010ec01e335 ofonod[5870]: Terminating
+Dec 14 04:35:02 CellConcentrator-0010ec01e335 ofonod[5870]: Exit
+Dec 14 04:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 18 operstate 2 <DOWN>
+Dec 14 04:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 18
+Dec 14 04:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 19 type 1 <ETHER>
+Dec 14 04:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 19 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 19 operstate 2 <DOWN>
+Dec 14 04:35:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:35:26 CellConcentrator-0010ec01e335 ofonod[6345]: oFono version 1.31
+Dec 14 04:35:28 CellConcentrator-0010ec01e335 ofonod[6345]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:35:29 CellConcentrator-0010ec01e335 ofonod[6345]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:40:01 CellConcentrator-0010ec01e335 ofonod[6345]: Terminating
+Dec 14 04:40:01 CellConcentrator-0010ec01e335 ofonod[6345]: Exit
+Dec 14 04:40:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 19 operstate 2 <DOWN>
+Dec 14 04:40:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 19
+Dec 14 04:40:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 20 type 1 <ETHER>
+Dec 14 04:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 20 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 20 operstate 2 <DOWN>
+Dec 14 04:40:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:40:26 CellConcentrator-0010ec01e335 ofonod[6816]: oFono version 1.31
+Dec 14 04:40:27 CellConcentrator-0010ec01e335 ofonod[6816]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:40:29 CellConcentrator-0010ec01e335 ofonod[6816]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:45:02 CellConcentrator-0010ec01e335 ofonod[6816]: Terminating
+Dec 14 04:45:02 CellConcentrator-0010ec01e335 ofonod[6816]: Exit
+Dec 14 04:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 20 operstate 2 <DOWN>
+Dec 14 04:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 20
+Dec 14 04:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 21 type 1 <ETHER>
+Dec 14 04:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 21 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 21 operstate 2 <DOWN>
+Dec 14 04:45:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:45:27 CellConcentrator-0010ec01e335 ofonod[7289]: oFono version 1.31
+Dec 14 04:45:28 CellConcentrator-0010ec01e335 ofonod[7289]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:45:30 CellConcentrator-0010ec01e335 ofonod[7289]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:50:01 CellConcentrator-0010ec01e335 ofonod[7289]: Terminating
+Dec 14 04:50:02 CellConcentrator-0010ec01e335 ofonod[7289]: Exit
+Dec 14 04:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 21 operstate 2 <DOWN>
+Dec 14 04:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 21
+Dec 14 04:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 22 type 1 <ETHER>
+Dec 14 04:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 22 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 22 operstate 2 <DOWN>
+Dec 14 04:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:50:27 CellConcentrator-0010ec01e335 ofonod[7766]: oFono version 1.31
+Dec 14 04:50:28 CellConcentrator-0010ec01e335 ofonod[7766]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:50:29 CellConcentrator-0010ec01e335 ofonod[7766]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 04:55:01 CellConcentrator-0010ec01e335 ofonod[7766]: Terminating
+Dec 14 04:55:01 CellConcentrator-0010ec01e335 ofonod[7766]: Exit
+Dec 14 04:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 22 operstate 2 <DOWN>
+Dec 14 04:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 22
+Dec 14 04:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 04:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 23 type 1 <ETHER>
+Dec 14 04:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 04:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 23 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 04:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 23 operstate 2 <DOWN>
+Dec 14 04:55:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 04:55:26 CellConcentrator-0010ec01e335 ofonod[8239]: oFono version 1.31
+Dec 14 04:55:27 CellConcentrator-0010ec01e335 ofonod[8239]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 04:55:29 CellConcentrator-0010ec01e335 ofonod[8239]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:00:02 CellConcentrator-0010ec01e335 ofonod[8239]: Terminating
+Dec 14 05:00:02 CellConcentrator-0010ec01e335 ofonod[8239]: Exit
+Dec 14 05:00:03 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 23 operstate 2 <DOWN>
+Dec 14 05:00:03 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 23
+Dec 14 05:00:03 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 24 type 1 <ETHER>
+Dec 14 05:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 24 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 24 operstate 2 <DOWN>
+Dec 14 05:00:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:00:27 CellConcentrator-0010ec01e335 ofonod[8724]: oFono version 1.31
+Dec 14 05:00:28 CellConcentrator-0010ec01e335 ofonod[8724]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:00:30 CellConcentrator-0010ec01e335 ofonod[8724]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:05:02 CellConcentrator-0010ec01e335 ofonod[8724]: Terminating
+Dec 14 05:05:02 CellConcentrator-0010ec01e335 ofonod[8724]: Exit
+Dec 14 05:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 24 operstate 2 <DOWN>
+Dec 14 05:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 24
+Dec 14 05:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 25 type 1 <ETHER>
+Dec 14 05:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 25 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 25 operstate 2 <DOWN>
+Dec 14 05:05:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:05:27 CellConcentrator-0010ec01e335 ofonod[9200]: oFono version 1.31
+Dec 14 05:05:28 CellConcentrator-0010ec01e335 ofonod[9200]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:05:29 CellConcentrator-0010ec01e335 ofonod[9200]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:10:01 CellConcentrator-0010ec01e335 ofonod[9200]: Terminating
+Dec 14 05:10:02 CellConcentrator-0010ec01e335 ofonod[9200]: Exit
+Dec 14 05:10:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 25 operstate 2 <DOWN>
+Dec 14 05:10:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 25
+Dec 14 05:10:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 26 type 1 <ETHER>
+Dec 14 05:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 26 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 26 operstate 2 <DOWN>
+Dec 14 05:10:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:10:26 CellConcentrator-0010ec01e335 ofonod[9673]: oFono version 1.31
+Dec 14 05:10:28 CellConcentrator-0010ec01e335 ofonod[9673]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:10:29 CellConcentrator-0010ec01e335 ofonod[9673]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:15:01 CellConcentrator-0010ec01e335 ofonod[9673]: Terminating
+Dec 14 05:15:01 CellConcentrator-0010ec01e335 ofonod[9673]: Exit
+Dec 14 05:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 26 operstate 2 <DOWN>
+Dec 14 05:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 26
+Dec 14 05:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 27 type 1 <ETHER>
+Dec 14 05:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 27 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 27 operstate 2 <DOWN>
+Dec 14 05:15:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:15:26 CellConcentrator-0010ec01e335 ofonod[10146]: oFono version 1.31
+Dec 14 05:15:27 CellConcentrator-0010ec01e335 ofonod[10146]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:15:29 CellConcentrator-0010ec01e335 ofonod[10146]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:20:02 CellConcentrator-0010ec01e335 ofonod[10146]: Terminating
+Dec 14 05:20:02 CellConcentrator-0010ec01e335 ofonod[10146]: Exit
+Dec 14 05:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 27 operstate 2 <DOWN>
+Dec 14 05:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 27
+Dec 14 05:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 28 type 1 <ETHER>
+Dec 14 05:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 28 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 28 operstate 2 <DOWN>
+Dec 14 05:20:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:20:27 CellConcentrator-0010ec01e335 ofonod[10621]: oFono version 1.31
+Dec 14 05:20:28 CellConcentrator-0010ec01e335 ofonod[10621]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:20:30 CellConcentrator-0010ec01e335 ofonod[10621]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:25:01 CellConcentrator-0010ec01e335 ofonod[10621]: Terminating
+Dec 14 05:25:02 CellConcentrator-0010ec01e335 ofonod[10621]: Exit
+Dec 14 05:25:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 28 operstate 2 <DOWN>
+Dec 14 05:25:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 28
+Dec 14 05:25:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 29 type 1 <ETHER>
+Dec 14 05:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 29 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 29 operstate 2 <DOWN>
+Dec 14 05:25:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:25:27 CellConcentrator-0010ec01e335 ofonod[11097]: oFono version 1.31
+Dec 14 05:25:28 CellConcentrator-0010ec01e335 ofonod[11097]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:25:29 CellConcentrator-0010ec01e335 ofonod[11097]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:30:01 CellConcentrator-0010ec01e335 ofonod[11097]: Terminating
+Dec 14 05:30:02 CellConcentrator-0010ec01e335 ofonod[11097]: Exit
+Dec 14 05:30:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 29 operstate 2 <DOWN>
+Dec 14 05:30:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 29
+Dec 14 05:30:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 30 type 1 <ETHER>
+Dec 14 05:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 30 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 30 operstate 2 <DOWN>
+Dec 14 05:30:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:30:26 CellConcentrator-0010ec01e335 ofonod[11571]: oFono version 1.31
+Dec 14 05:30:28 CellConcentrator-0010ec01e335 ofonod[11571]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:30:29 CellConcentrator-0010ec01e335 ofonod[11571]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:35:01 CellConcentrator-0010ec01e335 ofonod[11571]: Terminating
+Dec 14 05:35:02 CellConcentrator-0010ec01e335 ofonod[11571]: Exit
+Dec 14 05:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 30 operstate 2 <DOWN>
+Dec 14 05:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 30
+Dec 14 05:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 31 type 1 <ETHER>
+Dec 14 05:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 31 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 31 operstate 2 <DOWN>
+Dec 14 05:35:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:35:26 CellConcentrator-0010ec01e335 ofonod[12045]: oFono version 1.31
+Dec 14 05:35:28 CellConcentrator-0010ec01e335 ofonod[12045]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:35:29 CellConcentrator-0010ec01e335 ofonod[12045]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:40:01 CellConcentrator-0010ec01e335 ofonod[12045]: Terminating
+Dec 14 05:40:01 CellConcentrator-0010ec01e335 ofonod[12045]: Exit
+Dec 14 05:40:01 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 31 operstate 2 <DOWN>
+Dec 14 05:40:01 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 31
+Dec 14 05:40:01 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 32 type 1 <ETHER>
+Dec 14 05:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 32 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 32 operstate 2 <DOWN>
+Dec 14 05:40:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:40:26 CellConcentrator-0010ec01e335 ofonod[12518]: oFono version 1.31
+Dec 14 05:40:27 CellConcentrator-0010ec01e335 ofonod[12518]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:40:29 CellConcentrator-0010ec01e335 ofonod[12518]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:45:02 CellConcentrator-0010ec01e335 ofonod[12518]: Terminating
+Dec 14 05:45:02 CellConcentrator-0010ec01e335 ofonod[12518]: Exit
+Dec 14 05:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 32 operstate 2 <DOWN>
+Dec 14 05:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 32
+Dec 14 05:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 33 type 1 <ETHER>
+Dec 14 05:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 33 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 33 operstate 2 <DOWN>
+Dec 14 05:45:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:45:27 CellConcentrator-0010ec01e335 ofonod[12995]: oFono version 1.31
+Dec 14 05:45:28 CellConcentrator-0010ec01e335 ofonod[12995]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:45:29 CellConcentrator-0010ec01e335 ofonod[12995]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:50:01 CellConcentrator-0010ec01e335 ofonod[12995]: Terminating
+Dec 14 05:50:02 CellConcentrator-0010ec01e335 ofonod[12995]: Exit
+Dec 14 05:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 33 operstate 2 <DOWN>
+Dec 14 05:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 33
+Dec 14 05:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 34 type 1 <ETHER>
+Dec 14 05:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 34 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 34 operstate 2 <DOWN>
+Dec 14 05:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:50:26 CellConcentrator-0010ec01e335 ofonod[13467]: oFono version 1.31
+Dec 14 05:50:28 CellConcentrator-0010ec01e335 ofonod[13467]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:50:29 CellConcentrator-0010ec01e335 ofonod[13467]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 05:55:01 CellConcentrator-0010ec01e335 ofonod[13467]: Terminating
+Dec 14 05:55:01 CellConcentrator-0010ec01e335 ofonod[13467]: Exit
+Dec 14 05:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 34 operstate 2 <DOWN>
+Dec 14 05:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 34
+Dec 14 05:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 05:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 35 type 1 <ETHER>
+Dec 14 05:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 05:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 35 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 05:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 35 operstate 2 <DOWN>
+Dec 14 05:55:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 05:55:26 CellConcentrator-0010ec01e335 ofonod[13939]: oFono version 1.31
+Dec 14 05:55:27 CellConcentrator-0010ec01e335 ofonod[13939]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 05:55:29 CellConcentrator-0010ec01e335 ofonod[13939]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:00:02 CellConcentrator-0010ec01e335 ofonod[13939]: Terminating
+Dec 14 06:00:03 CellConcentrator-0010ec01e335 ofonod[13939]: Exit
+Dec 14 06:00:03 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 35 operstate 2 <DOWN>
+Dec 14 06:00:03 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 35
+Dec 14 06:00:03 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:00:15 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 36 type 1 <ETHER>
+Dec 14 06:00:15 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:00:15 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 36 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:00:15 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 36 operstate 2 <DOWN>
+Dec 14 06:00:15 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:00:28 CellConcentrator-0010ec01e335 ofonod[14488]: oFono version 1.31
+Dec 14 06:00:29 CellConcentrator-0010ec01e335 ofonod[14488]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:00:30 CellConcentrator-0010ec01e335 ofonod[14488]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:05:01 CellConcentrator-0010ec01e335 ofonod[14488]: Terminating
+Dec 14 06:05:01 CellConcentrator-0010ec01e335 ofonod[14488]: Exit
+Dec 14 06:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 36 operstate 2 <DOWN>
+Dec 14 06:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 36
+Dec 14 06:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:05:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 37 type 1 <ETHER>
+Dec 14 06:05:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:05:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 37 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:05:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 37 operstate 2 <DOWN>
+Dec 14 06:05:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:05:26 CellConcentrator-0010ec01e335 ofonod[14960]: oFono version 1.31
+Dec 14 06:05:27 CellConcentrator-0010ec01e335 ofonod[14960]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:05:29 CellConcentrator-0010ec01e335 ofonod[14960]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:10:02 CellConcentrator-0010ec01e335 ofonod[14960]: Terminating
+Dec 14 06:10:02 CellConcentrator-0010ec01e335 ofonod[14960]: Exit
+Dec 14 06:10:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 37 operstate 2 <DOWN>
+Dec 14 06:10:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 37
+Dec 14 06:10:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 38 type 1 <ETHER>
+Dec 14 06:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 38 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 38 operstate 2 <DOWN>
+Dec 14 06:10:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:10:27 CellConcentrator-0010ec01e335 ofonod[15434]: oFono version 1.31
+Dec 14 06:10:28 CellConcentrator-0010ec01e335 ofonod[15434]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:10:30 CellConcentrator-0010ec01e335 ofonod[15434]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:15:01 CellConcentrator-0010ec01e335 ofonod[15434]: Terminating
+Dec 14 06:15:02 CellConcentrator-0010ec01e335 ofonod[15434]: Exit
+Dec 14 06:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 38 operstate 2 <DOWN>
+Dec 14 06:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 38
+Dec 14 06:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 39 type 1 <ETHER>
+Dec 14 06:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 39 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 39 operstate 2 <DOWN>
+Dec 14 06:15:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:15:27 CellConcentrator-0010ec01e335 ofonod[15907]: oFono version 1.31
+Dec 14 06:15:28 CellConcentrator-0010ec01e335 ofonod[15907]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:15:29 CellConcentrator-0010ec01e335 ofonod[15907]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:20:01 CellConcentrator-0010ec01e335 ofonod[15907]: Terminating
+Dec 14 06:20:01 CellConcentrator-0010ec01e335 ofonod[15907]: Exit
+Dec 14 06:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 39 operstate 2 <DOWN>
+Dec 14 06:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 39
+Dec 14 06:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 40 type 1 <ETHER>
+Dec 14 06:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 40 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 40 operstate 2 <DOWN>
+Dec 14 06:20:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:20:26 CellConcentrator-0010ec01e335 ofonod[16381]: oFono version 1.31
+Dec 14 06:20:27 CellConcentrator-0010ec01e335 ofonod[16381]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:20:29 CellConcentrator-0010ec01e335 ofonod[16381]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:25:01 CellConcentrator-0010ec01e335 ofonod[16381]: Terminating
+Dec 14 06:25:01 CellConcentrator-0010ec01e335 ofonod[16381]: Exit
+Dec 14 06:25:01 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 40 operstate 2 <DOWN>
+Dec 14 06:25:01 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 40
+Dec 14 06:25:01 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 41 type 1 <ETHER>
+Dec 14 06:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 41 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 41 operstate 2 <DOWN>
+Dec 14 06:25:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:25:26 CellConcentrator-0010ec01e335 ofonod[16854]: oFono version 1.31
+Dec 14 06:25:27 CellConcentrator-0010ec01e335 ofonod[16854]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:25:29 CellConcentrator-0010ec01e335 ofonod[16854]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:30:02 CellConcentrator-0010ec01e335 ofonod[16854]: Terminating
+Dec 14 06:30:02 CellConcentrator-0010ec01e335 ofonod[16854]: Exit
+Dec 14 06:30:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 41 operstate 2 <DOWN>
+Dec 14 06:30:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 41
+Dec 14 06:30:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 42 type 1 <ETHER>
+Dec 14 06:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 42 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 42 operstate 2 <DOWN>
+Dec 14 06:30:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:30:27 CellConcentrator-0010ec01e335 ofonod[17330]: oFono version 1.31
+Dec 14 06:30:28 CellConcentrator-0010ec01e335 ofonod[17330]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:30:29 CellConcentrator-0010ec01e335 ofonod[17330]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:35:01 CellConcentrator-0010ec01e335 ofonod[17330]: Terminating
+Dec 14 06:35:02 CellConcentrator-0010ec01e335 ofonod[17330]: Exit
+Dec 14 06:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 42 operstate 2 <DOWN>
+Dec 14 06:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 42
+Dec 14 06:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 43 type 1 <ETHER>
+Dec 14 06:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 43 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 43 operstate 2 <DOWN>
+Dec 14 06:35:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:35:26 CellConcentrator-0010ec01e335 ofonod[17805]: oFono version 1.31
+Dec 14 06:35:28 CellConcentrator-0010ec01e335 ofonod[17805]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:35:29 CellConcentrator-0010ec01e335 ofonod[17805]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:40:01 CellConcentrator-0010ec01e335 ofonod[17805]: Terminating
+Dec 14 06:40:01 CellConcentrator-0010ec01e335 ofonod[17805]: Exit
+Dec 14 06:40:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 43 operstate 2 <DOWN>
+Dec 14 06:40:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 43
+Dec 14 06:40:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 44 type 1 <ETHER>
+Dec 14 06:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 44 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 44 operstate 2 <DOWN>
+Dec 14 06:40:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:40:26 CellConcentrator-0010ec01e335 ofonod[18278]: oFono version 1.31
+Dec 14 06:40:27 CellConcentrator-0010ec01e335 ofonod[18278]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:40:29 CellConcentrator-0010ec01e335 ofonod[18278]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:45:02 CellConcentrator-0010ec01e335 ofonod[18278]: Terminating
+Dec 14 06:45:12 CellConcentrator-0010ec01e335 ofonod[18278]: Exit
+Dec 14 06:45:17 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 44 operstate 2 <DOWN>
+Dec 14 06:45:17 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 44
+Dec 14 06:45:17 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:45:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 45 type 1 <ETHER>
+Dec 14 06:45:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:45:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 45 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:45:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 45 operstate 2 <DOWN>
+Dec 14 06:45:24 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:45:37 CellConcentrator-0010ec01e335 ofonod[18768]: oFono version 1.31
+Dec 14 06:45:38 CellConcentrator-0010ec01e335 ofonod[18768]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:45:40 CellConcentrator-0010ec01e335 ofonod[18768]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:50:01 CellConcentrator-0010ec01e335 ofonod[18768]: Terminating
+Dec 14 06:50:02 CellConcentrator-0010ec01e335 ofonod[18768]: Exit
+Dec 14 06:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 45 operstate 2 <DOWN>
+Dec 14 06:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 45
+Dec 14 06:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 46 type 1 <ETHER>
+Dec 14 06:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 46 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 46 operstate 2 <DOWN>
+Dec 14 06:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:50:27 CellConcentrator-0010ec01e335 ofonod[19229]: oFono version 1.31
+Dec 14 06:50:28 CellConcentrator-0010ec01e335 ofonod[19229]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:50:29 CellConcentrator-0010ec01e335 ofonod[19229]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 06:55:01 CellConcentrator-0010ec01e335 ofonod[19229]: Terminating
+Dec 14 06:55:01 CellConcentrator-0010ec01e335 ofonod[19229]: Exit
+Dec 14 06:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 46 operstate 2 <DOWN>
+Dec 14 06:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 46
+Dec 14 06:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 06:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 47 type 1 <ETHER>
+Dec 14 06:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 06:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 47 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 06:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 47 operstate 2 <DOWN>
+Dec 14 06:55:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 06:55:26 CellConcentrator-0010ec01e335 ofonod[19703]: oFono version 1.31
+Dec 14 06:55:27 CellConcentrator-0010ec01e335 ofonod[19703]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 06:55:29 CellConcentrator-0010ec01e335 ofonod[19703]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:00:02 CellConcentrator-0010ec01e335 ofonod[19703]: Terminating
+Dec 14 07:00:02 CellConcentrator-0010ec01e335 ofonod[19703]: Exit
+Dec 14 07:00:03 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 47 operstate 2 <DOWN>
+Dec 14 07:00:03 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 47
+Dec 14 07:00:03 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 48 type 1 <ETHER>
+Dec 14 07:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 48 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 48 operstate 2 <DOWN>
+Dec 14 07:00:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:00:27 CellConcentrator-0010ec01e335 ofonod[20190]: oFono version 1.31
+Dec 14 07:00:28 CellConcentrator-0010ec01e335 ofonod[20190]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:00:30 CellConcentrator-0010ec01e335 ofonod[20190]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:05:02 CellConcentrator-0010ec01e335 ofonod[20190]: Terminating
+Dec 14 07:05:02 CellConcentrator-0010ec01e335 ofonod[20190]: Exit
+Dec 14 07:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 48 operstate 2 <DOWN>
+Dec 14 07:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 48
+Dec 14 07:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 49 type 1 <ETHER>
+Dec 14 07:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 49 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 49 operstate 2 <DOWN>
+Dec 14 07:05:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:05:27 CellConcentrator-0010ec01e335 ofonod[20664]: oFono version 1.31
+Dec 14 07:05:28 CellConcentrator-0010ec01e335 ofonod[20664]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:05:29 CellConcentrator-0010ec01e335 ofonod[20664]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:10:01 CellConcentrator-0010ec01e335 ofonod[20664]: Terminating
+Dec 14 07:10:02 CellConcentrator-0010ec01e335 ofonod[20664]: Exit
+Dec 14 07:10:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 49 operstate 2 <DOWN>
+Dec 14 07:10:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 49
+Dec 14 07:10:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 50 type 1 <ETHER>
+Dec 14 07:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 50 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 50 operstate 2 <DOWN>
+Dec 14 07:10:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:10:26 CellConcentrator-0010ec01e335 ofonod[21136]: oFono version 1.31
+Dec 14 07:10:28 CellConcentrator-0010ec01e335 ofonod[21136]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:10:29 CellConcentrator-0010ec01e335 ofonod[21136]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:15:01 CellConcentrator-0010ec01e335 ofonod[21136]: Terminating
+Dec 14 07:15:01 CellConcentrator-0010ec01e335 ofonod[21136]: Exit
+Dec 14 07:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 50 operstate 2 <DOWN>
+Dec 14 07:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 50
+Dec 14 07:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 51 type 1 <ETHER>
+Dec 14 07:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 51 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 51 operstate 2 <DOWN>
+Dec 14 07:15:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:15:26 CellConcentrator-0010ec01e335 ofonod[21611]: oFono version 1.31
+Dec 14 07:15:27 CellConcentrator-0010ec01e335 ofonod[21611]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:15:29 CellConcentrator-0010ec01e335 ofonod[21611]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:20:02 CellConcentrator-0010ec01e335 ofonod[21611]: Terminating
+Dec 14 07:20:02 CellConcentrator-0010ec01e335 ofonod[21611]: Exit
+Dec 14 07:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 51 operstate 2 <DOWN>
+Dec 14 07:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 51
+Dec 14 07:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 52 type 1 <ETHER>
+Dec 14 07:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 52 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 52 operstate 2 <DOWN>
+Dec 14 07:20:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:20:27 CellConcentrator-0010ec01e335 ofonod[22084]: oFono version 1.31
+Dec 14 07:20:28 CellConcentrator-0010ec01e335 ofonod[22084]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:20:30 CellConcentrator-0010ec01e335 ofonod[22084]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:25:01 CellConcentrator-0010ec01e335 ofonod[22084]: Terminating
+Dec 14 07:25:02 CellConcentrator-0010ec01e335 ofonod[22084]: Exit
+Dec 14 07:25:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 52 operstate 2 <DOWN>
+Dec 14 07:25:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 52
+Dec 14 07:25:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 53 type 1 <ETHER>
+Dec 14 07:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 53 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 53 operstate 2 <DOWN>
+Dec 14 07:25:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:25:26 CellConcentrator-0010ec01e335 ofonod[22558]: oFono version 1.31
+Dec 14 07:25:28 CellConcentrator-0010ec01e335 ofonod[22558]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:25:29 CellConcentrator-0010ec01e335 ofonod[22558]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:30:01 CellConcentrator-0010ec01e335 ofonod[22558]: Terminating
+Dec 14 07:30:01 CellConcentrator-0010ec01e335 ofonod[22558]: Exit
+Dec 14 07:30:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 53 operstate 2 <DOWN>
+Dec 14 07:30:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 53
+Dec 14 07:30:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:30:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 54 type 1 <ETHER>
+Dec 14 07:30:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:30:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 54 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:30:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 54 operstate 2 <DOWN>
+Dec 14 07:30:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:30:26 CellConcentrator-0010ec01e335 ofonod[23030]: oFono version 1.31
+Dec 14 07:30:27 CellConcentrator-0010ec01e335 ofonod[23030]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:30:29 CellConcentrator-0010ec01e335 ofonod[23030]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:35:02 CellConcentrator-0010ec01e335 ofonod[23030]: Terminating
+Dec 14 07:35:02 CellConcentrator-0010ec01e335 ofonod[23030]: Exit
+Dec 14 07:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 54 operstate 2 <DOWN>
+Dec 14 07:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 54
+Dec 14 07:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 55 type 1 <ETHER>
+Dec 14 07:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 55 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 55 operstate 2 <DOWN>
+Dec 14 07:35:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:35:27 CellConcentrator-0010ec01e335 ofonod[23503]: oFono version 1.31
+Dec 14 07:35:28 CellConcentrator-0010ec01e335 ofonod[23503]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:35:30 CellConcentrator-0010ec01e335 ofonod[23503]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:40:01 CellConcentrator-0010ec01e335 ofonod[23503]: Terminating
+Dec 14 07:40:02 CellConcentrator-0010ec01e335 ofonod[23503]: Exit
+Dec 14 07:40:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 55 operstate 2 <DOWN>
+Dec 14 07:40:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 55
+Dec 14 07:40:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 56 type 1 <ETHER>
+Dec 14 07:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 56 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 56 operstate 2 <DOWN>
+Dec 14 07:40:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:40:26 CellConcentrator-0010ec01e335 ofonod[23979]: oFono version 1.31
+Dec 14 07:40:28 CellConcentrator-0010ec01e335 ofonod[23979]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:40:29 CellConcentrator-0010ec01e335 ofonod[23979]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:45:01 CellConcentrator-0010ec01e335 ofonod[23979]: Terminating
+Dec 14 07:45:01 CellConcentrator-0010ec01e335 ofonod[23979]: Exit
+Dec 14 07:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 56 operstate 2 <DOWN>
+Dec 14 07:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 56
+Dec 14 07:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:45:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 57 type 1 <ETHER>
+Dec 14 07:45:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:45:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 57 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:45:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 57 operstate 2 <DOWN>
+Dec 14 07:45:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:45:26 CellConcentrator-0010ec01e335 ofonod[24451]: oFono version 1.31
+Dec 14 07:45:27 CellConcentrator-0010ec01e335 ofonod[24451]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:45:29 CellConcentrator-0010ec01e335 ofonod[24451]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:50:02 CellConcentrator-0010ec01e335 ofonod[24451]: Terminating
+Dec 14 07:50:02 CellConcentrator-0010ec01e335 ofonod[24451]: Exit
+Dec 14 07:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 57 operstate 2 <DOWN>
+Dec 14 07:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 57
+Dec 14 07:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 58 type 1 <ETHER>
+Dec 14 07:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 58 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 58 operstate 2 <DOWN>
+Dec 14 07:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:50:27 CellConcentrator-0010ec01e335 ofonod[24926]: oFono version 1.31
+Dec 14 07:50:28 CellConcentrator-0010ec01e335 ofonod[24926]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:50:30 CellConcentrator-0010ec01e335 ofonod[24926]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 07:55:01 CellConcentrator-0010ec01e335 ofonod[24926]: Terminating
+Dec 14 07:55:02 CellConcentrator-0010ec01e335 ofonod[24926]: Exit
+Dec 14 07:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 58 operstate 2 <DOWN>
+Dec 14 07:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 58
+Dec 14 07:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 07:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 59 type 1 <ETHER>
+Dec 14 07:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 07:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 59 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 07:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 59 operstate 2 <DOWN>
+Dec 14 07:55:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 07:55:27 CellConcentrator-0010ec01e335 ofonod[25400]: oFono version 1.31
+Dec 14 07:55:28 CellConcentrator-0010ec01e335 ofonod[25400]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 07:55:29 CellConcentrator-0010ec01e335 ofonod[25400]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:00:01 CellConcentrator-0010ec01e335 ofonod[25400]: Terminating
+Dec 14 08:00:02 CellConcentrator-0010ec01e335 ofonod[25400]: Exit
+Dec 14 08:00:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 59 operstate 2 <DOWN>
+Dec 14 08:00:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 59
+Dec 14 08:00:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 60 type 1 <ETHER>
+Dec 14 08:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 60 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 60 operstate 2 <DOWN>
+Dec 14 08:00:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:00:26 CellConcentrator-0010ec01e335 ofonod[25887]: oFono version 1.31
+Dec 14 08:00:28 CellConcentrator-0010ec01e335 ofonod[25887]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:00:29 CellConcentrator-0010ec01e335 ofonod[25887]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:05:01 CellConcentrator-0010ec01e335 ofonod[25887]: Terminating
+Dec 14 08:05:01 CellConcentrator-0010ec01e335 ofonod[25887]: Exit
+Dec 14 08:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 60 operstate 2 <DOWN>
+Dec 14 08:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 60
+Dec 14 08:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:05:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 61 type 1 <ETHER>
+Dec 14 08:05:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:05:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 61 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:05:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 61 operstate 2 <DOWN>
+Dec 14 08:05:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:05:26 CellConcentrator-0010ec01e335 ofonod[26357]: oFono version 1.31
+Dec 14 08:05:27 CellConcentrator-0010ec01e335 ofonod[26357]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:05:29 CellConcentrator-0010ec01e335 ofonod[26357]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:10:02 CellConcentrator-0010ec01e335 ofonod[26357]: Terminating
+Dec 14 08:10:02 CellConcentrator-0010ec01e335 ofonod[26357]: Exit
+Dec 14 08:10:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 61 operstate 2 <DOWN>
+Dec 14 08:10:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 61
+Dec 14 08:10:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 62 type 1 <ETHER>
+Dec 14 08:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 62 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 62 operstate 2 <DOWN>
+Dec 14 08:10:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:10:27 CellConcentrator-0010ec01e335 ofonod[26831]: oFono version 1.31
+Dec 14 08:10:28 CellConcentrator-0010ec01e335 ofonod[26831]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:10:29 CellConcentrator-0010ec01e335 ofonod[26831]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:15:01 CellConcentrator-0010ec01e335 ofonod[26831]: Terminating
+Dec 14 08:15:02 CellConcentrator-0010ec01e335 ofonod[26831]: Exit
+Dec 14 08:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 62 operstate 2 <DOWN>
+Dec 14 08:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 62
+Dec 14 08:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 63 type 1 <ETHER>
+Dec 14 08:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 63 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 63 operstate 2 <DOWN>
+Dec 14 08:15:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:15:26 CellConcentrator-0010ec01e335 ofonod[27306]: oFono version 1.31
+Dec 14 08:15:28 CellConcentrator-0010ec01e335 ofonod[27306]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:15:29 CellConcentrator-0010ec01e335 ofonod[27306]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:20:01 CellConcentrator-0010ec01e335 ofonod[27306]: Terminating
+Dec 14 08:20:01 CellConcentrator-0010ec01e335 ofonod[27306]: Exit
+Dec 14 08:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 63 operstate 2 <DOWN>
+Dec 14 08:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 63
+Dec 14 08:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:20:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 64 type 1 <ETHER>
+Dec 14 08:20:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:20:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 64 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:20:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 64 operstate 2 <DOWN>
+Dec 14 08:20:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:20:26 CellConcentrator-0010ec01e335 ofonod[27780]: oFono version 1.31
+Dec 14 08:20:27 CellConcentrator-0010ec01e335 ofonod[27780]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:20:29 CellConcentrator-0010ec01e335 ofonod[27780]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:25:02 CellConcentrator-0010ec01e335 ofonod[27780]: Terminating
+Dec 14 08:25:02 CellConcentrator-0010ec01e335 ofonod[27780]: Exit
+Dec 14 08:25:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 64 operstate 2 <DOWN>
+Dec 14 08:25:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 64
+Dec 14 08:25:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 65 type 1 <ETHER>
+Dec 14 08:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 65 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 65 operstate 2 <DOWN>
+Dec 14 08:25:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:25:27 CellConcentrator-0010ec01e335 ofonod[28255]: oFono version 1.31
+Dec 14 08:25:28 CellConcentrator-0010ec01e335 ofonod[28255]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:25:29 CellConcentrator-0010ec01e335 ofonod[28255]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:30:01 CellConcentrator-0010ec01e335 ofonod[28255]: Terminating
+Dec 14 08:30:02 CellConcentrator-0010ec01e335 ofonod[28255]: Exit
+Dec 14 08:30:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 65 operstate 2 <DOWN>
+Dec 14 08:30:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 65
+Dec 14 08:30:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 66 type 1 <ETHER>
+Dec 14 08:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 66 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 66 operstate 2 <DOWN>
+Dec 14 08:30:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:30:26 CellConcentrator-0010ec01e335 ofonod[28728]: oFono version 1.31
+Dec 14 08:30:28 CellConcentrator-0010ec01e335 ofonod[28728]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:30:29 CellConcentrator-0010ec01e335 ofonod[28728]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:35:01 CellConcentrator-0010ec01e335 ofonod[28728]: Terminating
+Dec 14 08:35:01 CellConcentrator-0010ec01e335 ofonod[28728]: Exit
+Dec 14 08:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 66 operstate 2 <DOWN>
+Dec 14 08:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 66
+Dec 14 08:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:35:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 67 type 1 <ETHER>
+Dec 14 08:35:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:35:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 67 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:35:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 67 operstate 2 <DOWN>
+Dec 14 08:35:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:35:26 CellConcentrator-0010ec01e335 ofonod[29202]: oFono version 1.31
+Dec 14 08:35:27 CellConcentrator-0010ec01e335 ofonod[29202]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:35:29 CellConcentrator-0010ec01e335 ofonod[29202]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:40:02 CellConcentrator-0010ec01e335 ofonod[29202]: Terminating
+Dec 14 08:40:02 CellConcentrator-0010ec01e335 ofonod[29202]: Exit
+Dec 14 08:40:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 67 operstate 2 <DOWN>
+Dec 14 08:40:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 67
+Dec 14 08:40:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 68 type 1 <ETHER>
+Dec 14 08:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 68 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 68 operstate 2 <DOWN>
+Dec 14 08:40:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:40:27 CellConcentrator-0010ec01e335 ofonod[29677]: oFono version 1.31
+Dec 14 08:40:28 CellConcentrator-0010ec01e335 ofonod[29677]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:40:29 CellConcentrator-0010ec01e335 ofonod[29677]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:45:01 CellConcentrator-0010ec01e335 ofonod[29677]: Terminating
+Dec 14 08:45:02 CellConcentrator-0010ec01e335 ofonod[29677]: Exit
+Dec 14 08:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 68 operstate 2 <DOWN>
+Dec 14 08:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 68
+Dec 14 08:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 69 type 1 <ETHER>
+Dec 14 08:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 69 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 69 operstate 2 <DOWN>
+Dec 14 08:45:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:45:26 CellConcentrator-0010ec01e335 ofonod[30152]: oFono version 1.31
+Dec 14 08:45:28 CellConcentrator-0010ec01e335 ofonod[30152]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:45:29 CellConcentrator-0010ec01e335 ofonod[30152]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:50:01 CellConcentrator-0010ec01e335 ofonod[30152]: Terminating
+Dec 14 08:50:01 CellConcentrator-0010ec01e335 ofonod[30152]: Exit
+Dec 14 08:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 69 operstate 2 <DOWN>
+Dec 14 08:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 69
+Dec 14 08:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:50:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 70 type 1 <ETHER>
+Dec 14 08:50:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:50:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 70 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:50:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 70 operstate 2 <DOWN>
+Dec 14 08:50:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:50:26 CellConcentrator-0010ec01e335 ofonod[30626]: oFono version 1.31
+Dec 14 08:50:27 CellConcentrator-0010ec01e335 ofonod[30626]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:50:29 CellConcentrator-0010ec01e335 ofonod[30626]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 08:55:02 CellConcentrator-0010ec01e335 ofonod[30626]: Terminating
+Dec 14 08:55:02 CellConcentrator-0010ec01e335 ofonod[30626]: Exit
+Dec 14 08:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 70 operstate 2 <DOWN>
+Dec 14 08:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 70
+Dec 14 08:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 08:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 71 type 1 <ETHER>
+Dec 14 08:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 08:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 71 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 08:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 71 operstate 2 <DOWN>
+Dec 14 08:55:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 08:55:27 CellConcentrator-0010ec01e335 ofonod[31101]: oFono version 1.31
+Dec 14 08:55:28 CellConcentrator-0010ec01e335 ofonod[31101]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 08:55:29 CellConcentrator-0010ec01e335 ofonod[31101]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:00:01 CellConcentrator-0010ec01e335 ofonod[31101]: Terminating
+Dec 14 09:00:02 CellConcentrator-0010ec01e335 ofonod[31101]: Exit
+Dec 14 09:00:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 71 operstate 2 <DOWN>
+Dec 14 09:00:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 71
+Dec 14 09:00:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 72 type 1 <ETHER>
+Dec 14 09:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 72 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 72 operstate 2 <DOWN>
+Dec 14 09:00:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:00:27 CellConcentrator-0010ec01e335 ofonod[31587]: oFono version 1.31
+Dec 14 09:00:28 CellConcentrator-0010ec01e335 ofonod[31587]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:00:29 CellConcentrator-0010ec01e335 ofonod[31587]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:05:01 CellConcentrator-0010ec01e335 ofonod[31587]: Terminating
+Dec 14 09:05:01 CellConcentrator-0010ec01e335 ofonod[31587]: Exit
+Dec 14 09:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 72 operstate 2 <DOWN>
+Dec 14 09:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 72
+Dec 14 09:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:05:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 73 type 1 <ETHER>
+Dec 14 09:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 73 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 73 operstate 2 <DOWN>
+Dec 14 09:05:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:05:26 CellConcentrator-0010ec01e335 ofonod[32059]: oFono version 1.31
+Dec 14 09:05:27 CellConcentrator-0010ec01e335 ofonod[32059]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:05:29 CellConcentrator-0010ec01e335 ofonod[32059]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:10:02 CellConcentrator-0010ec01e335 ofonod[32059]: Terminating
+Dec 14 09:10:02 CellConcentrator-0010ec01e335 ofonod[32059]: Exit
+Dec 14 09:10:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 73 operstate 2 <DOWN>
+Dec 14 09:10:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 73
+Dec 14 09:10:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 74 type 1 <ETHER>
+Dec 14 09:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 74 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 74 operstate 2 <DOWN>
+Dec 14 09:10:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:10:27 CellConcentrator-0010ec01e335 ofonod[32536]: oFono version 1.31
+Dec 14 09:10:28 CellConcentrator-0010ec01e335 ofonod[32536]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:10:30 CellConcentrator-0010ec01e335 ofonod[32536]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:15:01 CellConcentrator-0010ec01e335 ofonod[32536]: Terminating
+Dec 14 09:15:02 CellConcentrator-0010ec01e335 ofonod[32536]: Exit
+Dec 14 09:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 74 operstate 2 <DOWN>
+Dec 14 09:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 74
+Dec 14 09:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 75 type 1 <ETHER>
+Dec 14 09:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 75 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 75 operstate 2 <DOWN>
+Dec 14 09:15:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:15:26 CellConcentrator-0010ec01e335 ofonod[561]: oFono version 1.31
+Dec 14 09:15:28 CellConcentrator-0010ec01e335 ofonod[561]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:15:29 CellConcentrator-0010ec01e335 ofonod[561]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:20:01 CellConcentrator-0010ec01e335 ofonod[561]: Terminating
+Dec 14 09:20:01 CellConcentrator-0010ec01e335 ofonod[561]: Exit
+Dec 14 09:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 75 operstate 2 <DOWN>
+Dec 14 09:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 75
+Dec 14 09:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:20:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 76 type 1 <ETHER>
+Dec 14 09:20:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:20:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 76 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:20:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 76 operstate 2 <DOWN>
+Dec 14 09:20:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:20:26 CellConcentrator-0010ec01e335 ofonod[1033]: oFono version 1.31
+Dec 14 09:20:27 CellConcentrator-0010ec01e335 ofonod[1033]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:20:29 CellConcentrator-0010ec01e335 ofonod[1033]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:25:02 CellConcentrator-0010ec01e335 ofonod[1033]: Terminating
+Dec 14 09:25:02 CellConcentrator-0010ec01e335 ofonod[1033]: Exit
+Dec 14 09:25:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 76 operstate 2 <DOWN>
+Dec 14 09:25:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 76
+Dec 14 09:25:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 77 type 1 <ETHER>
+Dec 14 09:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 77 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 77 operstate 2 <DOWN>
+Dec 14 09:25:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:25:27 CellConcentrator-0010ec01e335 ofonod[1509]: oFono version 1.31
+Dec 14 09:25:28 CellConcentrator-0010ec01e335 ofonod[1509]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:25:29 CellConcentrator-0010ec01e335 ofonod[1509]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:30:01 CellConcentrator-0010ec01e335 ofonod[1509]: Terminating
+Dec 14 09:30:02 CellConcentrator-0010ec01e335 ofonod[1509]: Exit
+Dec 14 09:30:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 77 operstate 2 <DOWN>
+Dec 14 09:30:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 77
+Dec 14 09:30:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 78 type 1 <ETHER>
+Dec 14 09:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 78 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 78 operstate 2 <DOWN>
+Dec 14 09:30:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:30:26 CellConcentrator-0010ec01e335 ofonod[1983]: oFono version 1.31
+Dec 14 09:30:28 CellConcentrator-0010ec01e335 ofonod[1983]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:30:29 CellConcentrator-0010ec01e335 ofonod[1983]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:35:01 CellConcentrator-0010ec01e335 ofonod[1983]: Terminating
+Dec 14 09:35:01 CellConcentrator-0010ec01e335 ofonod[1983]: Exit
+Dec 14 09:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 78 operstate 2 <DOWN>
+Dec 14 09:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 78
+Dec 14 09:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:35:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 79 type 1 <ETHER>
+Dec 14 09:35:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:35:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 79 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:35:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 79 operstate 2 <DOWN>
+Dec 14 09:35:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:35:26 CellConcentrator-0010ec01e335 ofonod[2455]: oFono version 1.31
+Dec 14 09:35:27 CellConcentrator-0010ec01e335 ofonod[2455]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:35:29 CellConcentrator-0010ec01e335 ofonod[2455]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:40:02 CellConcentrator-0010ec01e335 ofonod[2455]: Terminating
+Dec 14 09:40:02 CellConcentrator-0010ec01e335 ofonod[2455]: Exit
+Dec 14 09:40:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 79 operstate 2 <DOWN>
+Dec 14 09:40:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 79
+Dec 14 09:40:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 80 type 1 <ETHER>
+Dec 14 09:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 80 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 80 operstate 2 <DOWN>
+Dec 14 09:40:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:40:27 CellConcentrator-0010ec01e335 ofonod[2932]: oFono version 1.31
+Dec 14 09:40:28 CellConcentrator-0010ec01e335 ofonod[2932]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:40:30 CellConcentrator-0010ec01e335 ofonod[2932]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:45:01 CellConcentrator-0010ec01e335 ofonod[2932]: Terminating
+Dec 14 09:45:02 CellConcentrator-0010ec01e335 ofonod[2932]: Exit
+Dec 14 09:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 80 operstate 2 <DOWN>
+Dec 14 09:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 80
+Dec 14 09:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 81 type 1 <ETHER>
+Dec 14 09:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 81 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 81 operstate 2 <DOWN>
+Dec 14 09:45:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:45:27 CellConcentrator-0010ec01e335 ofonod[3405]: oFono version 1.31
+Dec 14 09:45:28 CellConcentrator-0010ec01e335 ofonod[3405]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:45:29 CellConcentrator-0010ec01e335 ofonod[3405]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:50:01 CellConcentrator-0010ec01e335 ofonod[3405]: Terminating
+Dec 14 09:50:01 CellConcentrator-0010ec01e335 ofonod[3405]: Exit
+Dec 14 09:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 81 operstate 2 <DOWN>
+Dec 14 09:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 81
+Dec 14 09:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 82 type 1 <ETHER>
+Dec 14 09:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 82 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 82 operstate 2 <DOWN>
+Dec 14 09:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:50:26 CellConcentrator-0010ec01e335 ofonod[3878]: oFono version 1.31
+Dec 14 09:50:27 CellConcentrator-0010ec01e335 ofonod[3878]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:50:29 CellConcentrator-0010ec01e335 ofonod[3878]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 09:55:02 CellConcentrator-0010ec01e335 ofonod[3878]: Terminating
+Dec 14 09:55:02 CellConcentrator-0010ec01e335 ofonod[3878]: Exit
+Dec 14 09:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 82 operstate 2 <DOWN>
+Dec 14 09:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 82
+Dec 14 09:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 09:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 83 type 1 <ETHER>
+Dec 14 09:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 09:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 83 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 09:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 83 operstate 2 <DOWN>
+Dec 14 09:55:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 09:55:27 CellConcentrator-0010ec01e335 ofonod[4351]: oFono version 1.31
+Dec 14 09:55:28 CellConcentrator-0010ec01e335 ofonod[4351]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 09:55:29 CellConcentrator-0010ec01e335 ofonod[4351]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:00:01 CellConcentrator-0010ec01e335 ofonod[4351]: Terminating
+Dec 14 10:00:02 CellConcentrator-0010ec01e335 ofonod[4351]: Exit
+Dec 14 10:00:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 83 operstate 2 <DOWN>
+Dec 14 10:00:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 83
+Dec 14 10:00:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 84 type 1 <ETHER>
+Dec 14 10:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 84 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 84 operstate 2 <DOWN>
+Dec 14 10:00:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:00:27 CellConcentrator-0010ec01e335 ofonod[4838]: oFono version 1.31
+Dec 14 10:00:28 CellConcentrator-0010ec01e335 ofonod[4838]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:00:29 CellConcentrator-0010ec01e335 ofonod[4838]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:05:01 CellConcentrator-0010ec01e335 ofonod[4838]: Terminating
+Dec 14 10:05:01 CellConcentrator-0010ec01e335 ofonod[4838]: Exit
+Dec 14 10:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 84 operstate 2 <DOWN>
+Dec 14 10:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 84
+Dec 14 10:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 85 type 1 <ETHER>
+Dec 14 10:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 85 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 85 operstate 2 <DOWN>
+Dec 14 10:05:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:05:26 CellConcentrator-0010ec01e335 ofonod[5306]: oFono version 1.31
+Dec 14 10:05:27 CellConcentrator-0010ec01e335 ofonod[5306]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:05:29 CellConcentrator-0010ec01e335 ofonod[5306]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:10:02 CellConcentrator-0010ec01e335 ofonod[5306]: Terminating
+Dec 14 10:10:12 CellConcentrator-0010ec01e335 ofonod[5306]: Exit
+Dec 14 10:10:17 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 85 operstate 2 <DOWN>
+Dec 14 10:10:17 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 85
+Dec 14 10:10:17 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:10:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 86 type 1 <ETHER>
+Dec 14 10:10:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:10:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 86 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:10:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 86 operstate 2 <DOWN>
+Dec 14 10:10:24 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:10:37 CellConcentrator-0010ec01e335 ofonod[5798]: oFono version 1.31
+Dec 14 10:10:38 CellConcentrator-0010ec01e335 ofonod[5798]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:10:40 CellConcentrator-0010ec01e335 ofonod[5798]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:15:01 CellConcentrator-0010ec01e335 ofonod[5798]: Terminating
+Dec 14 10:15:02 CellConcentrator-0010ec01e335 ofonod[5798]: Exit
+Dec 14 10:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 86 operstate 2 <DOWN>
+Dec 14 10:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 86
+Dec 14 10:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 87 type 1 <ETHER>
+Dec 14 10:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 87 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 87 operstate 2 <DOWN>
+Dec 14 10:15:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:15:27 CellConcentrator-0010ec01e335 ofonod[6257]: oFono version 1.31
+Dec 14 10:15:28 CellConcentrator-0010ec01e335 ofonod[6257]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:15:29 CellConcentrator-0010ec01e335 ofonod[6257]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:20:01 CellConcentrator-0010ec01e335 ofonod[6257]: Terminating
+Dec 14 10:20:02 CellConcentrator-0010ec01e335 ofonod[6257]: Exit
+Dec 14 10:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 87 operstate 2 <DOWN>
+Dec 14 10:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 87
+Dec 14 10:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 88 type 1 <ETHER>
+Dec 14 10:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 88 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 88 operstate 2 <DOWN>
+Dec 14 10:20:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:20:27 CellConcentrator-0010ec01e335 ofonod[6730]: oFono version 1.31
+Dec 14 10:20:28 CellConcentrator-0010ec01e335 ofonod[6730]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:20:29 CellConcentrator-0010ec01e335 ofonod[6730]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:25:01 CellConcentrator-0010ec01e335 ofonod[6730]: Terminating
+Dec 14 10:25:01 CellConcentrator-0010ec01e335 ofonod[6730]: Exit
+Dec 14 10:25:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 88 operstate 2 <DOWN>
+Dec 14 10:25:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 88
+Dec 14 10:25:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 89 type 1 <ETHER>
+Dec 14 10:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 89 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 89 operstate 2 <DOWN>
+Dec 14 10:25:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:25:26 CellConcentrator-0010ec01e335 ofonod[7203]: oFono version 1.31
+Dec 14 10:25:28 CellConcentrator-0010ec01e335 ofonod[7203]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:25:29 CellConcentrator-0010ec01e335 ofonod[7203]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:30:02 CellConcentrator-0010ec01e335 ofonod[7203]: Terminating
+Dec 14 10:30:12 CellConcentrator-0010ec01e335 ofonod[7203]: Exit
+Dec 14 10:30:17 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 89 operstate 2 <DOWN>
+Dec 14 10:30:17 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 89
+Dec 14 10:30:17 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:30:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 90 type 1 <ETHER>
+Dec 14 10:30:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:30:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 90 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:30:24 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 90 operstate 2 <DOWN>
+Dec 14 10:30:24 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:30:37 CellConcentrator-0010ec01e335 ofonod[7691]: oFono version 1.31
+Dec 14 10:30:38 CellConcentrator-0010ec01e335 ofonod[7691]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:30:40 CellConcentrator-0010ec01e335 ofonod[7691]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:35:01 CellConcentrator-0010ec01e335 ofonod[7691]: Terminating
+Dec 14 10:35:02 CellConcentrator-0010ec01e335 ofonod[7691]: Exit
+Dec 14 10:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 90 operstate 2 <DOWN>
+Dec 14 10:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 90
+Dec 14 10:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 91 type 1 <ETHER>
+Dec 14 10:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 91 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 91 operstate 2 <DOWN>
+Dec 14 10:35:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:35:27 CellConcentrator-0010ec01e335 ofonod[8151]: oFono version 1.31
+Dec 14 10:35:28 CellConcentrator-0010ec01e335 ofonod[8151]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:35:29 CellConcentrator-0010ec01e335 ofonod[8151]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:40:01 CellConcentrator-0010ec01e335 ofonod[8151]: Terminating
+Dec 14 10:40:02 CellConcentrator-0010ec01e335 ofonod[8151]: Exit
+Dec 14 10:40:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 91 operstate 2 <DOWN>
+Dec 14 10:40:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 91
+Dec 14 10:40:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 92 type 1 <ETHER>
+Dec 14 10:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 92 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 92 operstate 2 <DOWN>
+Dec 14 10:40:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:40:26 CellConcentrator-0010ec01e335 ofonod[8625]: oFono version 1.31
+Dec 14 10:40:28 CellConcentrator-0010ec01e335 ofonod[8625]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:40:29 CellConcentrator-0010ec01e335 ofonod[8625]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:45:01 CellConcentrator-0010ec01e335 ofonod[8625]: Terminating
+Dec 14 10:45:01 CellConcentrator-0010ec01e335 ofonod[8625]: Exit
+Dec 14 10:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 92 operstate 2 <DOWN>
+Dec 14 10:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 92
+Dec 14 10:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:45:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 93 type 1 <ETHER>
+Dec 14 10:45:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:45:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 93 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:45:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 93 operstate 2 <DOWN>
+Dec 14 10:45:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:45:26 CellConcentrator-0010ec01e335 ofonod[9097]: oFono version 1.31
+Dec 14 10:45:27 CellConcentrator-0010ec01e335 ofonod[9097]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:45:29 CellConcentrator-0010ec01e335 ofonod[9097]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:50:01 CellConcentrator-0010ec01e335 ofonod[9097]: Terminating
+Dec 14 10:50:02 CellConcentrator-0010ec01e335 ofonod[9097]: Exit
+Dec 14 10:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 93 operstate 2 <DOWN>
+Dec 14 10:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 93
+Dec 14 10:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 94 type 1 <ETHER>
+Dec 14 10:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 94 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 94 operstate 2 <DOWN>
+Dec 14 10:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:50:27 CellConcentrator-0010ec01e335 ofonod[9571]: oFono version 1.31
+Dec 14 10:50:28 CellConcentrator-0010ec01e335 ofonod[9571]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:50:29 CellConcentrator-0010ec01e335 ofonod[9571]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 10:55:01 CellConcentrator-0010ec01e335 ofonod[9571]: Terminating
+Dec 14 10:55:02 CellConcentrator-0010ec01e335 ofonod[9571]: Exit
+Dec 14 10:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 94 operstate 2 <DOWN>
+Dec 14 10:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 94
+Dec 14 10:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 10:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 95 type 1 <ETHER>
+Dec 14 10:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 10:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 95 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 10:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 95 operstate 2 <DOWN>
+Dec 14 10:55:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 10:55:26 CellConcentrator-0010ec01e335 ofonod[10044]: oFono version 1.31
+Dec 14 10:55:28 CellConcentrator-0010ec01e335 ofonod[10044]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 10:55:29 CellConcentrator-0010ec01e335 ofonod[10044]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:00:01 CellConcentrator-0010ec01e335 ofonod[10044]: Terminating
+Dec 14 11:00:01 CellConcentrator-0010ec01e335 ofonod[10044]: Exit
+Dec 14 11:00:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 95 operstate 2 <DOWN>
+Dec 14 11:00:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 95
+Dec 14 11:00:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:00:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 96 type 1 <ETHER>
+Dec 14 11:00:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:00:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 96 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:00:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 96 operstate 2 <DOWN>
+Dec 14 11:00:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:00:26 CellConcentrator-0010ec01e335 ofonod[10527]: oFono version 1.31
+Dec 14 11:00:27 CellConcentrator-0010ec01e335 ofonod[10527]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:00:29 CellConcentrator-0010ec01e335 ofonod[10527]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:05:02 CellConcentrator-0010ec01e335 ofonod[10527]: Terminating
+Dec 14 11:05:02 CellConcentrator-0010ec01e335 ofonod[10527]: Exit
+Dec 14 11:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 96 operstate 2 <DOWN>
+Dec 14 11:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 96
+Dec 14 11:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 97 type 1 <ETHER>
+Dec 14 11:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 97 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 97 operstate 2 <DOWN>
+Dec 14 11:05:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:05:27 CellConcentrator-0010ec01e335 ofonod[11002]: oFono version 1.31
+Dec 14 11:05:28 CellConcentrator-0010ec01e335 ofonod[11002]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:05:29 CellConcentrator-0010ec01e335 ofonod[11002]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:10:01 CellConcentrator-0010ec01e335 ofonod[11002]: Terminating
+Dec 14 11:10:02 CellConcentrator-0010ec01e335 ofonod[11002]: Exit
+Dec 14 11:10:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 97 operstate 2 <DOWN>
+Dec 14 11:10:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 97
+Dec 14 11:10:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 98 type 1 <ETHER>
+Dec 14 11:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 98 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 98 operstate 2 <DOWN>
+Dec 14 11:10:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:10:26 CellConcentrator-0010ec01e335 ofonod[11477]: oFono version 1.31
+Dec 14 11:10:28 CellConcentrator-0010ec01e335 ofonod[11477]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:10:29 CellConcentrator-0010ec01e335 ofonod[11477]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:15:01 CellConcentrator-0010ec01e335 ofonod[11477]: Terminating
+Dec 14 11:15:01 CellConcentrator-0010ec01e335 ofonod[11477]: Exit
+Dec 14 11:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 98 operstate 2 <DOWN>
+Dec 14 11:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 98
+Dec 14 11:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 99 type 1 <ETHER>
+Dec 14 11:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 99 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:15:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 99 operstate 2 <DOWN>
+Dec 14 11:15:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:15:26 CellConcentrator-0010ec01e335 ofonod[11950]: oFono version 1.31
+Dec 14 11:15:27 CellConcentrator-0010ec01e335 ofonod[11950]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:15:29 CellConcentrator-0010ec01e335 ofonod[11950]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:20:02 CellConcentrator-0010ec01e335 ofonod[11950]: Terminating
+Dec 14 11:20:02 CellConcentrator-0010ec01e335 ofonod[11950]: Exit
+Dec 14 11:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 99 operstate 2 <DOWN>
+Dec 14 11:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 99
+Dec 14 11:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 100 type 1 <ETHER>
+Dec 14 11:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 100 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 100 operstate 2 <DOWN>
+Dec 14 11:20:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:20:27 CellConcentrator-0010ec01e335 ofonod[12422]: oFono version 1.31
+Dec 14 11:20:28 CellConcentrator-0010ec01e335 ofonod[12422]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:20:30 CellConcentrator-0010ec01e335 ofonod[12422]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:25:01 CellConcentrator-0010ec01e335 ofonod[12422]: Terminating
+Dec 14 11:25:02 CellConcentrator-0010ec01e335 ofonod[12422]: Exit
+Dec 14 11:25:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 100 operstate 2 <DOWN>
+Dec 14 11:25:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 100
+Dec 14 11:25:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 101 type 1 <ETHER>
+Dec 14 11:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 101 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:25:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 101 operstate 2 <DOWN>
+Dec 14 11:25:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:25:27 CellConcentrator-0010ec01e335 ofonod[12895]: oFono version 1.31
+Dec 14 11:25:28 CellConcentrator-0010ec01e335 ofonod[12895]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:25:29 CellConcentrator-0010ec01e335 ofonod[12895]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:30:01 CellConcentrator-0010ec01e335 ofonod[12895]: Terminating
+Dec 14 11:30:01 CellConcentrator-0010ec01e335 ofonod[12895]: Exit
+Dec 14 11:30:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 101 operstate 2 <DOWN>
+Dec 14 11:30:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 101
+Dec 14 11:30:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 102 type 1 <ETHER>
+Dec 14 11:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 102 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 102 operstate 2 <DOWN>
+Dec 14 11:30:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:30:26 CellConcentrator-0010ec01e335 ofonod[13370]: oFono version 1.31
+Dec 14 11:30:27 CellConcentrator-0010ec01e335 ofonod[13370]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:30:29 CellConcentrator-0010ec01e335 ofonod[13370]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:35:02 CellConcentrator-0010ec01e335 ofonod[13370]: Terminating
+Dec 14 11:35:02 CellConcentrator-0010ec01e335 ofonod[13370]: Exit
+Dec 14 11:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 102 operstate 2 <DOWN>
+Dec 14 11:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 102
+Dec 14 11:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 103 type 1 <ETHER>
+Dec 14 11:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 103 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 103 operstate 2 <DOWN>
+Dec 14 11:35:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:35:27 CellConcentrator-0010ec01e335 ofonod[13842]: oFono version 1.31
+Dec 14 11:35:28 CellConcentrator-0010ec01e335 ofonod[13842]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:35:30 CellConcentrator-0010ec01e335 ofonod[13842]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:40:01 CellConcentrator-0010ec01e335 ofonod[13842]: Terminating
+Dec 14 11:40:02 CellConcentrator-0010ec01e335 ofonod[13842]: Exit
+Dec 14 11:40:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 103 operstate 2 <DOWN>
+Dec 14 11:40:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 103
+Dec 14 11:40:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 104 type 1 <ETHER>
+Dec 14 11:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 104 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:40:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 104 operstate 2 <DOWN>
+Dec 14 11:40:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:40:27 CellConcentrator-0010ec01e335 ofonod[14317]: oFono version 1.31
+Dec 14 11:40:28 CellConcentrator-0010ec01e335 ofonod[14317]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:40:29 CellConcentrator-0010ec01e335 ofonod[14317]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:45:01 CellConcentrator-0010ec01e335 ofonod[14317]: Terminating
+Dec 14 11:45:02 CellConcentrator-0010ec01e335 ofonod[14317]: Exit
+Dec 14 11:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 104 operstate 2 <DOWN>
+Dec 14 11:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 104
+Dec 14 11:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 105 type 1 <ETHER>
+Dec 14 11:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 105 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 105 operstate 2 <DOWN>
+Dec 14 11:45:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:45:26 CellConcentrator-0010ec01e335 ofonod[14789]: oFono version 1.31
+Dec 14 11:45:27 CellConcentrator-0010ec01e335 ofonod[14789]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:45:29 CellConcentrator-0010ec01e335 ofonod[14789]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:50:02 CellConcentrator-0010ec01e335 ofonod[14789]: Terminating
+Dec 14 11:50:02 CellConcentrator-0010ec01e335 ofonod[14789]: Exit
+Dec 14 11:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 105 operstate 2 <DOWN>
+Dec 14 11:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 105
+Dec 14 11:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 106 type 1 <ETHER>
+Dec 14 11:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 106 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 106 operstate 2 <DOWN>
+Dec 14 11:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:50:27 CellConcentrator-0010ec01e335 ofonod[15265]: oFono version 1.31
+Dec 14 11:50:28 CellConcentrator-0010ec01e335 ofonod[15265]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:50:30 CellConcentrator-0010ec01e335 ofonod[15265]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 11:55:01 CellConcentrator-0010ec01e335 ofonod[15265]: Terminating
+Dec 14 11:55:02 CellConcentrator-0010ec01e335 ofonod[15265]: Exit
+Dec 14 11:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 106 operstate 2 <DOWN>
+Dec 14 11:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 106
+Dec 14 11:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 11:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 107 type 1 <ETHER>
+Dec 14 11:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 11:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 107 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 11:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 107 operstate 2 <DOWN>
+Dec 14 11:55:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 11:55:27 CellConcentrator-0010ec01e335 ofonod[15739]: oFono version 1.31
+Dec 14 11:55:28 CellConcentrator-0010ec01e335 ofonod[15739]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 11:55:29 CellConcentrator-0010ec01e335 ofonod[15739]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:00:02 CellConcentrator-0010ec01e335 ofonod[15739]: Terminating
+Dec 14 12:00:02 CellConcentrator-0010ec01e335 ofonod[15739]: Exit
+Dec 14 12:00:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 107 operstate 2 <DOWN>
+Dec 14 12:00:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 107
+Dec 14 12:00:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 108 type 1 <ETHER>
+Dec 14 12:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 108 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 108 operstate 2 <DOWN>
+Dec 14 12:00:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:00:27 CellConcentrator-0010ec01e335 ofonod[16283]: oFono version 1.31
+Dec 14 12:00:28 CellConcentrator-0010ec01e335 ofonod[16283]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:00:29 CellConcentrator-0010ec01e335 ofonod[16283]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:05:01 CellConcentrator-0010ec01e335 ofonod[16283]: Terminating
+Dec 14 12:05:02 CellConcentrator-0010ec01e335 ofonod[16283]: Exit
+Dec 14 12:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 108 operstate 2 <DOWN>
+Dec 14 12:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 108
+Dec 14 12:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 109 type 1 <ETHER>
+Dec 14 12:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 109 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 109 operstate 2 <DOWN>
+Dec 14 12:05:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:05:26 CellConcentrator-0010ec01e335 ofonod[16759]: oFono version 1.31
+Dec 14 12:05:28 CellConcentrator-0010ec01e335 ofonod[16759]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:05:29 CellConcentrator-0010ec01e335 ofonod[16759]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:10:01 CellConcentrator-0010ec01e335 ofonod[16759]: Terminating
+Dec 14 12:10:01 CellConcentrator-0010ec01e335 ofonod[16759]: Exit
+Dec 14 12:10:01 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 109 operstate 2 <DOWN>
+Dec 14 12:10:01 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 109
+Dec 14 12:10:01 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:10:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 110 type 1 <ETHER>
+Dec 14 12:10:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:10:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 110 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:10:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 110 operstate 2 <DOWN>
+Dec 14 12:10:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:10:26 CellConcentrator-0010ec01e335 ofonod[17232]: oFono version 1.31
+Dec 14 12:10:27 CellConcentrator-0010ec01e335 ofonod[17232]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:10:29 CellConcentrator-0010ec01e335 ofonod[17232]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:15:01 CellConcentrator-0010ec01e335 ofonod[17232]: Terminating
+Dec 14 12:15:02 CellConcentrator-0010ec01e335 ofonod[17232]: Exit
+Dec 14 12:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 110 operstate 2 <DOWN>
+Dec 14 12:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 110
+Dec 14 12:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 111 type 1 <ETHER>
+Dec 14 12:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 111 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 111 operstate 2 <DOWN>
+Dec 14 12:15:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:15:27 CellConcentrator-0010ec01e335 ofonod[17704]: oFono version 1.31
+Dec 14 12:15:28 CellConcentrator-0010ec01e335 ofonod[17704]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:15:29 CellConcentrator-0010ec01e335 ofonod[17704]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:20:01 CellConcentrator-0010ec01e335 ofonod[17704]: Terminating
+Dec 14 12:20:02 CellConcentrator-0010ec01e335 ofonod[17704]: Exit
+Dec 14 12:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 111 operstate 2 <DOWN>
+Dec 14 12:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 111
+Dec 14 12:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 112 type 1 <ETHER>
+Dec 14 12:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 112 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 112 operstate 2 <DOWN>
+Dec 14 12:20:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:20:26 CellConcentrator-0010ec01e335 ofonod[18179]: oFono version 1.31
+Dec 14 12:20:28 CellConcentrator-0010ec01e335 ofonod[18179]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:20:29 CellConcentrator-0010ec01e335 ofonod[18179]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:25:01 CellConcentrator-0010ec01e335 ofonod[18179]: Terminating
+Dec 14 12:25:01 CellConcentrator-0010ec01e335 ofonod[18179]: Exit
+Dec 14 12:25:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 112 operstate 2 <DOWN>
+Dec 14 12:25:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 112
+Dec 14 12:25:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 113 type 1 <ETHER>
+Dec 14 12:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 113 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 113 operstate 2 <DOWN>
+Dec 14 12:25:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:25:26 CellConcentrator-0010ec01e335 ofonod[18654]: oFono version 1.31
+Dec 14 12:25:27 CellConcentrator-0010ec01e335 ofonod[18654]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:25:29 CellConcentrator-0010ec01e335 ofonod[18654]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:30:02 CellConcentrator-0010ec01e335 ofonod[18654]: Terminating
+Dec 14 12:30:02 CellConcentrator-0010ec01e335 ofonod[18654]: Exit
+Dec 14 12:30:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 113 operstate 2 <DOWN>
+Dec 14 12:30:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 113
+Dec 14 12:30:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 114 type 1 <ETHER>
+Dec 14 12:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 114 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 114 operstate 2 <DOWN>
+Dec 14 12:30:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:30:27 CellConcentrator-0010ec01e335 ofonod[19127]: oFono version 1.31
+Dec 14 12:30:28 CellConcentrator-0010ec01e335 ofonod[19127]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:30:30 CellConcentrator-0010ec01e335 ofonod[19127]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:35:01 CellConcentrator-0010ec01e335 ofonod[19127]: Terminating
+Dec 14 12:35:02 CellConcentrator-0010ec01e335 ofonod[19127]: Exit
+Dec 14 12:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 114 operstate 2 <DOWN>
+Dec 14 12:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 114
+Dec 14 12:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 115 type 1 <ETHER>
+Dec 14 12:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 115 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 115 operstate 2 <DOWN>
+Dec 14 12:35:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:35:26 CellConcentrator-0010ec01e335 ofonod[19600]: oFono version 1.31
+Dec 14 12:35:28 CellConcentrator-0010ec01e335 ofonod[19600]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:35:29 CellConcentrator-0010ec01e335 ofonod[19600]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:40:01 CellConcentrator-0010ec01e335 ofonod[19600]: Terminating
+Dec 14 12:40:01 CellConcentrator-0010ec01e335 ofonod[19600]: Exit
+Dec 14 12:40:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 115 operstate 2 <DOWN>
+Dec 14 12:40:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 115
+Dec 14 12:40:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 116 type 1 <ETHER>
+Dec 14 12:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 116 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 116 operstate 2 <DOWN>
+Dec 14 12:40:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:40:26 CellConcentrator-0010ec01e335 ofonod[20076]: oFono version 1.31
+Dec 14 12:40:27 CellConcentrator-0010ec01e335 ofonod[20076]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:40:29 CellConcentrator-0010ec01e335 ofonod[20076]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:45:01 CellConcentrator-0010ec01e335 ofonod[20076]: Terminating
+Dec 14 12:45:02 CellConcentrator-0010ec01e335 ofonod[20076]: Exit
+Dec 14 12:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 116 operstate 2 <DOWN>
+Dec 14 12:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 116
+Dec 14 12:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 117 type 1 <ETHER>
+Dec 14 12:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 117 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 117 operstate 2 <DOWN>
+Dec 14 12:45:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:45:27 CellConcentrator-0010ec01e335 ofonod[20549]: oFono version 1.31
+Dec 14 12:45:28 CellConcentrator-0010ec01e335 ofonod[20549]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:45:29 CellConcentrator-0010ec01e335 ofonod[20549]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:50:01 CellConcentrator-0010ec01e335 ofonod[20549]: Terminating
+Dec 14 12:50:02 CellConcentrator-0010ec01e335 ofonod[20549]: Exit
+Dec 14 12:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 117 operstate 2 <DOWN>
+Dec 14 12:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 117
+Dec 14 12:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 118 type 1 <ETHER>
+Dec 14 12:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 118 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 118 operstate 2 <DOWN>
+Dec 14 12:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:50:26 CellConcentrator-0010ec01e335 ofonod[21022]: oFono version 1.31
+Dec 14 12:50:28 CellConcentrator-0010ec01e335 ofonod[21022]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:50:29 CellConcentrator-0010ec01e335 ofonod[21022]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 12:55:01 CellConcentrator-0010ec01e335 ofonod[21022]: Terminating
+Dec 14 12:55:01 CellConcentrator-0010ec01e335 ofonod[21022]: Exit
+Dec 14 12:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 118 operstate 2 <DOWN>
+Dec 14 12:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 118
+Dec 14 12:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 12:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 119 type 1 <ETHER>
+Dec 14 12:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 12:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 119 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 12:55:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 119 operstate 2 <DOWN>
+Dec 14 12:55:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 12:55:26 CellConcentrator-0010ec01e335 ofonod[21495]: oFono version 1.31
+Dec 14 12:55:27 CellConcentrator-0010ec01e335 ofonod[21495]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 12:55:29 CellConcentrator-0010ec01e335 ofonod[21495]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:00:02 CellConcentrator-0010ec01e335 ofonod[21495]: Terminating
+Dec 14 13:00:02 CellConcentrator-0010ec01e335 ofonod[21495]: Exit
+Dec 14 13:00:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 119 operstate 2 <DOWN>
+Dec 14 13:00:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 119
+Dec 14 13:00:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 120 type 1 <ETHER>
+Dec 14 13:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 120 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 120 operstate 2 <DOWN>
+Dec 14 13:00:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:00:27 CellConcentrator-0010ec01e335 ofonod[21982]: oFono version 1.31
+Dec 14 13:00:28 CellConcentrator-0010ec01e335 ofonod[21982]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:00:29 CellConcentrator-0010ec01e335 ofonod[21982]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:05:01 CellConcentrator-0010ec01e335 ofonod[21982]: Terminating
+Dec 14 13:05:02 CellConcentrator-0010ec01e335 ofonod[21982]: Exit
+Dec 14 13:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 120 operstate 2 <DOWN>
+Dec 14 13:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 120
+Dec 14 13:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 121 type 1 <ETHER>
+Dec 14 13:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 121 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 121 operstate 2 <DOWN>
+Dec 14 13:05:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:05:27 CellConcentrator-0010ec01e335 ofonod[22456]: oFono version 1.31
+Dec 14 13:05:28 CellConcentrator-0010ec01e335 ofonod[22456]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:05:29 CellConcentrator-0010ec01e335 ofonod[22456]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:10:01 CellConcentrator-0010ec01e335 ofonod[22456]: Terminating
+Dec 14 13:10:01 CellConcentrator-0010ec01e335 ofonod[22456]: Exit
+Dec 14 13:10:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 121 operstate 2 <DOWN>
+Dec 14 13:10:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 121
+Dec 14 13:10:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:10:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 122 type 1 <ETHER>
+Dec 14 13:10:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:10:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 122 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:10:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 122 operstate 2 <DOWN>
+Dec 14 13:10:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:10:26 CellConcentrator-0010ec01e335 ofonod[22927]: oFono version 1.31
+Dec 14 13:10:27 CellConcentrator-0010ec01e335 ofonod[22927]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:10:29 CellConcentrator-0010ec01e335 ofonod[22927]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:15:02 CellConcentrator-0010ec01e335 ofonod[22927]: Terminating
+Dec 14 13:15:02 CellConcentrator-0010ec01e335 ofonod[22927]: Exit
+Dec 14 13:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 122 operstate 2 <DOWN>
+Dec 14 13:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 122
+Dec 14 13:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 123 type 1 <ETHER>
+Dec 14 13:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 123 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 123 operstate 2 <DOWN>
+Dec 14 13:15:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:15:27 CellConcentrator-0010ec01e335 ofonod[23402]: oFono version 1.31
+Dec 14 13:15:28 CellConcentrator-0010ec01e335 ofonod[23402]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:15:29 CellConcentrator-0010ec01e335 ofonod[23402]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:20:01 CellConcentrator-0010ec01e335 ofonod[23402]: Terminating
+Dec 14 13:20:02 CellConcentrator-0010ec01e335 ofonod[23402]: Exit
+Dec 14 13:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 123 operstate 2 <DOWN>
+Dec 14 13:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 123
+Dec 14 13:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 124 type 1 <ETHER>
+Dec 14 13:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 124 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 124 operstate 2 <DOWN>
+Dec 14 13:20:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:20:27 CellConcentrator-0010ec01e335 ofonod[23876]: oFono version 1.31
+Dec 14 13:20:28 CellConcentrator-0010ec01e335 ofonod[23876]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:20:29 CellConcentrator-0010ec01e335 ofonod[23876]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:25:01 CellConcentrator-0010ec01e335 ofonod[23876]: Terminating
+Dec 14 13:25:01 CellConcentrator-0010ec01e335 ofonod[23876]: Exit
+Dec 14 13:25:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 124 operstate 2 <DOWN>
+Dec 14 13:25:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 124
+Dec 14 13:25:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 125 type 1 <ETHER>
+Dec 14 13:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 125 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:25:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 125 operstate 2 <DOWN>
+Dec 14 13:25:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:25:26 CellConcentrator-0010ec01e335 ofonod[24350]: oFono version 1.31
+Dec 14 13:25:27 CellConcentrator-0010ec01e335 ofonod[24350]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:25:29 CellConcentrator-0010ec01e335 ofonod[24350]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:30:02 CellConcentrator-0010ec01e335 ofonod[24350]: Terminating
+Dec 14 13:30:02 CellConcentrator-0010ec01e335 ofonod[24350]: Exit
+Dec 14 13:30:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 125 operstate 2 <DOWN>
+Dec 14 13:30:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 125
+Dec 14 13:30:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 126 type 1 <ETHER>
+Dec 14 13:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 126 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:30:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 126 operstate 2 <DOWN>
+Dec 14 13:30:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:30:27 CellConcentrator-0010ec01e335 ofonod[24826]: oFono version 1.31
+Dec 14 13:30:28 CellConcentrator-0010ec01e335 ofonod[24826]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:30:29 CellConcentrator-0010ec01e335 ofonod[24826]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:35:01 CellConcentrator-0010ec01e335 ofonod[24826]: Terminating
+Dec 14 13:35:02 CellConcentrator-0010ec01e335 ofonod[24826]: Exit
+Dec 14 13:35:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 126 operstate 2 <DOWN>
+Dec 14 13:35:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 126
+Dec 14 13:35:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 127 type 1 <ETHER>
+Dec 14 13:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 127 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:35:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 127 operstate 2 <DOWN>
+Dec 14 13:35:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:35:26 CellConcentrator-0010ec01e335 ofonod[25297]: oFono version 1.31
+Dec 14 13:35:28 CellConcentrator-0010ec01e335 ofonod[25297]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:35:29 CellConcentrator-0010ec01e335 ofonod[25297]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:40:01 CellConcentrator-0010ec01e335 ofonod[25297]: Terminating
+Dec 14 13:40:01 CellConcentrator-0010ec01e335 ofonod[25297]: Exit
+Dec 14 13:40:01 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 127 operstate 2 <DOWN>
+Dec 14 13:40:01 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 127
+Dec 14 13:40:01 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 128 type 1 <ETHER>
+Dec 14 13:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 128 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:40:13 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 128 operstate 2 <DOWN>
+Dec 14 13:40:13 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:40:26 CellConcentrator-0010ec01e335 ofonod[25769]: oFono version 1.31
+Dec 14 13:40:27 CellConcentrator-0010ec01e335 ofonod[25769]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:40:29 CellConcentrator-0010ec01e335 ofonod[25769]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:45:01 CellConcentrator-0010ec01e335 ofonod[25769]: Terminating
+Dec 14 13:45:02 CellConcentrator-0010ec01e335 ofonod[25769]: Exit
+Dec 14 13:45:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 128 operstate 2 <DOWN>
+Dec 14 13:45:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 128
+Dec 14 13:45:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 129 type 1 <ETHER>
+Dec 14 13:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 129 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:45:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 129 operstate 2 <DOWN>
+Dec 14 13:45:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:45:27 CellConcentrator-0010ec01e335 ofonod[26245]: oFono version 1.31
+Dec 14 13:45:28 CellConcentrator-0010ec01e335 ofonod[26245]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:45:29 CellConcentrator-0010ec01e335 ofonod[26245]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:50:01 CellConcentrator-0010ec01e335 ofonod[26245]: Terminating
+Dec 14 13:50:02 CellConcentrator-0010ec01e335 ofonod[26245]: Exit
+Dec 14 13:50:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 129 operstate 2 <DOWN>
+Dec 14 13:50:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 129
+Dec 14 13:50:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 130 type 1 <ETHER>
+Dec 14 13:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 130 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:50:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 130 operstate 2 <DOWN>
+Dec 14 13:50:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:50:26 CellConcentrator-0010ec01e335 ofonod[26720]: oFono version 1.31
+Dec 14 13:50:27 CellConcentrator-0010ec01e335 ofonod[26720]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:50:29 CellConcentrator-0010ec01e335 ofonod[26720]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 13:55:02 CellConcentrator-0010ec01e335 ofonod[26720]: Terminating
+Dec 14 13:55:02 CellConcentrator-0010ec01e335 ofonod[26720]: Exit
+Dec 14 13:55:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 130 operstate 2 <DOWN>
+Dec 14 13:55:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 130
+Dec 14 13:55:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 13:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 131 type 1 <ETHER>
+Dec 14 13:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 13:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 131 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 13:55:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 131 operstate 2 <DOWN>
+Dec 14 13:55:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 13:55:27 CellConcentrator-0010ec01e335 ofonod[27193]: oFono version 1.31
+Dec 14 13:55:28 CellConcentrator-0010ec01e335 ofonod[27193]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 13:55:30 CellConcentrator-0010ec01e335 ofonod[27193]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 14:00:01 CellConcentrator-0010ec01e335 ofonod[27193]: Terminating
+Dec 14 14:00:02 CellConcentrator-0010ec01e335 ofonod[27193]: Exit
+Dec 14 14:00:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 131 operstate 2 <DOWN>
+Dec 14 14:00:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 131
+Dec 14 14:00:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 14:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 132 type 1 <ETHER>
+Dec 14 14:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 14:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 132 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 14:00:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 132 operstate 2 <DOWN>
+Dec 14 14:00:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 14:00:27 CellConcentrator-0010ec01e335 ofonod[27678]: oFono version 1.31
+Dec 14 14:00:28 CellConcentrator-0010ec01e335 ofonod[27678]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 14:00:29 CellConcentrator-0010ec01e335 ofonod[27678]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 14:05:01 CellConcentrator-0010ec01e335 ofonod[27678]: Terminating
+Dec 14 14:05:01 CellConcentrator-0010ec01e335 ofonod[27678]: Exit
+Dec 14 14:05:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 132 operstate 2 <DOWN>
+Dec 14 14:05:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 132
+Dec 14 14:05:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 14:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 133 type 1 <ETHER>
+Dec 14 14:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 14:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 133 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 14:05:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 133 operstate 2 <DOWN>
+Dec 14 14:05:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 14:05:26 CellConcentrator-0010ec01e335 ofonod[28154]: oFono version 1.31
+Dec 14 14:05:27 CellConcentrator-0010ec01e335 ofonod[28154]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 14:05:29 CellConcentrator-0010ec01e335 ofonod[28154]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 14:10:02 CellConcentrator-0010ec01e335 ofonod[28154]: Terminating
+Dec 14 14:10:02 CellConcentrator-0010ec01e335 ofonod[28154]: Exit
+Dec 14 14:10:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 133 operstate 2 <DOWN>
+Dec 14 14:10:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 133
+Dec 14 14:10:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 14:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 134 type 1 <ETHER>
+Dec 14 14:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 14:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 134 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 14:10:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 134 operstate 2 <DOWN>
+Dec 14 14:10:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 14:10:27 CellConcentrator-0010ec01e335 ofonod[28627]: oFono version 1.31
+Dec 14 14:10:28 CellConcentrator-0010ec01e335 ofonod[28627]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 14:10:29 CellConcentrator-0010ec01e335 ofonod[28627]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 14:15:01 CellConcentrator-0010ec01e335 ofonod[28627]: Terminating
+Dec 14 14:15:02 CellConcentrator-0010ec01e335 ofonod[28627]: Exit
+Dec 14 14:15:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 134 operstate 2 <DOWN>
+Dec 14 14:15:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 134
+Dec 14 14:15:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 14:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 135 type 1 <ETHER>
+Dec 14 14:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 14:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 135 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 14:15:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 135 operstate 2 <DOWN>
+Dec 14 14:15:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 14:15:27 CellConcentrator-0010ec01e335 ofonod[29101]: oFono version 1.31
+Dec 14 14:15:28 CellConcentrator-0010ec01e335 ofonod[29101]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 14:15:29 CellConcentrator-0010ec01e335 ofonod[29101]: Could not create org.ofono.NetworkRegistration interface
+Dec 14 14:20:01 CellConcentrator-0010ec01e335 ofonod[29101]: Terminating
+Dec 14 14:20:01 CellConcentrator-0010ec01e335 ofonod[29101]: Exit
+Dec 14 14:20:02 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {dellink} index 135 operstate 2 <DOWN>
+Dec 14 14:20:02 CellConcentrator-0010ec01e335 connmand[151]: (null) {remove} index 135
+Dec 14 14:20:02 CellConcentrator-0010ec01e335 connmand[151]: Remove interface (null) [ cellular ]
+Dec 14 14:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {create} index 136 type 1 <ETHER>
+Dec 14 14:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {update} flags 4098 <DOWN>
+Dec 14 14:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 136 address 32:6B:23:B7:01:80 mtu 1500
+Dec 14 14:20:14 CellConcentrator-0010ec01e335 connmand[151]: wwan0 {newlink} index 136 operstate 2 <DOWN>
+Dec 14 14:20:14 CellConcentrator-0010ec01e335 connmand[151]: Adding interface wwan0 [ cellular ]
+Dec 14 14:20:26 CellConcentrator-0010ec01e335 ofonod[29575]: oFono version 1.31
+Dec 14 14:20:27 CellConcentrator-0010ec01e335 ofonod[29575]: Interface org.ofono.AllowedAccessPoints not found on the interface_list
+Dec 14 14:20:29 CellConcentrator-0010ec01e335 ofonod[29575]: Could not create org.ofono.NetworkRegistration interface

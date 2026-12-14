@@ -1,0 +1,9 @@
+{%22RSSI%22:%22100%22,%22DateTime%22:%22Tue Dec 8 06:00:02 UTC 2026%22}
+{%22RSSI%22:%22100%22,%22DateTime%22:%22Tue Dec 8 12:00:02 UTC 2026%22}
+{%22Powered_on%22:%22Mon Dec 7 15:16:35 UTC 2026%22,%22Phone_Number%22:%22%22}
+{%22Powered_on%22:%22Mon Dec 7 15:16:35 UTC 2026%22,%22Phone_Number%22:%22%22}
+{%22Powered_on%22:%22Mon Dec 7 15:16:35 UTC 2026%22,%22Phone_Number%22:%22%22}
+{%22RSSI%22:%220%22,%22DateTime%22:%22Tue Dec 8 18:00:02 UTC 2026%22}
+{%22NetState%22:%22Network state is idle%22,%22DateTime%22:%22Tue Dec  8 18:00:03 UTC 2026%22}
+{%22Powered_on%22:%22Tue Dec 8 18:12:12 UTC 2026%22,%22Phone_Number%22:%22%22}
+{%22RSSI%22:%22100%22,%22DateTime%22:%22Wed Dec 9 00:00:01 UTC 2026%22}

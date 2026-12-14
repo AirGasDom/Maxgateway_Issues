@@ -1,0 +1,9 @@
+Dec 14 03:30:54 CellConcentrator-0010ec01e335 kernel: On node 0 totalpages: 262144
+Dec 14 03:30:54 CellConcentrator-0010ec01e335 kernel: free_area_init_node: node 0, pgdat 80c58700, node_mem_map ab759000
+Dec 14 03:30:54 CellConcentrator-0010ec01e335 kernel:   Normal zone: 2048 pages used for memmap
+Dec 14 03:30:54 CellConcentrator-0010ec01e335 kernel:   Normal zone: 0 pages reserved
+Dec 14 03:30:54 CellConcentrator-0010ec01e335 kernel:   Normal zone: 262144 pages, LIFO batch:31
+Dec 14 03:30:54 CellConcentrator-0010ec01e335 kernel: pcpu-alloc: s35532 r8192 d21812 u65536 alloc=16*4096
+Dec 14 03:30:54 CellConcentrator-0010ec01e335 kernel: pcpu-alloc: [0] 0 
+Dec 14 03:30:54 CellConcentrator-0010ec01e335 kernel: libata version 3.00 loaded.
+Dec 14 03:30:54 CellConcentrator-0010ec01e335 kernel: evbug: Connected device: input0 (20cc000.snvs:snvs-powerkey at snvs-pwrkey/input0)

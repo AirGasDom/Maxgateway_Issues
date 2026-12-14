@@ -1,0 +1,256 @@
+tail -f /var/log/concentrator.log 
+tail -f /var/log/concentrator.log 
+dnf info diagnostic-app
+dnf info concentrator
+tail -f /var/log/concentrator.log 
+nano -t /etc/concentrator/concentrator.conf 
+tail -f /var/log/concentrator.log 
+tail -f /var/log/concentrator.log 
+tail -f /var/log/concentrator.log 
+dnf info diagnostic-app
+cat /home/root/scripts/rest_addr.txt
+tail -f /var/log/concentrator.log 
+dnf info diagnostic-app
+nano -t /etc/concentrator/concentrator.conf 
+cat /home/root/scripts/rest_addr.txt
+tail -f /var/log/concentrator.log 
+tail -f /var/log/concentrator.log 
+tail -f /var/log/concentrator.log 
+tail -f /var/log/concentrator.log 
+nano -t /etc/concentrator/concentrator.conf 
+nano -t /etc/concentrator/concentrator.conf 
+reboot
+tail -f /var/log/concentrator.log 
+nano -t /etc/concentrator/concentrator.conf 
+reboot
+tail -f /var/log/concentrator.log 
+tail -f /var/log/concentrator.log 
+Connmanctl disable wifi
+connmanctl disable wifi
+connmanctl services
+tail -f /var/log/concentrator.log 
+nano -t /etc/concentrator/concentrator.conf 
+reboot
+hostname; for i in /sys/class/net/*; do echo $(basename $i) $(cat $i/address); done; dbus-send --system --print-reply --dest=org.ofono /telit_0 org.ofono.NetworkRegistration.GetProperties | grep -A1 -E '"(Status|Name|Technology)"'; dbus-send --system --print-reply --dest=org.ofono /telit_0 org.ofono.SimManager.GetProperties | grep -A3 SubscriberNumbers; timeout 8 qmicli -p -d /dev/cdc-wdm0 --dms-get-msisdn; timeout 8 qmicli -p -d /dev/cdc-wdm0 --uim-read-record="record-number=1,record-length=0,file=0x3F00-0x7FFF-0x6F40" | tail -3
+cd /home/root/
+ls
+hostname
+hostname
+dbus-send --system --print-reply --dest==org.ofono / orog
+ dbus-send --system --print-reply --dest=org.ofono /telit_0 org.ofono.SimManager.GetProperties
+dbus-send --system --print-reply --dest=org.ofono /telit_0
+ dbus-send --system --print-reply --dest=org.ofono /telit_0 org.ofono.NetworkRegistration.GetProperties
+for m in $(dbus-send --system --print-reply --dest=org.ofono / org.ofono.Manager.GetModems | grep -o 'object path "[^"]*' | cut -d'"' -f2); do echo MODEM=$m; dbus-send --system --print-reply --dest=org.ofono $m org.ofono.SimManager.GetProperties | grep -A4 -E '"(SubscriberNumbers|CardIdentifier|SubscriberIdentity)"' | grep -E 'string|variant' ; done; echo __DONE__
+dbus-send --system --print-reply --dest=org.ofono /telit_0 org.ofono.SimManager.GetProperties | grep -A1 CardIdentifier; echo __DONE__
+ grep -E "Concentrator Booting|^V [0-9]|Build [0-9]" /var/log/concentrator.log | tail -3
+dnf
+nf -C list installed concentrator diagnostic-app remote-command 2>&1 | tail -n 8; echo __DONE__
+dnf -C list installed concentrator diagnostic-app remote-command 2>&1 | tail -n 8; echo __DONE__
+dnf update -y --allowerasing concentrator > /tmp/dnf_conc_update.log 2>&1; echo EXIT=$?; tail -n 30 /tmp/dnf_conc_update.log; echo __DONE__
+rpm -qi concentrator | grep -E '^(Version|Release|Build Date) '; rpm -q concentrator-dev; cat /sys/class/net/ppp0/mtu; ps | grep -i '[C]oncentrator'; tail -n 5 /var/log/concentrator-update.log; grep -E 'Concentrator Booting|MTU' /var/log/concentrator.log | tail -n 4; echo __DONE__
+date -u; cat /sys/class/net/ppp0/mtu; ps | grep '[/]usr/bin/Concentrator'; tail -n 3 /var/log/concentrator-update.log; grep -E 'Concentrator Booting|V 1\.|MTU|mtu' /var/log/concentrator.log | tail -n 6; echo __DONE__
+hostname; rpm -q concentrator; grep -E 'Concentrator Booting|Info \*: V 1' /var/log/concentrator.log | tail -n 2; echo __DONE__
+date -u; uptime; p=$(pidof Concentrator); echo PID=$p; for x in $p; do echo START=$(ps -o lstart= -p $x 2>/dev/null || awk '{print $22}' /proc/$x/stat); done; ps | grep '[/]usr/bin/Concentrator'; cat /sys/class/net/ppp0/mtu; ls -l /var/log/concentrator.log* 2>&1 | head; grep -c 'Concentrator Booting' /var/log/concentrator.log; echo __DONE__
+wc -l /var/log/concentrator.log; sed -E 's/^[A-Z][a-z]{2} [A-Z][a-z]{2} +[0-9]+ [0-9:]+ [0-9]{4} - //; s/[0-9]+/N/g' /var/log/concentrator.log | cut -c1-90 | sort | uniq -c | sort -rn | head -n 12; df -h /var/log | tail -1; grep MemAvailable /proc/meminfo; grep VmRSS /proc/14278/status; echo __DONE__
+dnf update -y diagnostic-app > /tmp/dnf_diag.log 2>&1; echo DIAG_EXIT=$?; tail -n 8 /tmp/dnf_diag.log; dnf install -y remote-command > /tmp/dnf_rc.log 2>&1; echo RC_EXIT=$?; tail -n 8 /tmp/dnf_rc.log; rpm -q concentrator diagnostic-app remote-command; echo __DONE__
+sync; reboot
+dbus-send --system --print-reply --dest=org.ofono /telit_0
+  org.ofono.SimManager.GetProperties
+dbus-send --system --print-reply --dest=org.ofono /telit_0 org.ofono.SimManager.GetProperties
+dnf -C list installed 'concentrator*' diagnostic-app remote-command   # a few, wildcards allowed
+dnf -C list installed
+dnf -C list installed|grep -i "concent"
+dnf -C list installed
+dnf -C list installed 'concentrator*' diagnostic-app remote-command   # a few, wildcards allowed
+cat /proc/net/wireless 
+reboot
+dnf history list concentrator
+dnf history rssi_fix
+dnf --showduplicates list concentrator rssi_fix
+rpm -q RSSI_FIX
+dnf remove --assumeno concentrator
+dnf remove -y concentrator 
+rpm -q concentrator rssi_fix 
+dnf install -y concentrator-1.1.7-r19
+dnf history list concentrator
+ dnf -C list installed 'concentrator*' diagnostic-app remote-command 
+dbus-send --system --print-reply --de=org.ofono /telit_0 org.ofono.SimManager.GetProperties
+dbus-send --system --print-reply --de=org.ofono /telit_0 org.ofono.SimManager.GetProperties
+dbus-send --system --print-reply --de=org.ofono /telit_0 org.ofono.SimManager.GetProperties
+dbus-send --system --print-reply --de=org.ofono /telit_0 org.ofono.SimManager.GetProperties
+history |grep dbus
+dbus-send --system --print-reply --dest=org.ofono /telit_0 org.ofono.SimManager.GetProperties
+c'
+q
+  grep -E "SMS task" /var/log/concentrator.log | tail -n 5
+ grep -E "SMS task" /var/log/concentrator.log | tail -n 5
+rpm -ql remote-command | head -n 20
+dnf -C list installed 'concentrator*' diagnostic-app remote-command 
+tail -n 4 /var/log/concentrator.log
+tail -n 4 /var/log/concentrator.log
+tail -n 4 /var/log/concentrator-updgrep -E "Concentrator Booting|Info \*: V 1|MTU" /var/log/concentrator.log | tail -n 3
+tail -n 4 /var/log/concentrator-updgrep -E "Concentrator Booting|Info \*: V 1|MTU" /var/log/concentrator.log | tail -n 3
+ls /var/log/concentrator*
+ls -lrt /var/log/concentrator*
+ls -lrt /var/log/concentrator*
+tail -n 4 /var/log/concentrator-updgrep -E "Concentrator Booting|Info \*: V 1|MTU" /var/log/concentrator.log | tail -n 3
+tail  /var/log/concentrator.log
+ls
+exit
+ip addr show
+ip addr show
+ip addr show
+grep "SMS task" /var/log/concentrator.log | tail -n 4
+rpm -ql remote-command | grep -v /usr/share  
+ps | grep -iE "remote|rest|sms" | grep -v grep 
+ls /service/ ; crontab -l
+cat /home/root/scripts/rest_addr.txt; ls -l /home/root/scripts/rest.key
+cat /home/root/scripts/rest_addr.txt; ls -l /home/root/scripts/rest.key
+cat /etc/cron.d/remote_command.cron
+ps | grep -i cron | grep -v grep
+ dnf install -y update-rest-addr
+ dnf install -y update-rest-addr
+bash /usr/local/bin/final_sync_repo.sh Selective_Syncing
+dnf repolist
+ cat /home/root/scripts/rest_addr.txt
+ls -l /home/root/scripts/rest.key
+bash -x /home/root/scripts/executeRemoteCommand.bash 2>&1 | tail -n 40
+history|grep dnf
+dnf -C list installed 'concentrator*' diagnostic-app remote-command 
+date -u
+bash -x /home/root/scripts/executeRemoteCommand.bash 2>&1 | tail -n 60
+bash -x /home/root/scripts/executeRemoteCommand.bash 2>&1 | tail -n 60
+bash -x /home/root/scripts/executeRemoteCommand.bash 2>&1 | tail -n 60
+ls -la /home/root/.mgwctl/jobs/ 2>&1 | tail
+ls -la /home/root/.mgwctl/jobs/bb26adf0*; cat /home/root/.mgwctl/jobs/bb26adf0*/*
+  2>/dev/null | head -40
+echo MARK; id; uname -a; which python3 qmicli dbus-send; ls /dev/cdc-wdm*
+stty -echo; rm -f /tmp/x.b64
+echo 'IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJQcmludCB0aGUgTWF4R2F0ZXdheSdzIGNlbGx1bGFy' >> /tmp/x.b64
+echo 'IChTSU0pIHBob25lIG51bWJlci4KClJ1biBvbiB0aGUgZ2F0ZXdheSBpdHNlbGYsIGFzIHJvb3Qg' >> /tmp/x.b64
+echo 'KG9Gb25vJ3MgRC1CdXMgcG9saWN5IGFuZCB0aGUgUU1JIGRldmljZQpub3JtYWxseSBuZWVkIGl0' >> /tmp/x.b64
+echo 'KToKCiAgICBzdWRvIHB5dGhvbjMgZ2V0X3Bob25lX251bWJlci5weSAgICAgICAgICAjIHByaW50' >> /tmp/x.b64
+echo 'cyBqdXN0IHRoZSBudW1iZXIKICAgIHN1ZG8gcHl0aG9uMyBnZXRfcGhvbmVfbnVtYmVyLnB5IC0t' >> /tmp/x.b64
+echo 'YWxsICAgICMgc2hvd3MgZXZlcnkgc291cmNlIGl0IGNoZWNrZWQKClNvdXJjZXMsIHRyaWVkIGlu' >> /tmp/x.b64
+echo 'IG9yZGVyOgogIDEuIG9Gb25vICAgb3JnLm9mb25vLlNpbU1hbmFnZXIgIlN1YnNjcmliZXJOdW1i' >> /tmp/x.b64
+echo 'ZXJzIiAoTVNJU0ROIHN0b3JlZCBvbiB0aGUgU0lNKQogIDIuIFFNSSAgICAgcW1pY2xpIC0tZG1z' >> /tmp/x.b64
+echo 'LWdldC1tc2lzZG4gb24gZWFjaCAvZGV2L2NkYy13ZG0qIChudW1iZXIga25vd24gdG8gdGhlIG1v' >> /tmp/x.b64
+echo 'ZGVtKQogIDMuIENvbmZpZyAgZ2VuZXJhbC5TdWJzY3JpYmVyTnVtYmVycyBpbiAvZXRjL2NvbmNl' >> /tmp/x.b64
+echo 'bnRyYXRvci9jb25jZW50cmF0b3IuY29uZgogICAgICAgICAgICAgKHdoYXQgdGhlIGFwcCB3YXMg' >> /tmp/x.b64
+echo 'cHJvdmlzaW9uZWQgd2l0aDsgbm90IHJlYWQgZnJvbSB0aGUgU0lNKQoKRXhpdCBzdGF0dXM6IDAg' >> /tmp/x.b64
+echo 'aWYgYSBudW1iZXIgd2FzIGZvdW5kLCAxIGlmIG5vdC4KVXNlcyBvbmx5IHRoZSBzdGFuZGFyZCBs' >> /tmp/x.b64
+echo 'aWJyYXJ5IHBsdXMgdGhlIGRidXMtc2VuZC9xbWljbGkgdG9vbHMgb24gdGhlIGdhdGV3YXksCmFu' >> /tmp/x.b64
+echo 'ZCBhdm9pZHMgZi1zdHJpbmdzIHNvIGl0IHJ1bnMgb24gb2xkZXIgWW9jdG8gUHl0aG9uIDMgaW1h' >> /tmp/x.b64
+echo 'Z2VzLgoiIiIKCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgZ2xvYgppbXBvcnQgb3MKaW1wb3J0IHJl' >> /tmp/x.b64
+echo 'CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKCkNPTkZfRklMRSA9ICIvZXRjL2NvbmNlbnRy' >> /tmp/x.b64
+echo 'YXRvci9jb25jZW50cmF0b3IuY29uZiIKVElNRU9VVCA9IDEwCgoKZGVmIHJ1bihjbWQpOgogICAg' >> /tmp/x.b64
+echo 'IiIiUnVuIGEgY29tbWFuZCwgcmV0dXJuIGl0cyBzdGRvdXQsIG9yIE5vbmUgaWYgaXQgaXMgbWlz' >> /tmp/x.b64
+echo 'c2luZyBvciBmYWlscy4iIiIKICAgIHRyeToKICAgICAgICBvdXQgPSBzdWJwcm9jZXNzLmNoZWNr' >> /tmp/x.b64
+echo 'X291dHB1dCgKICAgICAgICAgICAgY21kLCBzdGRlcnI9c3VicHJvY2Vzcy5TVERPVVQsIHRpbWVv' >> /tmp/x.b64
+echo 'dXQ9VElNRU9VVCwKICAgICAgICAgICAgZW52PWRpY3Qob3MuZW52aXJvbiwgTENfQUxMPSJDIikp' >> /tmp/x.b64
+echo 'CiAgICAgICAgcmV0dXJuIG91dC5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKQogICAgZXhjZXB0' >> /tmp/x.b64
+echo 'IChPU0Vycm9yLCBzdWJwcm9jZXNzLlN1YnByb2Nlc3NFcnJvcikgYXMgZXhjOgogICAgICAgIG91' >> /tmp/x.b64
+echo 'dHB1dCA9IGdldGF0dHIoZXhjLCAib3V0cHV0IiwgTm9uZSkKICAgICAgICBkZXRhaWwgPSBvdXRw' >> /tmp/x.b64
+echo 'dXQuZGVjb2RlKCJ1dGYtOCIsICJyZXBsYWNlIikuc3RyaXAoKSBpZiBvdXRwdXQgZWxzZSBzdHIo' >> /tmp/x.b64
+echo 'ZXhjKQogICAgICAgIGxvZygiICB7fToge30iLmZvcm1hdCgiICIuam9pbihjbWQpLCBkZXRhaWwu' >> /tmp/x.b64
+echo 'c3BsaXRsaW5lcygpWy0xXSBpZiBkZXRhaWwgZWxzZSBleGMpKQogICAgICAgIHJldHVybiBOb25l' >> /tmp/x.b64
+echo 'CgoKVkVSQk9TRSA9IEZhbHNlCgoKZGVmIGxvZyhtc2cpOgogICAgaWYgVkVSQk9TRToKICAgICAg' >> /tmp/x.b64
+echo 'ICBzeXMuc3RkZXJyLndyaXRlKG1zZyArICJcbiIpCgoKZGVmIGNsZWFuKG51bWJlcnMpOgogICAg' >> /tmp/x.b64
+echo 'IiIiRHJvcCBibGFua3MgYW5kIHBsYWNlaG9sZGVyIHZhbHVlcywga2VlcCBvcmRlciwgcmVtb3Zl' >> /tmp/x.b64
+echo 'IGR1cGxpY2F0ZXMuIiIiCiAgICBzZWVuLCByZXN1bHQgPSBzZXQoKSwgW10KICAgIGZvciBuIGlu' >> /tmp/x.b64
+echo 'IG51bWJlcnM6CiAgICAgICAgbiA9IG4uc3RyaXAoKQogICAgICAgIGlmIG5vdCBuIG9yIG5vdCBy' >> /tmp/x.b64
+echo 'ZS5zZWFyY2gociJcZHs0LH0iLCBuKSBvciBzZXQobikgPD0gc2V0KCIwKy0iKToKICAgICAgICAg' >> /tmp/x.b64
+echo 'ICAgY29udGludWUKICAgICAgICBpZiBuIG5vdCBpbiBzZWVuOgogICAgICAgICAgICBzZWVuLmFk' >> /tmp/x.b64
+echo 'ZChuKQogICAgICAgICAgICByZXN1bHQuYXBwZW5kKG4pCiAgICByZXR1cm4gcmVzdWx0CgoKZGVm' >> /tmp/x.b64
+echo 'IGZyb21fb2Zvbm8oKToKICAgIG91dCA9IHJ1bihbImRidXMtc2VuZCIsICItLXN5c3RlbSIsICIt' >> /tmp/x.b64
+echo 'LXByaW50LXJlcGx5IiwgIi0tZGVzdD1vcmcub2Zvbm8iLAogICAgICAgICAgICAgICAiLyIsICJv' >> /tmp/x.b64
+echo 'cmcub2Zvbm8uTWFuYWdlci5HZXRNb2RlbXMiXSkKICAgIGlmIG91dCBpcyBOb25lOgogICAgICAg' >> /tmp/x.b64
+echo 'IHJldHVybiBbXQogICAgbW9kZW1zID0gcmUuZmluZGFsbChyJ29iamVjdCBwYXRoICIoW14iXSsp' >> /tmp/x.b64
+echo 'IicsIG91dCkKICAgIGxvZygiICBvRm9ubyBtb2RlbXM6IHt9Ii5mb3JtYXQoIiwgIi5qb2luKG1v' >> /tmp/x.b64
+echo 'ZGVtcykgb3IgIm5vbmUiKSkKICAgIG51bWJlcnMgPSBbXQogICAgZm9yIG1vZGVtIGluIG1vZGVt' >> /tmp/x.b64
+echo 'czoKICAgICAgICBwcm9wcyA9IHJ1bihbImRidXMtc2VuZCIsICItLXN5c3RlbSIsICItLXByaW50' >> /tmp/x.b64
+echo 'LXJlcGx5IiwgIi0tZGVzdD1vcmcub2Zvbm8iLAogICAgICAgICAgICAgICAgICAgICBtb2RlbSwg' >> /tmp/x.b64
+echo 'Im9yZy5vZm9uby5TaW1NYW5hZ2VyLkdldFByb3BlcnRpZXMiXSkKICAgICAgICBpZiBwcm9wcyBp' >> /tmp/x.b64
+echo 'cyBOb25lOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIG0gPSByZS5zZWFyY2gocidzdHJp' >> /tmp/x.b64
+echo 'bmcgIlN1YnNjcmliZXJOdW1iZXJzIlxzKnZhcmlhbnRccyphcnJheVxzKlxbKC4qPylcXScsCiAg' >> /tmp/x.b64
+echo 'ICAgICAgICAgICAgICAgICAgICBwcm9wcywgcmUuUykKICAgICAgICBmb3VuZCA9IHJlLmZpbmRh' >> /tmp/x.b64
+echo 'bGwocidzdHJpbmcgIihbXiJdKikiJywgbS5ncm91cCgxKSkgaWYgbSBlbHNlIFtdCiAgICAgICAg' >> /tmp/x.b64
+echo 'bG9nKCIgIHt9IFN1YnNjcmliZXJOdW1iZXJzOiB7fSIuZm9ybWF0KG1vZGVtLCBmb3VuZCBvciAi' >> /tmp/x.b64
+echo 'ZW1wdHkiKSkKICAgICAgICBudW1iZXJzICs9IGZvdW5kCiAgICByZXR1cm4gbnVtYmVycwoKCmRl' >> /tmp/x.b64
+echo 'ZiBmcm9tX3FtaSgpOgogICAgZGV2aWNlcyA9IHNvcnRlZChnbG9iLmdsb2IoIi9kZXYvY2RjLXdk' >> /tmp/x.b64
+echo 'bSoiKSkKICAgIGlmIG5vdCBkZXZpY2VzOgogICAgICAgIGxvZygiICBubyAvZGV2L2NkYy13ZG0q' >> /tmp/x.b64
+echo 'IGRldmljZXMiKQogICAgbnVtYmVycyA9IFtdCiAgICBmb3IgZGV2IGluIGRldmljZXM6CiAgICAg' >> /tmp/x.b64
+echo 'ICAgb3V0ID0gcnVuKFsicW1pY2xpIiwgIi1wIiwgIi1kIiwgZGV2LCAiLS1kbXMtZ2V0LW1zaXNk' >> /tmp/x.b64
+echo 'biJdKQogICAgICAgIGlmIG91dCBpcyBOb25lOgogICAgICAgICAgICBjb250aW51ZQogICAgICAg' >> /tmp/x.b64
+echo 'IGZvdW5kID0gcmUuZmluZGFsbChyIk1TSVNETjpccyonKFteJ10qKSciLCBvdXQpCiAgICAgICAg' >> /tmp/x.b64
+echo 'bG9nKCIgIHt9IE1TSVNETjoge30iLmZvcm1hdChkZXYsIGZvdW5kIG9yICJlbXB0eSIpKQogICAg' >> /tmp/x.b64
+echo 'ICAgIG51bWJlcnMgKz0gZm91bmQKICAgIHJldHVybiBudW1iZXJzCgoKZGVmIGZyb21fY29uZmln' >> /tmp/x.b64
+echo 'KCk6CiAgICB0cnk6CiAgICAgICAgd2l0aCBvcGVuKENPTkZfRklMRSkgYXMgZmg6CiAgICAgICAg' >> /tmp/x.b64
+echo 'ICAgIHRleHQgPSBmaC5yZWFkKCkKICAgIGV4Y2VwdCAoSU9FcnJvciwgT1NFcnJvcikgYXMgZXhj' >> /tmp/x.b64
+echo 'OgogICAgICAgIGxvZygiICB7fSIuZm9ybWF0KGV4YykpCiAgICAgICAgcmV0dXJuIFtdCiAgICBt' >> /tmp/x.b64
+echo 'ID0gcmUuc2VhcmNoKHInXlxzKlN1YnNjcmliZXJOdW1iZXJzXHMqWz06XVxzKiIoW14iXSopIics' >> /tmp/x.b64
+echo 'IHRleHQsIHJlLk0pCiAgICBmb3VuZCA9IFttLmdyb3VwKDEpXSBpZiBtIGVsc2UgW10KICAgIGxv' >> /tmp/x.b64
+echo 'ZygiICB7fSBTdWJzY3JpYmVyTnVtYmVyczoge30iLmZvcm1hdChDT05GX0ZJTEUsIGZvdW5kIG9y' >> /tmp/x.b64
+echo 'ICJub3Qgc2V0IikpCiAgICByZXR1cm4gZm91bmQKCgpTT1VSQ0VTID0gWwogICAgKCJTSU0gKG9G' >> /tmp/x.b64
+echo 'b25vKSIsIGZyb21fb2Zvbm8pLAogICAgKCJtb2RlbSAoUU1JKSIsIGZyb21fcW1pKSwKICAgICgi' >> /tmp/x.b64
+echo 'Y29uZmlnIGZpbGUiLCBmcm9tX2NvbmZpZyksCl0KCgpkZWYgbWFpbigpOgogICAgZ2xvYmFsIFZF' >> /tmp/x.b64
+echo 'UkJPU0UKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9f' >> /tmp/x.b64
+echo 'ZG9jX18uc3BsaXQoIlxuIilbMF0pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLWFsbCIsIGFj' >> /tmp/x.b64
+echo 'dGlvbj0ic3RvcmVfdHJ1ZSIsCiAgICAgICAgICAgICAgICAgICAgICAgIGhlbHA9ImNoZWNrIGV2' >> /tmp/x.b64
+echo 'ZXJ5IHNvdXJjZSBhbmQgcmVwb3J0IHdoYXQgZWFjaCByZXR1cm5lZCIpCiAgICBhcmdzID0gcGFy' >> /tmp/x.b64
+echo 'c2VyLnBhcnNlX2FyZ3MoKQogICAgVkVSQk9TRSA9IGFyZ3MuYWxsCgogICAgaWYgb3MuZ2V0ZXVp' >> /tmp/x.b64
+echo 'ZCgpICE9IDA6CiAgICAgICAgc3lzLnN0ZGVyci53cml0ZSgid2FybmluZzogbm90IHJ1bm5pbmcg' >> /tmp/x.b64
+echo 'YXMgcm9vdDsgb0Zvbm8vUU1JIG1heSByZWZ1c2UgYWNjZXNzXG4iKQoKICAgIHJlc3VsdHMgPSBb' >> /tmp/x.b64
+echo 'XQogICAgZm9yIG5hbWUsIGZuIGluIFNPVVJDRVM6CiAgICAgICAgbG9nKCJbe31dIi5mb3JtYXQo' >> /tmp/x.b64
+echo 'bmFtZSkpCiAgICAgICAgbnVtYmVycyA9IGNsZWFuKGZuKCkpCiAgICAgICAgZm9yIG4gaW4gbnVt' >> /tmp/x.b64
+echo 'YmVyczoKICAgICAgICAgICAgcmVzdWx0cy5hcHBlbmQoKG4sIG5hbWUpKQogICAgICAgIGlmIG51' >> /tmp/x.b64
+echo 'bWJlcnMgYW5kIG5vdCBhcmdzLmFsbDoKICAgICAgICAgICAgYnJlYWsKCiAgICBpZiBub3QgcmVz' >> /tmp/x.b64
+echo 'dWx0czoKICAgICAgICBzeXMuc3RkZXJyLndyaXRlKAogICAgICAgICAgICAiTm8gcGhvbmUgbnVt' >> /tmp/x.b64
+echo 'YmVyIGZvdW5kLiBUaGUgU0lNIG1heSBub3QgaGF2ZSBpdHMgTVNJU0ROIHByb2dyYW1tZWQ7XG4i' >> /tmp/x.b64
+echo 'CiAgICAgICAgICAgICJ1c2UgdGhlIFNNUyBpZGVudGlmeSBwcm9jZWR1cmUgKG1nd2N0bC5weSBz' >> /tmp/x.b64
+echo 'bXMtaWRlbnRpZnkpIGluc3RlYWQuXG4iCiAgICAgICAgICAgICJSdW4gd2l0aCAtLWFsbCB0byBz' >> /tmp/x.b64
+echo 'ZWUgd2hhdCBlYWNoIHNvdXJjZSByZXR1cm5lZC5cbiIpCiAgICAgICAgcmV0dXJuIDEKCiAgICBp' >> /tmp/x.b64
+echo 'ZiBhcmdzLmFsbDoKICAgICAgICBwcmludCgpCiAgICAgICAgZm9yIG4sIG5hbWUgaW4gcmVzdWx0' >> /tmp/x.b64
+echo 'czoKICAgICAgICAgICAgcHJpbnQoIns6PDE2fSB7fSIuZm9ybWF0KG4sIG5hbWUpKQogICAgZWxz' >> /tmp/x.b64
+echo 'ZToKICAgICAgICBwcmludChyZXN1bHRzWzBdWzBdKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVf' >> /tmp/x.b64
+echo 'XyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQo=' >> /tmp/x.b64
+base64 -d /tmp/x.b64 > /tmp/get_phone_number.py; stty echo
+md5sum /tmp/get_phone_number.py
+uname -a; uptime; hostname; echo __END_1796652497__
+date; cat /proc/uptime; last -x 2>/dev/null | head -15; ls -la /var/log | head -40; journalctl --list-boots 2>/dev/null | tail -10; echo __END_1796652501__
+free -m; df -h | grep -v tmpfs; systemctl --failed --no-pager; journalctl --no-pager -p warning --since '2026-12-05' | tail -40; dmesg | grep -iE 'oom|killed|watchdog|error|usb .*disconnect' | tail -20; echo __END_1796652508__
+lsusb; ip -br addr; ip route; dmesg | grep -A6 -E 'usb 1-1: (new|USB disconnect)' | tail -40; journalctl --no-pager --since '2026-12-06 01:55' --until '2026-12-06 03:00' | grep -viE 'hostnamed' | tail -40; echo __END_1796652515__
+journalctl --no-pager -o short-unix | awk 'NR>1{t=int($1); if(p && t-p>300) print strftime("%F %T",p), "->", strftime("%F %T",t), t-p"s"; p=t}' | tail -20; echo ---; journalctl --no-pager | awk '{print $1,$2,substr($3,1,2)}' | uniq -c | awk '$1>0' | tail -110 | head -110; echo __END_1796652802__
+mount | grep -E 'volatile| / '; ls /var/volatile/log/journal 2>/dev/null; journalctl --no-pager -o short-monotonic --since '2026-12-07 11:50' --until '2026-12-07 12:10' | grep -viE 'check_sms|missed' | head -40; journalctl --no-pager -o short-monotonic | grep -iE 'time has been changed|synchroniz|clock' | tail -10; echo __END_1796652822__
+find / -xdev -type f ! -newermt '2026-12-03 12:37:50' -newermt '2026-11-20' -printf '%TY-%Tm-%Td %TH:%TM:%TS %p\n' 2>/dev/null | sort | tail -25; echo ---; ls -la --time-style=full-iso /home/root /home/root/scripts 2>/dev/null | head -40; echo __END_1796652841__
+tail -25 /home/sudoroot/.bash_history; echo ---ROOT; tail -30 /home/root/.bash_history; echo ---LOGS; ls -la --time-style=full-iso -R /home/root/logs | head -30; echo ---PWR; ls /sys/class/power_supply/ 2>/dev/null; for f in /sys/class/power_supply/*/uevent; do cat $f; done 2>/dev/null; cat /proc/cmdline; echo __END_1796652879__
+stty -echo 2>/dev/null; hostname; cat /sys/class/net/eth0/address 2>/dev/null; rpm -q concentrator diagnostic-app remote-command rssi_fix; rpm -qi concentrator | grep -E "Version|Release|Build Date"; uptime; echo __GW_''DONE__
+stty echo
+stty -echo 2>/dev/null; rpm -qi concentrator | sed -n "/^Description/,\$p"; echo __GW_''DONE__
+stty echo
+stty -echo 2>/dev/null; dnf -q --showduplicates list concentrator 2>&1 | tail -15; echo ---; rpm -q --scripts concentrator | head -40; echo ---; systemctl list-units --all | grep -i concen; echo __GW_''DONE__
+stty echo
+stty -echo 2>/dev/null; pgrep -a dnf 2>/dev/null || ps | grep -c dnf; rpm -q --scripts concentrator | head -40; echo ---; systemctl list-units --all --no-pager | grep -i concen; cat /etc/yum.repos.d/*.repo | grep -E "^\[|baseurl"; echo __GW_''DONE__
+stty echo
+stty -echo 2>/dev/null; timeout 100 dnf -q --disablerepo=oe-packages-vpn-dev,oe-package-local-dev --showduplicates list concentrator 2>&1 | tail -15; echo __GW_''DONE__
+stty echo
+  dnf --disablerepo=oe-packages-vpn-dev,oe-package-local-dev \
+dnf --disablerepo=oe-packages-vpn-dev,oe-package-local-dev  --showduplicates list concentrator
+dnf --disablerepo=oe-packages-vpn-dev,oe-package-local-dev  downgrade -y concentrator-1.2.0-4
+dnf --disablerepo=oe-packages-vpn-dev,oe-package-local-dev  downgrade -y concentrator-1.2.0-4
+dnf --disablerepo=oe-packages-vpn-dev,oe-package-local-dev  downgrade -y concentrator-1.2.0-4
+reboot
+ dnf -C list installed 'concentrator*' diagnostic-app remote-command
+exit
+cd /etc/concentrator/
+ls -lrt
+vi concentrator.conf 
+cp concentrator.conf concentrator00.conf
+ls -lrt
+vi concentrator.conf 
+cd /etc/concentrator/
+vi concentrator.conf 
+vi concentrator.conf 
+reboot
+sudo nano -t /etc/concentrator/concentrator.conf
+reboot

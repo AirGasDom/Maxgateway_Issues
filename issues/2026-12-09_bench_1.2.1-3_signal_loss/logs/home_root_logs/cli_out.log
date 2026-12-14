@@ -1,0 +1,25 @@
+
+Concentrator> Unknown command: <c> #c#
+
+Concentrator> Unknown command: <constate> #constate#
+
+Concentrator> Unknown command: <> ##
+
+Network is NOT CONNECTED!
+  Ethernet is IDLE (IP=0.0.0.0)!
+  Wifi is IDLE ( strength=0%  IP=0.0.0.0)!
+  Cellular is IDLE (AT&T strength=100% IP=10.101.56.144)!
+  Dust Network is CONNECTED (Number of Motes=2)!
+
+Network is NOT CONNECTED!
+  Ethernet is IDLE (IP=0.0.0.0)!
+  Wifi is IDLE ( strength=0%  IP=0.0.0.0)!
+  Cellular is IDLE (AT&T strength=100% IP=10.101.56.144)!
+  Dust Network is CONNECTED (Number of Motes=2)!
+
+Network is NOT CONNECTED!
+  Ethernet is IDLE (IP=0.0.0.0)!
+  Wifi is IDLE ( strength=0%  IP=0.0.0.0)!
+  Cellular is IDLE (AT&T strength=20% IP=10.104.10.147)!
+  Dust Network is CONNECTED (Number of Motes=2)!
+

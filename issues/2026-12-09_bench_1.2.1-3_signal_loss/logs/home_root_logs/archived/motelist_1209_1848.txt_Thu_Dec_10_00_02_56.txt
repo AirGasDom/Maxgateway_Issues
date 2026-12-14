@@ -1,0 +1,4 @@
+Hello Diagnostic App!
+
+	Version	ProtoVer	MAC Address	Mote State	Reading	Temperature	Battery	A0	A1	Seconds Since Update	Time Updated
+Total of motes listed=0

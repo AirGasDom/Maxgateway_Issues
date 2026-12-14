@@ -1,0 +1,9 @@
+
+Concentrator> Unknown command: <hello> #hello
+#
+
+	Version	ProtoVer	MAC Address	Mote State	Reading	Temperature	Battery	A0	A1	Seconds Since Update	Time Updated
+1	1.04.00	201	00:17:0D:00:00:31:61:96	1	0	20.96	3.60	0.000000e+00,1.000000e+00	151s	Thu Dec 10 12:29:44 2026
+2	1.04.00	201	00:17:0D:00:00:31:62:74	1	1	21.21	3.60	0.000000e+00,1.000000e+00	130s	Thu Dec 10 12:30:05 2026
+3	3.01.03	204	00:17:0D:00:00:68:49:22	1	0	19.10	3.52	0.000000e+00,1.000000e+00	154s	Thu Dec 10 12:29:41 2026
+Total of motes listed=3

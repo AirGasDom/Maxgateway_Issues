@@ -74,11 +74,29 @@ python3 mgwctl.py --insecure status <job id> --wait 180
 | 6 | 12/09 21:04 → 12/10 16:35 (BAM plots `Plot_00170D0000316196_…csv`, `Plot_00170D0000316274_…csv`) | Both motes reported every 5 min all night: 230 and 233 readings, longest gap 10–10.5 min (6 and 4 single missed readings). **No reboot gap around 03:30 EST (08:30 UTC).** BAM plot times are UTC. |
 | 6b | 12/10 18:02 (job 8bfaa72c) | Logger running, `/etc/cron.d/testlogger` written (@reboot). First lines in `/home/root/logs/test_signal.log` at 18:02:05 and 18:03:05. "running: 0 proc" is wrong: e335 has no `pgrep`. **Started late:** the antenna was first removed ~17:03 before the logger was running, then put back ~17:30–18:00 to start it. |
 | 7 | **12/10 18:09** (13:09 EST) | Antenna removed (second time); gateway left on the bench for the overnight run. |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-| 12 | | Time from restore to first BAM reading: __ min |
+| 8 | 12/10 18:08 → 12/14 (flash log `logs/home_root_logs/test_signal.log`, `test_syslog_*.log`) | **Pass.** RSRP −77 → −135/−140 dBm and SNR +15 → −7 dB within one minute at 18:08; ppp0 down 18:09. Modem stayed on USB; `modem_watchdog.sh` power-cycled it every 5 min (~288 a day), each time followed by `ofonod: Could not create org.ofono.NetworkRegistration interface`. `log.txt` RSSI 0 / "Network state is idle" on every record |
+| 9 | 12/10 18:06 → 12/14 14:46 (concentrator logs) | Last `Reading PUSHED TO ACS!` at 18:06:06; **none** in `test_concentrator_1211_0331.log` or `_1212_0331.log`. BAM not checked |
+| 10 | 12/11–12/14 | **`ping_watchdog.sh` rebooted e335 at 03:30 every night: 12/11 03:31, 12/12 03:31, 12/13 03:31, 12/14 03:30** (`Powered_on` records in `log.txt`; orderly shutdown from 03:30:01 in the saved syslogs). **No app hang or reset between reboots:** 0 `SW Reseting`, 0 `Too many failed sockets` in the overnight logs. The flash logger stopped at 12/13 03:29 and did not restart: its script `/home/root/logs/testlogger.sh` was gone (logs dir changed 12/13 00:03, probably the 00:02 archive job) |
+| 11 | 12/14 ~14:35 | Bag removed. ppp0 up **14:37:17** (`10.104.77.131`, mtu 1420) |
+| 12 | 12/14 14:37 → 22:54 (serial console; `logs/var_log_20261214/`, `logs/serial_poll_20261214.csv`) | **Pass: recovered with no manual reboot and no app restart** (same boot `db335b66…` from 03:30 to 22:54, at least). 13 `Sock Recv ERROR` 14:40–14:46, then **first `Reading PUSHED TO ACS!` at 14:46:30**, then 20–24 pushes an hour every hour to 22:54 (0–7 `Sock Recv ERROR` an hour). ppp0 dropped and came back 4 times, down 4–5 min each (5-min `modem_watchdog.sh` cycle): 18:20, 19:46, 19:50, 21:16; pushes kept going in those hours. Motes in BAM not checked. **Time from ppp0 up to first ACS push: 9 min** |
 
 ## Conclusion
 
-(fill in after step 12)
+1.2.1-3 came through about 4 days with no cellular signal without hanging. The app never reset or hung. `modem_watchdog.sh` power-cycled the modem every 5 min,
+and `ping_watchdog.sh` rebooted e335 every night at 03:30, which did nothing to bring the link back while the antenna was covered.
+Once the signal returned, e335 re-registered, brought ppp0 up at mtu 1420 and was pushing readings to ACS again 9 min later, with no manual action.
+So this test does not reproduce 22:41's 12/06 hang: losing the signal alone doesn't hang 1.2.1-3.
+
+Still open: check motes in BAM for 12/14 onwards, see whether the 03:30 reboot stops now the link is up, and find out why ppp0 dropped 4 times in the 8 h after restore.
+
+## Serial console notes (12/14)
+
+- The console was used as `sudoroot` → `sudo` root. A Ctrl-D sent while probing dropped it back to the `sudoroot` prompt; `sudo` needs the password.
+- **The laptop's CP2102N adapter hung twice** (16:28–22:42 and ~22:53, while running `tools/gw.py` every 5 min): no bytes at all, and a serial break
+  failed with `cp210x ttyUSB0: failed set request 0x5 status: -32`. Replugging the adapter fixed it both times; the gateway was unaffected.
+  If the console goes silent, replug the adapter before suspecting the gateway, and swap the adapter before an unattended run.
+- `grep -r` over `/service` hangs the console (it blocks on a FIFO).
+- `/etc/check_uptime.sh` has broken shell (`[ !-z $UPTIME]`, `awk -F'( |,:)'`), so its 30-day reboot most likely never runs.
+- Logs pulled over serial on 12/14 (tar.gz + base64, md5 checked): `logs/var_log_20261214/` (tmpfs `/var/log`, boot from 12/14 03:30),
+  `logs/home_root_logs/` (flash logger output, `log.txt` and archives), `logs/home_root_bash_history.txt` (no credentials),
+  `logs/serial_poll_20261214.csv` (boot ID, uptime, ppp0, ping every 5 min from 14:42).
