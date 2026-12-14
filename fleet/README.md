@@ -15,3 +15,10 @@ python3 -I fleet_join.py <dir> .
 ```
 
 `versions/`: per-gateway version, last update date and last REST post, refreshed from the REST records (see `versions/README.md`).
+
+`concentrator_site_motes.py` → `concentrator_site_motes.csv`: one row per concentrator with site(s), current version
+(REST where known, else the workbook), phone, last post and its mote list.
+
+`add_versions.py <acs_export.csv>`: appends Concentrator, ConcentratorVersion, VersionUpdated and VersionNote to an ACS
+export keyed by mote MAC (`CellPhoneNumber`), in place. Used on `../missed_readings.csv` (12/14: 9 of 80 rows, 5 of 31
+sites, have a known version; the rest are off the REST account, non-00:10:EC, or silent on REST for months).
