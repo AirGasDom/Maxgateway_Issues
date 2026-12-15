@@ -2,10 +2,10 @@ add 7A to NOX
 # E Dubuque Nitrogen Fertilizer: gateways connect, then drop offline (missed readings)
 
 **Ticket:** 2671
-**Status:** open. As of 12/09: 4 of 21 motes reporting (via 22:5B); the 17 on 22:41 stopped 12/06 ~09:45. 22:41 came back 12/08 and was downgraded 12/09 to concentrator 1.2.0-4. 21:F0 was rolled back 12/08 to 1.1.7-r19 (see the 12/08–12/09 sections at the end).
+**Status:** open, monitoring. As of 12/15 ~10:40 CT: **all 21 motes reporting** (17 via 22:41 on concentrator 1.2.0-4 since 12/09, 4 via 22:5B). The 17 on 22:41 had stopped 12/06 ~09:45 on 1.2.1-3. 21:F0 was rolled back 12/08 to 1.1.7-r19 (see the 12/08–12/15 sections at the end).
 Earlier lead (11/12–11/24): the replacement `0010EC0221F0` used 16–45 MB/day of cellular data, 10–20× normal (see "Update 12/02: Telit data usage").
 Two earlier claims are corrected: a 0 in the signal log does **not** mean the modem was offline, and "Session: Active" does **not** mean data is flowing.
-**Opened:** 2026-11-18 · **Last updated:** 2026-12-09 · **Log date:** none yet
+**Opened:** 2026-11-18 · **Last updated:** 2026-12-15 · **Log date:** none yet
 
 ## Symptom
 
@@ -907,3 +907,27 @@ Next:
 - Check ACS for the 17 motes after ~14:35 UTC 12/09.
 - Watch 22:41's 00:02 upload on 12/10 and its RSSI records, and the ppp0 MTU after the next reconnect.
 - Move 22:41's `/var/log` back to flash (or copy logs off regularly) so the next hang leaves evidence.
+
+## 12/15: all 21 motes reporting, 6 days after 22:41's downgrade to 1.2.0-4
+
+Source: `Dashboard_12-15-2026 11-43-07.csv` (ACS export, 12/15 11:43; dashboard times read as CT). Compared with `Dashboard_12-07-2026.csv`.
+
+| Group | Last reading on 12/07 | Last reading on 12/15 |
+|---|---|---|
+| 17 motes on 22:41 (SB6/Lab) | 12/06 9:45–9:50 AM (stopped) | **12/15 10:37–10:41 AM** |
+| `9D:7A` (22:5B, Inlet #1) | 12/07 5:50 AM | 12/15 10:39 AM |
+| `9C:3E`, `9C:4B`, `9D:F3` (22:5B; silent from 09/30, back 12/07) | 09/30 3:27 PM | 12/15 10:38–10:39 AM |
+
+- **22:41 has forwarded for ~6 days on 1.2.0-4** (downgraded 12/09 ~08:34 CT). On 1.2.1-3 it hung after 4 d 4 h (12/02 → 12/06).
+- **Not conclusive yet.** The export only holds each mote's latest reading, so a drop-and-recover between 12/09 and 12/15 can't be ruled out;
+  pull the ACS reading history or 22:41's REST `_write` records to check for gaps. The longest earlier run between outages was ~6½ days
+  (11/29 9:26 PM → 12/06 9:45 AM), so 22:41 is only just past it. Another week without a drop would be much stronger evidence.
+- Alarms are tank levels, not gateway faults: 5 High, 2 Reorder, 1 Critical (`9D:E6`, Right AR ICP180LT230, 154 psig).
+  `9C:48` ("Other") reads 0 psig, as it did on 12/02, so that isn't new.
+- Bench comparison (`../2026-12-09_bench_1.2.1-3_signal_loss/`): 1.2.1-3 survived ~4 days of total signal loss and recovered by itself,
+  so signal loss alone doesn't reproduce 22:41's 12/06 hang. The bench unit used ~10 MB/day of data on 1.2.1-3 with no site load.
+
+Next:
+- Check ACS / REST history 12/09–12/15 for any gap on the 17 motes.
+- Keep watching 22:41 through ~12/22 on 1.2.0-4; check its Telit usage against the ~20 MB/day it used on 1.2.1-3.
+- Move 22:41's `/var/log` back to flash so a future hang leaves evidence.
