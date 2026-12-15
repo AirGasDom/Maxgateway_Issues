@@ -99,4 +99,5 @@ Still open: check motes in BAM for 12/14 onwards, see whether the 03:30 reboot s
 - `/etc/check_uptime.sh` has broken shell (`[ !-z $UPTIME]`, `awk -F'( |,:)'`), so its 30-day reboot most likely never runs.
 - Logs pulled over serial on 12/14 (tar.gz + base64, md5 checked): `logs/var_log_20261214/` (tmpfs `/var/log`, boot from 12/14 03:30),
   `logs/home_root_logs/` (flash logger output, `log.txt` and archives), `logs/home_root_bash_history.txt` (no credentials),
-  `logs/serial_poll_20261214.csv` (boot ID, uptime, ppp0, ping every 5 min from 14:42).
+  `logs/serial_poll_20261214.csv` (boot ID, uptime, ppp0, ping every 5 min, 12/14 14:42 → 12/15 12:48; last good poll 12/15 00:49,
+  same boot `db335b66…`, up 21:16, ppp0 `10.101.9.124`, a 5th reconnect since restore; from 00:54 the adapter hung a third time, so the 12/15 03:30 check was not seen live).

@@ -97,3 +97,167 @@ utc,boot_id,uptime_s,ppp0_ip,ping_ok,note
 2026-12-14T22:43:03Z,db335b66-354b-4ea6-aced-6b975152fa8d,68988,10.105.69.92,0,
 2026-12-14T22:48:11Z,db335b66-354b-4ea6-aced-6b975152fa8d,69295,10.105.69.92,0,
 2026-12-14T22:53:16Z,db335b66-354b-4ea6-aced-6b975152fa8d,69601,10.105.69.92,1,
+2026-12-14T22:58:19Z,db335b66-354b-4ea6-aced-6b975152fa8d,69904,10.105.69.92,1,
+2026-12-14T23:03:22Z,db335b66-354b-4ea6-aced-6b975152fa8d,70206,10.105.69.92,1,
+2026-12-14T23:08:25Z,db335b66-354b-4ea6-aced-6b975152fa8d,70509,10.105.69.92,0,
+2026-12-14T23:13:31Z,db335b66-354b-4ea6-aced-6b975152fa8d,70815,10.105.69.92,1,
+2026-12-14T23:18:33Z,db335b66-354b-4ea6-aced-6b975152fa8d,71117,10.105.69.92,1,
+2026-12-14T23:23:35Z,db335b66-354b-4ea6-aced-6b975152fa8d,71419,10.105.69.92,1,
+2026-12-14T23:28:37Z,db335b66-354b-4ea6-aced-6b975152fa8d,71721,10.105.69.92,0,
+2026-12-14T23:33:43Z,db335b66-354b-4ea6-aced-6b975152fa8d,72027,10.105.69.92,1,
+2026-12-14T23:38:45Z,db335b66-354b-4ea6-aced-6b975152fa8d,72329,10.105.69.92,1,
+2026-12-14T23:43:47Z,db335b66-354b-4ea6-aced-6b975152fa8d,72631,10.105.69.92,1,
+2026-12-14T23:48:51Z,db335b66-354b-4ea6-aced-6b975152fa8d,72935,10.105.69.92,1,
+2026-12-14T23:53:53Z,db335b66-354b-4ea6-aced-6b975152fa8d,73237,10.105.69.92,1,
+2026-12-14T23:58:55Z,db335b66-354b-4ea6-aced-6b975152fa8d,73539,10.105.69.92,1,
+2026-12-15T00:03:57Z,db335b66-354b-4ea6-aced-6b975152fa8d,73840,,0,
+2026-12-15T00:08:57Z,db335b66-354b-4ea6-aced-6b975152fa8d,74141,,0,
+2026-12-15T00:13:58Z,db335b66-354b-4ea6-aced-6b975152fa8d,74442,10.101.9.124,1,
+2026-12-15T00:19:00Z,db335b66-354b-4ea6-aced-6b975152fa8d,74744,10.101.9.124,1,
+2026-12-15T00:24:06Z,db335b66-354b-4ea6-aced-6b975152fa8d,75049,10.101.9.124,1,
+2026-12-15T00:29:08Z,db335b66-354b-4ea6-aced-6b975152fa8d,75352,10.101.9.124,1,
+2026-12-15T00:34:11Z,db335b66-354b-4ea6-aced-6b975152fa8d,75654,10.101.9.124,1,
+2026-12-15T00:39:13Z,db335b66-354b-4ea6-aced-6b975152fa8d,75956,10.101.9.124,1,
+2026-12-15T00:44:15Z,db335b66-354b-4ea6-aced-6b975152fa8d,76258,10.101.9.124,0,
+2026-12-15T00:49:20Z,db335b66-354b-4ea6-aced-6b975152fa8d,76564,10.101.9.124,1,
+2026-12-15T00:54:23Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T00:59:29Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:04:35Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:09:41Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:14:47Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:19:53Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:24:59Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:30:06Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:35:12Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:40:18Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:45:24Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:50:30Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T01:55:36Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:00:42Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:05:48Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:10:55Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:16:01Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:21:07Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:26:13Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:31:19Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:36:25Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:41:31Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:46:38Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:51:44Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T02:56:50Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:01:56Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:07:02Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:12:08Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:17:14Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:22:20Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:27:27Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:32:33Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:37:39Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:42:45Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:47:51Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:52:57Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T03:58:03Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:03:10Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:08:16Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:13:22Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:18:28Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:23:34Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:28:40Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:33:46Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:38:52Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:43:59Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:49:05Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:54:11Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T04:59:17Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:04:23Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:09:29Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:14:35Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:19:42Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:24:48Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:29:54Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:35:00Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:40:06Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:45:12Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:50:18Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T05:55:24Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:00:31Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:05:37Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:10:43Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:15:49Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:20:55Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:26:01Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:31:07Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:36:14Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:41:20Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:46:26Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:51:32Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T06:56:38Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:01:44Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:06:50Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:11:56Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:17:03Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:22:09Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:27:15Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:32:21Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:37:27Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:42:33Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:47:39Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:52:46Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T07:57:52Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:02:58Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:08:04Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:13:10Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:18:16Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:23:22Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:28:28Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:33:35Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:38:41Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:43:47Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:48:53Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:53:59Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T08:59:05Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:04:11Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:09:17Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:14:24Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:19:30Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:24:36Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:29:42Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:34:48Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:39:54Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:45:00Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:50:07Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T09:55:13Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:00:19Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:05:25Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:10:31Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:15:37Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:20:43Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:25:49Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:30:56Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:36:02Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:41:08Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:46:14Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:51:20Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T10:56:26Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:01:32Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:06:39Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:11:45Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:16:51Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:21:57Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:27:03Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:32:09Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:37:15Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:42:21Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:47:28Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:52:34Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T11:57:40Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:02:46Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:07:52Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:12:58Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:18:04Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:23:11Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:28:17Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:33:23Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:38:29Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:43:35Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T12:48:41Z,,,,,CONSOLE_FAIL serial.serialutil.SerialException: [Errno 2] could not open port /dev/ttyUSB0: [Errno 2] No such fil
