@@ -114,7 +114,7 @@ Saved page: `logs/telit/telit_portal_20261215.mhtml`. Its two tables, first page
 
 - The console was used as `sudoroot` → `sudo` root. A Ctrl-D sent while probing dropped it back to the `sudoroot` prompt; `sudo` needs the password.
 - **The laptop's CP2102N adapter hung four times** (12/14 16:28–22:42, ~22:53, 12/15 00:54–12:52, and again ~5 min after that replug; while running `tools/gw.py` every 5 min): no bytes at all, and a serial break
-  failed with `cp210x ttyUSB0: failed set request 0x5 status: -32`. Replugging the adapter fixed it both times; the gateway was unaffected.
+  failed with `cp210x ttyUSB0: failed set request 0x5 status: -32`. Replugging the adapter fixed it every time; the gateway was unaffected.
   If the console goes silent, replug the adapter before suspecting the gateway, and swap the adapter before an unattended run.
 - `grep -r` over `/service` hangs the console (it blocks on a FIFO).
 - `/etc/check_uptime.sh` has broken shell (`[ !-z $UPTIME]`, `awk -F'( |,:)'`), so its 30-day reboot most likely never runs.
@@ -122,3 +122,27 @@ Saved page: `logs/telit/telit_portal_20261215.mhtml`. Its two tables, first page
   `logs/home_root_logs/` (flash logger output, `log.txt` and archives), `logs/home_root_bash_history.txt` (no credentials),
   `logs/serial_poll_20261214.csv` (boot ID, uptime, ppp0, ping every 5 min, 12/14 14:42 → 12/15 12:48; last good poll 12/15 00:49,
   same boot `db335b66…`, up 21:16, ppp0 `10.101.9.124`, a 5th reconnect since restore; from 00:54 the adapter hung a third time, so the 12/15 03:30 check was not seen live).
+
+### Console lockups (12/14–12/15)
+
+**Did e335 keep sending to ACS while the console was locked?**
+
+| Console silent (UTC) | Sending to ACS? | Evidence |
+|---|---|---|
+| 12/14 16:28 – 22:42 | Yes, confirmed | `concentrator.log`: 20–24 readings pushed every hour throughout |
+| 12/14 ~22:53 | Yes, confirmed | Pushes at 22:47 and 22:50; same boot ID and uptime afterwards |
+| 12/15 00:54 – 12:42 | Probably, not proven | No reboot until the manual power cycle at 12:42; RSSI 100 at 06:00 and 12:00. The power cycle wiped `/var/log` (tmpfs), so the concentrator log for those hours is lost. Check BAM or the full Telit RADIUS export. |
+| 12/15 ~13:25 onwards | Very likely | Telit: steady ~430 KB/h from 13:20 to 19:00, the normal sending rate |
+
+**Cause: the laptop-to-gateway serial link, not the gateway.**
+- During every lockup the gateway kept running and logging with no reboot; replugging only the USB adapter brought the console back each time.
+- Laptop side is clean: no USB errors in the kernel log apart from the break stall, and USB autosuspend is off for the adapter
+  (`power/control=on`, CP2102N serial `4e825fdb…`, full speed on bus 1-1.3).
+- **Clue:** the gateway's echo of commands sometimes came back with doubled characters (`loog.txt`, `DOONE`, `sscript`, `ddiag`) while the
+  commands themselves ran correctly, so the corruption is on the gateway → laptop (RX) line. That points to signal integrity (loose ground,
+  long leads, level mismatch), which can also wedge a CP2102N until it is replugged. Not proven.
+- The 12/15 ~13:25 lockup was self-inflicted: `Diagnostic_App` run under `script` without a real terminal left the console stuck in the app,
+  not a hung adapter. Run `Diagnostic_App` only interactively (picocom), and leave it with `Exitapp`.
+
+**To try:** check the console cable's ground is seated and keep leads short; swap to another adapter (ideally FTDI-based) and see whether the
+lockups and doubled characters stop; unplug the adapter from the gateway when not in use.
