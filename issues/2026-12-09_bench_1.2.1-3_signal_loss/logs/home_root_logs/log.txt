@@ -36,3 +36,9 @@
 {%22NetState%22:%22Network state is idle%22,%22DateTime%22:%22Mon Dec 14 06:00:03 UTC 2026%22}
 {%22RSSI%22:%220%22,%22DateTime%22:%22Mon Dec 14 12:00:01 UTC 2026%22}
 {%22NetState%22:%22Network state is idle%22,%22DateTime%22:%22Mon Dec 14 12:00:02 UTC 2026%22}
+{%22RSSI%22:%22100%22,%22DateTime%22:%22Mon Dec 14 18:00:02 UTC 2026%22}
+{%22RSSI%22:%22100%22,%22DateTime%22:%22Tue Dec 15 00:00:02 UTC 2026%22}
+{%22RSSI%22:%22100%22,%22DateTime%22:%22Tue Dec 15 06:00:02 UTC 2026%22}
+{%22RSSI%22:%22100%22,%22DateTime%22:%22Tue Dec 15 12:00:02 UTC 2026%22}
+{%22Powered_on%22:%22Tue Dec 15 12:42:42 UTC 2026%22,%22Phone_Number%22:%22%22}
+{%22Powered_on%22:%22Tue Dec 15 13:17:58 UTC 2026%22,%22Phone_Number%22:%22%22}
