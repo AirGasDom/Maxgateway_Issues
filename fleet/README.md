@@ -22,3 +22,9 @@ python3 -I fleet_join.py <dir> .
 `add_versions.py <acs_export.csv>`: appends Concentrator, ConcentratorVersion, VersionUpdated and VersionNote to an ACS
 export keyed by mote MAC (`CellPhoneNumber`), in place. Used on `../missed_readings.csv` (12/14: 9 of 80 rows, 5 of 31
 sites, have a known version; the rest are off the REST account, non-00:10:EC, or silent on REST for months).
+
+Workbook (needs openpyxl, run without `-I`; both edit the .xlsx in place and re-running replaces, not duplicates):
+- `conc_motes_versions.py <workbook.xlsx>`: conc-motes columns Concentrator version / Version updated / Version note,
+  from `add_versions.version()` (REST, 12/11 rollback results and status, test-unit override; else the Version sheet).
+- `missed_to_workbook.py <workbook.xlsx> <missed_readings.csv>`: conc-motes column "Last reading (missed)" and a
+  missed-readings sheet (export rows + concentrator/version columns).
