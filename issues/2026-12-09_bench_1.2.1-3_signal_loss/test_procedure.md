@@ -91,6 +91,25 @@ So this test does not reproduce 22:41's 12/06 hang: losing the signal alone does
 Still open: check motes in BAM for 12/14 onwards, and find out why ppp0 dropped and reconnected 5 times in the 10 h after restore.
 Confirmed 12/15: with the link up, `ping_watchdog.sh` did **not** reboot e335 at 03:30; it stayed up from 12/14 03:30 until a manual power cycle at 12/15 12:42.
 
+## Telit portal (SIM 89014104272535259233, saved 12/15 19:49 UTC)
+
+Saved page: `logs/telit/telit_portal_20261215.mhtml`. Its two tables, first page only (20 rows each), are in
+`logs/telit/usage_records_20261215.csv` and `logs/telit/radius_events_20261215.csv`. All times UTC.
+
+- **SIM:** AT&T, rate plan Optimus 30304 Data, APN 30304.mcs, MSISDN 5337449804, IMEI 353081090835151, tagged to Max MAC 00:10:EC:01:E3:35.
+  Month to date: 68.68 MB. The portal last synced usage at 12/14 08:08 ET.
+- **Data use about 10 MB/day.** 400–540 KB per hour on 12/10 before the bag, and about 430 KB per hour in the 12/15 sessions.
+  That is about 4× the 2.5 MB/day hoped for on 22:41 with the same build, so 1.2.1-3 alone doesn't bring usage down to that level.
+- **Usage records stop at 12/10 18:47**, about 40 min after the bag went on (18:08). None have been published since the 12/14 sync.
+- **RADIUS sessions on 12/15 match the manual reboots:**
+  - 12:53, 12:57, 13:02: three sessions that ended with 0 KB, while the modem reconnected after the 12:42 power cycle.
+  - 13:02:55–13:19:49: 170 KB, ended by the second reboot (log.txt `Powered_on` 13:17:58).
+  - 13:19:57–18:00:03: 2,004 KB, ended "User Request".
+  - 18:00:09 onwards: open, 415 KB by 19:00.
+- **18:00:03 session end** came one second after the 6-hourly RSSI/NetState job (log.txt 18:00:02). The 12/14 drops (18:20, 19:46, 19:50, 21:16)
+  weren't on the hour, so this may be chance; check whether that job makes ppp0 reconnect.
+- Next: export the full RADIUS event list (983 rows) from the portal and match each Start/End against the ppp0 drops.
+
 ## Serial console notes (12/14)
 
 - The console was used as `sudoroot` → `sudo` root. A Ctrl-D sent while probing dropped it back to the `sudoroot` prompt; `sudo` needs the password.
