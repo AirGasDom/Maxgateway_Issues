@@ -146,3 +146,28 @@ Saved page: `logs/telit/telit_portal_20261215.mhtml`. Its two tables, first page
 
 **To try:** check the console cable's ground is seated and keep leads short; swap to another adapter (ideally FTDI-based) and see whether the
 lockups and doubled characters stop; unplug the adapter from the gateway when not in use.
+
+### RSSI reporting and the modem watchdog (read from e335 12/15)
+
+**How RSSI is recorded** (`/etc/cron.d/rssi.cron`, `/home/root/scripts`):
+- `0 */6 * * *` `reportRSSI.bash` → `common/getOfonoRSSI.bash` asks oFono (`org.ofono.NetworkRegistration.GetProperties`, `Strength`) and appends
+  `{"RSSI":"<n>","DateTime":"<date>"}` to `/home/root/logs/log.txt` (flash). Nothing is posted at that point.
+- `2 0 * * *` `send_data.bash` checks REST once (`checkRestService.bash`), `curl`s every line of every file in `/home/root/logs` to `/insert_data`,
+  then moves each file to `archived/<name>_<date>.txt`.
+
+**What the modem watchdog does** (`/etc/crontab`, `*/5` `/etc/modem_watchdog.sh`): if `ppp0` is missing or has no `P-t-P`, it runs
+`/etc/reset-modem.sh`. That script stops oFono, toggles the modem's power line (GPIO 82) twice with 6 s waits, restarts oFono, sleeps 60 s and
+runs `activate-context`. About 1½–2 minutes in all.
+
+**Does RSSI get lost?** Mostly no:
+- A 6-hourly reading taken during a reset gets no answer from oFono, and `getOfonoRSSI.bash` writes an empty answer as **0**. So the reading is
+  recorded as 0, not dropped. **A 0 means "no reading", not necessarily "no signal".** Check it against the per-minute signal log, `ppp0` or Telit.
+- `log.txt` is on flash, so readings survive modem resets and reboots. If REST can't be reached at 00:02, `send_data.bash` exits and keeps the file for the next day.
+
+**Where it can be lost:**
+1. **`send_data.bash` doesn't check each `curl`.** After the one REST check it posts every line and archives the file whatever happened. If the link
+   drops mid-upload (for example a watchdog reset at 00:05), the remaining lines never reach REST. They stay in `/home/root/logs/archived/` and are never re-sent.
+2. **Nothing between the 6-hourly readings is recorded.** Short drops or watchdog resets that recover in between leave no trace in `log.txt`;
+   none of the 5 `ppp0` reconnects on 12/14 appear there.
+
+So if REST is missing RSSI days for a gateway, look in that gateway's `/home/root/logs/archived/` before assuming the readings weren't taken.
