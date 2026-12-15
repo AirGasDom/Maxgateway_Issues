@@ -28,3 +28,8 @@ Workbook (needs openpyxl, run without `-I`; both edit the .xlsx in place and re-
   from `add_versions.version()` (REST, 12/11 rollback results and status, test-unit override; else the Version sheet).
 - `missed_to_workbook.py <workbook.xlsx> <missed_readings.csv>`: conc-motes column "Last reading (missed)" and a
   missed-readings sheet (export rows + concentrator/version columns).
+- `last_reading_to_workbook.py <workbook.xlsx> <motes_status.csv>`: conc-motes column last_reading_date (or the
+  existing "Last Readings" column): latest CurrentDate per mote from an ACS mote-status export.
+- `missing_motes_to_workbook.py <workbook.xlsx> <motes_status.csv>`: appends export motes not on conc-motes (gateway
+  blank, the export doesn't name it; the note names the customer's only gateway when there is one), shaded yellow, and
+  formats row 1 as a frozen, filtered header. 12/15: 27 motes added (Valero Benicia ×10, Zeta Energy ×4, …).
