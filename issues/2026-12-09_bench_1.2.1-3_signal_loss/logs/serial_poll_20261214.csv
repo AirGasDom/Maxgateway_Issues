@@ -261,3 +261,8 @@ utc,boot_id,uptime_s,ppp0_ip,ping_ok,note
 2026-12-15T12:38:29Z,,,,,CONSOLE_FAIL no root prompt; got:  
 2026-12-15T12:43:35Z,,,,,CONSOLE_FAIL no root prompt; got:  
 2026-12-15T12:48:41Z,,,,,CONSOLE_FAIL serial.serialutil.SerialException: [Errno 2] could not open port /dev/ttyUSB0: [Errno 2] No such fil
+2026-12-15T12:53:41Z,,,,,CONSOLE_FAIL KeyError: 'GW_PASS' 
+2026-12-15T12:58:43Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T13:03:49Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T13:08:55Z,,,,,CONSOLE_FAIL no root prompt; got:  
+2026-12-15T13:15:37Z,09091626-7d37-4fc6-8b93-90ac926af153,1542,10.102.100.188,1,

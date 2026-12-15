@@ -79,6 +79,7 @@ python3 mgwctl.py --insecure status <job id> --wait 180
 | 10 | 12/11–12/14 | **`ping_watchdog.sh` rebooted e335 at 03:30 every night: 12/11 03:31, 12/12 03:31, 12/13 03:31, 12/14 03:30** (`Powered_on` records in `log.txt`; orderly shutdown from 03:30:01 in the saved syslogs). **No app hang or reset between reboots:** 0 `SW Reseting`, 0 `Too many failed sockets` in the overnight logs. The flash logger stopped at 12/13 03:29 and did not restart: its script `/home/root/logs/testlogger.sh` was gone (logs dir changed 12/13 00:03, probably the 00:02 archive job) |
 | 11 | 12/14 ~14:35 | Bag removed. ppp0 up **14:37:17** (`10.104.77.131`, mtu 1420) |
 | 12 | 12/14 14:37 → 22:54 (serial console; `logs/var_log_20261214/`, `logs/serial_poll_20261214.csv`) | **Pass: recovered with no manual reboot and no app restart** (same boot `db335b66…` from 03:30 to 22:54, at least). 13 `Sock Recv ERROR` 14:40–14:46, then **first `Reading PUSHED TO ACS!` at 14:46:30**, then 20–24 pushes an hour every hour to 22:54 (0–7 `Sock Recv ERROR` an hour). ppp0 dropped and came back 4 times, down 4–5 min each (5-min `modem_watchdog.sh` cycle): 18:20, 19:46, 19:50, 21:16; pushes kept going in those hours. Motes in BAM not checked. **Time from ppp0 up to first ACS push: 9 min** |
+| 12b | 12/14 22:54 → 12/15 13:15 (serial poll; `/home/root/logs/log.txt` read 12/15 13:15) | **Pass: no 03:30 reboot with the link up.** No `Powered_on` record on 12/15 before 12:42; `log.txt` RSSI 100 at 00:00, 06:00 and 12:00. Last good poll 00:49 (same boot `db335b66…`, up 21:16, ppp0 reconnected a 5th time, `10.101.9.124`); the serial adapter then hung 00:54–12:52, so 03:30 was confirmed from `log.txt`. **12:42:42 reboot = manual power cycle** (user, while recovering the adapter); after it ppp0 up `10.102.100.188` and the console at a login prompt |
 
 ## Conclusion
 
@@ -87,12 +88,13 @@ and `ping_watchdog.sh` rebooted e335 every night at 03:30, which did nothing to 
 Once the signal returned, e335 re-registered, brought ppp0 up at mtu 1420 and was pushing readings to ACS again 9 min later, with no manual action.
 So this test does not reproduce 22:41's 12/06 hang: losing the signal alone doesn't hang 1.2.1-3.
 
-Still open: check motes in BAM for 12/14 onwards, see whether the 03:30 reboot stops now the link is up, and find out why ppp0 dropped 4 times in the 8 h after restore.
+Still open: check motes in BAM for 12/14 onwards, and find out why ppp0 dropped and reconnected 5 times in the 10 h after restore.
+Confirmed 12/15: with the link up, `ping_watchdog.sh` did **not** reboot e335 at 03:30; it stayed up from 12/14 03:30 until a manual power cycle at 12/15 12:42.
 
 ## Serial console notes (12/14)
 
 - The console was used as `sudoroot` → `sudo` root. A Ctrl-D sent while probing dropped it back to the `sudoroot` prompt; `sudo` needs the password.
-- **The laptop's CP2102N adapter hung twice** (16:28–22:42 and ~22:53, while running `tools/gw.py` every 5 min): no bytes at all, and a serial break
+- **The laptop's CP2102N adapter hung four times** (12/14 16:28–22:42, ~22:53, 12/15 00:54–12:52, and again ~5 min after that replug; while running `tools/gw.py` every 5 min): no bytes at all, and a serial break
   failed with `cp210x ttyUSB0: failed set request 0x5 status: -32`. Replugging the adapter fixed it both times; the gateway was unaffected.
   If the console goes silent, replug the adapter before suspecting the gateway, and swap the adapter before an unattended run.
 - `grep -r` over `/service` hangs the console (it blocks on a FIFO).
