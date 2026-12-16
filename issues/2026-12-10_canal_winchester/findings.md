@@ -1,7 +1,7 @@
 # OHIOHEALTH CANAL WINCHESTER: CellConcentrator 0010ec022234
 
 **Status:** open. **Both motes silent since 2026-11-20 ~01:00 EST. The gateway is still powered and holding a cellular data session (Telit, 12/10 16:55 EST), but it has posted nothing to REST since 11/30 00:00 EST and moves only ~150 KB/day.**
-**Opened:** 2026-12-10 · **Last updated:** 2026-12-10
+**Opened:** 2026-12-10 · **Last updated:** 2026-12-12
 
 ## Symptom
 
@@ -79,3 +79,36 @@ The load average fell from ~1.1–1.3 (every weekly uptime record before the upg
 - When it is reachable: Dust manager mote list, whether the concentrator process is running, and its log around 11/20 01:00 EST.
 - Same pattern as E Dubuque 22:41 (gateway online, motes silent)? 22:41 was on 1.2.1-3; this unit is on 1.2.0-4.
 - Ask the site whether anything happened at ~01:00 on 11/20 or 13:34 that day, and whether the Right cylinder ran out.
+
+## 12/11: rolled back to concentrator 1.1.7-r19 (fleet rollback)
+
+Part of the 12/11 fleet rollback of every 1.2.0-4 gateway (`../../fleet/versions/rollback_1.1.7-r19.sh`, job IDs in
+`../../fleet/versions/queued_rollback.tsv`). 22:34 took the jobs at its scheduled check on 12/11 (~17:00–18:00 UTC):
+
+- Result record **1824591**: before concentrator 1.2.0-4 → **`Downgraded … Complete!`**, now **1.1.7-r19**,
+  `/service/concentrator: up … 10 seconds`, **app V 1.01.07**. Full log on the gateway: `/home/root/rollback_1179.log`.
+- RSSI_FIX and remote-command were then removed (scheduled 120 s after). 22:34 takes no more REST jobs.
+- SIM query (record 1824597): SubscriberNumbers **15448292971**, matching Telit.
+- Still no RSSI/NetState posts: newest is 11/30 00:00 EST (checked 12/12 12:11 UTC). Since 12/11 00:00 no gateway in
+  the fleet has posted RSSI, so this no longer singles out 22:34.
+
+**Open:** whether the two motes (00:17:0D:00:00:75:9C:7B, 00:17:0D:00:00:75:9E:00) came back after the restart on
+1.1.7-r19. Needs a BAM/Dashboard plot export after 12/11 18:00 UTC.
+
+## 12/12: Telit after the rollback (`../Telit Cinterion Cloud - 89014104273788603556.mhtml`, saved 12/12 12:21 UTC)
+
+- Last synced 12/12 05:30 EST; Data Session **Active**; month-to-date 11.29 MB (5.69 MB on 12/10).
+- 12/11 16:02 UTC: old session ended (`User Request`) and a new one started (IP 10.103.79.78), still open at 12/12 12:02 UTC.
+- Hourly volume, KB: 12/11 09:40–15:45 UTC **0.1–26 per hour** (the ~150 KB/day of the outage) → 16:02–17:02 **52** →
+  17:02–18:02 **231** (the rollback's dnf download) → from 18:02 **389–398 every hour**, steady to 12/12 01:02 (last row
+  saved). The RADIUS session counter agrees: 2,622 KB at 18:02 → 9,758 KB at 12/12 12:02 (~395 KB/h).
+- That is **~9.5 MB/day**, 60× the outage rate and over twice working 22:5B (~4 MB/day). So since the restart on
+  1.1.7-r19 the app is sending something steadily. It may be the two motes reporting again (plus any backlog), or
+  repeated failing POSTs: 1.1.7-r19 has no MTU fix and ppp0 was mtu 1500 on 12/10 (see the socket-errors issue).
+  The mote plots after 12/11 18:00 UTC will tell which.
+
+**12/12, ACS dashboard (user):** still no readings since 11/20. So the ~395 KB/h since the restart on 1.1.7-r19 is not
+mote data reaching ACS. The likeliest reading is the socket-errors pattern (`../2026-10-19_socket-errors`): app
+V 1.01.07 on ppp0 mtu 1500 → `Sock Recv ERROR` → `Too many failed sockets` → app reset, over and over, with few or no
+readings pushed. Unconfirmed: remote-command is gone, so this needs the serial console or a site visit
+(`ip link show ppp0`, `grep -c "Sock Recv ERROR" /var/log/concentrator.log`, motes joined in the CLI `MoteList`).
