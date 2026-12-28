@@ -3,6 +3,9 @@
 Everything runs through one command, from the repo folder:
 
 ```sh
+python3 fleet/fleet.py                                     # menu
+python3 fleet/fleet.py acs                                 # download/update ACS sites: opens ACS, files the export in web_data/
+python3 fleet/fleet.py gateways [TEXT] [--motes]           # phone, version, last update, last mote reading per gateway
 python3 fleet/fleet.py status                              # which sites are down (newest web_data/Dashboard_*.csv)
 python3 fleet/fleet.py import "<workbook>.xlsx"            # fleet workbook -> the three tables below
 python3 fleet/fleet.py refresh                             # REST records -> versions/, then the site table (~6 min)
@@ -30,6 +33,17 @@ Built 2026-12-10 from `Concentrator Fleet Versions (1).xlsx` (Version sheet as o
 
 ## Command notes
 
+- `acs`: the ACS login has a reCAPTCHA, so you log in and export the full dashboard as CSV yourself; the command waits for
+  it in the downloads folder (`--downloads DIR`), checks it, lists new/gone sites and motes, and copies it to `web_data/`.
+  `acs FILE.csv` files an export you already have. An export with under half the usual motes is refused (`--force`).
+- `gateways`: TEXT is a site, gateway or mote MAC, or phone (parts work). `--silent 24`: only gateways with no mote reading
+  for 24 h. `--csv OUT.csv`: also save, with the source of each value; one row per mote with `--motes`.
+  - Mote -> gateway is from the fleet workbook, since ACS exports don't name the gateway. Unmatched ACS motes are listed last.
+  - Phone: SIM answer or `corrections.PHONES`, else the Telit export (`web_data/telit_max_gateway.csv`) by MAC, else by the
+    ICCID on the serial-number list.
+  - Version = concentrator package; `by DATE` = seen on that version by then, not an install date. `app_version` (CSV only)
+    marked "as shipped" is from the serial-number list and is often out of date.
+  - Last mote reading: newest per mote over every `Dashboard_*` and `motes_status_*` export in `web_data/`.
 - `annotate`: appends Concentrator, ConcentratorVersion, VersionUpdated and VersionNote, keyed by mote MAC
   (`CellPhoneNumber`, or the column given). 12/14 missed readings: 9 of 80 rows, 5 of 31 sites, have a known version;
   the rest are off the REST account, non-00:10:EC, or silent on REST for months.
@@ -43,6 +57,6 @@ Built 2026-12-10 from `Concentrator Fleet Versions (1).xlsx` (Version sheet as o
 
 ## Code
 
-`fleet.py` is the command line; `fleetlib/` has `tables.py` (import, sites), `rest.py` (refresh), `versions.py` (version
+`fleet.py` is the command line and menu; `fleetlib/` has `acs.py`, `gateways.py`, `phones.py`, `tables.py` (import, sites), `rest.py` (refresh), `versions.py` (version
 lookup, annotate), `workbook.py`, `status.py`, `corrections.py` and `common.py`. `versions/rollback_1.1.7-r19.sh` and
 `versions/sim_number.sh` are not part of it: they run on the gateway, as REST jobs.
