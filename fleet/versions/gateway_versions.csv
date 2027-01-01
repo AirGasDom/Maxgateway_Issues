@@ -1,0 +1,208 @@
+gateway,site,phone,iccid,concentrator,updated,diagnostic_app,remote_command,last_known_update,update_detail,last_post,last_record_id,query
+0208a8,Marathon Refining - Martinez Laboratory,,,1.1.8-r0 (on record),, , ,2026-11-09,on 1.1.8-r0 by this date (first seen),2026-12-12,1825087,pending
+0222cf,Immuno Mycologics,,,,, , ,,,2026-12-12,1825059,pending
+0221d5,UW-Madison-WIMR,,,,, , ,,,2026-12-12,1825058,pending
+02223e,Newport Animal Hospital,,,,, , ,,,2026-12-12,1824996,pending
+022240,Erlanger Kennedy Outpatient,,,,, , ,,,2026-12-12,1824944,pending
+022272,Valero Ardmore,,,,, , ,,,2026-12-12,1824943,pending
+022277,Laredo Emergency Room,,,,, , ,,,2026-12-12,1824930,pending
+020858,Airgas AT&S,,,1.2.1-3,2026-12-01,1.1.0-r14 2026-11-18,1.0.4-b1 2026-11-18,2026-12-01,installed (rpm INSTALLTIME),2026-12-12,1824917,answered
+0222d3,Airgas AT&S Demo,,,1.1.7-r19,, , ,2026-08-05,on 1.1.7-r19 by this date (first seen),2026-12-12,1824916,pending
+0221eb,Profluent Bio,5772934708 (SIM),,1.2.0-4 (on record),, , ,2026-11-17,on 1.2.0-4 by this date (first seen),2026-12-11,1824709,pending
+0221f2,Stadler US,5337098455 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.8-r0 -> 1.2.0-4 (package job, rec 1806648)",2026-12-10,1824615,pending
+0222d1,Deer Park Refinery Main Lab,5008649145 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.9-1 -> 1.2.0-4 (package job, rec 1806644)",2026-11-28,1824613,pending
+0221fb,Warm Springs Pet Hospital,5775803259 (SIM),,1.2.0-4 (on record),, , ,2026-11-15/16,"1.1.7-r19 -> 1.2.0-4 (package job, rec 1806647)",2026-12-11,1824611,pending
+022216,McLaren Greater Lansing - Grand Ledge Emergency,5773355480 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.8-r0 -> 1.2.0-4 (package job, rec 1806645)",2026-12-11,1824610,pending
+022219,Three Bond,5005661494 (SIM),,1.1.7-r19 (on record),, , ,2026-11-16,on 1.2.0-4 by this date (first seen),2026-12-08,1824607,pending
+0221df,ST JOE WATER POLLUTN DEPT,5336403803 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15,on 1.2.0-4 by this date (first seen),2026-12-04,1824606,pending
+022297,,5262676093 (SIM),,1.2.0-4 (on record),, , ,2026-11-12,on 1.2.0-4 by this date (first seen),2026-12-11,1824603,pending
+02220d,Marathon Petroleum Corp,5244935022 (SIM),,1.1.7-r19 (on record),, , ,2026-11-17,on 1.2.0-4 by this date (first seen),2026-12-10,1824602,pending
+0222a3,Marathon Petroleum Corp,5445038167 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.8-r0 -> 1.2.0-4 (package job, rec 1806640)",2026-12-11,1824601,pending
+022244,Opto International,5262879127 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.7-r19 -> 1.2.0-4 (package job, rec 1806639)",2026-12-11,1824600,pending
+022213,Marathon Petroleum Corp,5004999355 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.8-r0 -> 1.2.0-4 (package job, rec 1806638)",2026-12-07,1824599,pending
+022234,OHIOHEALTH CANAL WINCHESTER,5448292971 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.8-r0 -> 1.2.0-4 (package job, rec 1806642)",2026-11-30,1824597,pending
+022220,Voith US Inc,5003578044 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.8-r0 -> 1.2.0-4 (package job, rec 1806643)",2026-12-10,1824596,pending
+0221dc,Hyliion Inc,5446336803 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.7-r19 -> 1.2.0-4 (package job, rec 1806631)",2026-12-04,1824592,pending
+0221db,Valen Labs,5006703013 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.7-r19 -> 1.2.0-4 (package job, rec 1806646)",2026-12-04,1824589,pending
+0222d2,Seaboard Energy,5339623657 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.7-r19 -> 1.2.0-4 (package job, rec 1806637)",2026-12-11,1824585,pending
+0221d7,Minova,5333556153 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15,on 1.2.0-4 by this date (first seen),2026-11-22,1824584,pending
+022248,Ford EV Plant,5244767786 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.7-r19 -> 1.2.0-4 (package job, rec 1806633)",2026-12-11,1824583,pending
+0221fd,HF Sinclair Navajo,5775648044 (SIM),,1.1.7-r19 (on record),, , ,2026-11-17,on 1.2.0-4 by this date (first seen),2026-12-11,1824578,pending
+022201,Harbor Hospice - Leila and Cyrus,5777590562 (SIM),,1.1.7-r19 (on record),, , ,2026-11-15/16,"1.1.8-r0 -> 1.2.0-4 (package job, rec 1806630)",2026-12-11,1824576,pending
+022241,E Dubuque Nitrogen Fertilizers,5253300151 (SIM),,1.2.0-4 (on record),, , ,2026-12-09,1.2.1-3 -> 1.2.0-4 downgrade (upgraded 1.2.0-4 -> 1.2.1-3 on 12/02),2026-12-11,1824574,pending
+02225b,E Dubuque Nitrogen Fertilizers,5445235894 (Telit),,1.2.0-4 (on record),, , ,2026-11-15/16,"1.2.0-2 -> 1.2.0-4 (package job, rec 1806632)",2026-12-11,1823399,pending
+0221f0,,5776120327 (Telit / rec 1781819),,1.1.7-r19 (on record),, , ,2026-12-08,1.2.0-4 -> 1.1.7-r19 rollback,2026-12-11,1822124,pending
+02223f,Amspec Services LLC,,,,, , ,,,2026-12-11,1821829,pending
+02224a,Woodard Curran,,,,, , ,,,2026-12-11,1821668,pending
+01e335,Test Company,5337449804 (notes (bench SIM)),,1.2.1-3 (on record),, , ,2026-12-09,"1.2.1-3 reinstalled (12/07 rolled back to 1.2.0-4, 12/08 upgraded to 1.2.1-3)",2026-12-10,1821588,pending
+0221fe,CP Chemical - Cedar Bayou Lab,,,1.1.7-r19 (on record),, , ,2026-05-02,on 1.1.7-r19 by this date (first seen),2026-12-10,1820747,pending
+0222b5,,,,,, , ,,,2026-12-09,1820443,pending
+0222cb,,,,,, , ,,,2026-12-09,1820233,pending
+0221e8,,,,,, , ,,,2026-03-06,1820097,pending
+02227f,Valero Ardmore,,,,, , ,,,2026-12-04,1818227,pending
+022205,ExxonMobil BTR BAM Weld Shop,,,,, , ,,,2026-08-13,1817935,pending
+0221d8,Community Hospice of NE Florida - Worrall Way,,,1.2.0-4 (on record),, , ,2026-11-15/16,"1.1.7-r19 -> 1.2.0-4 (package job, rec 1806635)",2026-11-29,1815446,pending
+0221e6,UC Davis Health System - MidTown,,,1.2.0-4 (on record),, , ,,,,1810254,pending
+01db1d,Airgas AT&S,,,1.2.0-4,, , ,2026-04-07,on 1.2.0-4 by this date (first seen),2026-04-07,1810237,pending
+022298,,,,,, , ,,,2026-09-01,1770474,pending
+0222a6,,,,,, , ,,,2026-09-01,1770460,pending
+02229a,,,,,, , ,,,2026-09-01,1770457,pending
+022255,Valpo Health Center,,,,, , ,,,2026-08-19,1763661,pending
+022210,,,,,, , ,,,2026-08-12,1762514,pending
+000000,Test Company,,,,, , ,,,2026-07-30,1745956,pending
+02222a,EZ-GAZ Testing Remotes,,,,, , ,,,2026-07-29,1745585,pending
+01e32e,AIRGAS R&D,,,,, , ,,,2026-07-29,1745553,pending
+022246,Abbott Laboratories NOC,,,,, , ,,,2026-07-09,1727462,pending
+020853,,,,,, , ,,,2026-06-25,1705153,pending
+022221,Lincoln Tech - Grand Prairie,,,,, , ,,,2026-05-21,1671936,pending
+0208ae,Airgas_r_N_d,,,,, , ,,,2026-05-13,1658356,pending
+022261,Test Company,,,,, , ,,,2026-05-06,1637622,pending
+0222ca,,,,,, , ,,,2026-05-04,1631531,pending
+0221f1,,,,,, , ,,,2026-05-04,1631410,pending
+0221ea,AIRGAS R&D,,,,, , ,,,2026-04-02,1518040,pending
+020866,Airgas AT&S,,,,, , ,,,2026-03-27,1498762,pending
+022245,,,,,, , ,,,2026-03-19,1475015,pending
+0221fc,,,,,, , ,,,2026-03-19,1474596,pending
+0222d7,,,,,, , ,,,2026-03-17,1468221,pending
+022202,,,,,, , ,,,2026-03-11,1449339,pending
+0221f9,,,,,, , ,,,2026-03-05,1432367,pending
+0221e9,,,,,, , ,,,2026-03-03,1426509,pending
+0222c5,,,,,, , ,,,2026-03-03,1425375,pending
+022200,,,,,, , ,,,2026-02-27,1413470,pending
+02221a,Exalta,,,,, , ,,,2026-02-06,1358542,pending
+02220e,,,,,, , ,,,2026-01-19,1292694,pending
+0222ac,,,,,, , ,,,2026-01-05,1244106,pending
+022228,,,,,, , ,,,2026-01-05,1243215,pending
+020891,,,,,, , ,,,2025-10-20,978039,pending
+020870,Airgas AT&S,,,,, , ,,,2025-09-29,904885,pending
+022222,,,,,, , ,,,2025-08-21,782114,pending
+022230,,,,,, , ,,,2025-08-21,781966,pending
+0221dd,,,,,, , ,,,2025-08-18,772808,pending
+02222d,,,,,, , ,,,2025-05-29,592004,pending
+0222df,,,,,, , ,,,2025-04-18,519908,pending
+02222f,,,,,, , ,,,2025-04-18,519800,pending
+020872,,,,,, , ,,,2025-04-17,517745,pending
+02222c,,,,,, , ,,,2025-03-04,457064,pending
+020865,,5662871162 (Phone_Number record),,,, , ,,,2025-02-18,447969,pending
+01e31e,Covestro,,,,, , ,,,,0,pending
+020850,,,,,, , ,,,,0,pending
+02085b,,,,,, , ,,,,0,pending
+02086b,,,,,, , ,,,,0,pending
+020879,,,,,, , ,,,,0,pending
+02087c,,,,,, , ,,,,0,pending
+020887,,,,,, , ,,,,0,pending
+020888,EZ-GAZ Demo,,,,, , ,,,,0,pending
+020897,,,,,, , ,,,,0,pending
+020898,,,,,, , ,,,,0,pending
+02089c,,,,,, , ,,,,0,pending
+02089d,,,,,, , ,,,,0,pending
+0208a3,,,,,, , ,,,,0,pending
+022088b,,,,,, , ,,,,0,pending
+0221d4,,,,,, , ,,,,0,pending
+0221d9,,,,,, , ,,,,0,pending
+0221da,,,,,, , ,,,,0,pending
+0221de,,,,,, , ,,,,0,pending
+0221e1,,,,,, , ,,,,0,pending
+0221e2,,,,,, , ,,,,0,pending
+0221e3,,,,,, , ,,,,0,pending
+0221e4,,,,,, , ,,,,0,pending
+0221e5,,,,,, , ,,,,0,pending
+0221e7,,,,,, , ,,,,0,pending
+0221ec,,,,,, , ,,,,0,pending
+0221ed,,,,,, , ,,,,0,pending
+0221ef,,,,,, , ,,,,0,pending
+0221f4,,,,,, , ,,,,0,pending
+0221f7,EZ-GAZ Testing Remotes,,,,, , ,,,,0,pending
+0221f8,,,,,, , ,,,,0,pending
+0221fa,,,,,, , ,,,,0,pending
+0221ff,,,,,, , ,,,,0,pending
+022203,,,,,, , ,,,,0,pending
+022204,,,,,, , ,,,,0,pending
+022208,,,,,, , ,,,,0,pending
+022209,,,,,, , ,,,,0,pending
+02220a,,,,,, , ,,,,0,pending
+02220c,,,,,, , ,,,,0,pending
+02220f,,,,,, , ,,,,0,pending
+022211,,,,,, , ,,,,0,pending
+022212,,,,,, , ,,,,0,pending
+022214,,,,,, , ,,,,0,pending
+022218,,,,,, , ,,,,0,pending
+02221b,,,,,, , ,,,,0,pending
+02221d,,,,,, , ,,,,0,pending
+02221e,,,,,, , ,,,,0,pending
+02221f,,,,,, , ,,,HTTP 401; ,,pending
+022225,Dupont,,,1.2.0-4,, , ,2026-11-11,on 1.2.0-4 by this date (first seen),,0,pending
+022226,,,,,, , ,,,HTTP 401; ,,pending
+022227,,,,,, , ,,,,0,pending
+022229,,,,,, , ,,,,0,pending
+02222e,,,,,, , ,,,,0,pending
+022231,,,,,, , ,,,,0,pending
+022232,,,,,, , ,,,,0,pending
+022235,,,,,, , ,,,,0,pending
+022236,First Solar,,,,, , ,,,HTTP 401; ,,pending
+022237,,,,,, , ,,,,0,pending
+022238,,,,,, , ,,,,0,pending
+02223a,,,,,, , ,,,,0,pending
+02223b,,,,,, , ,,,,0,pending
+02223c,,,,,, , ,,,,0,pending
+02223d,,,,,, , ,,,,0,pending
+022242,,,,,, , ,,,,0,pending
+022243,,,,,, , ,,,,0,pending
+022247,,,,,, , ,,,,0,pending
+022249,,,,,, , ,,,,0,pending
+02224b,,,,,, , ,,,,0,pending
+02224d,,,,,, , ,,,,0,pending
+02224e,,,,,, , ,,,,0,pending
+02224f,,,,,, , ,,,,0,pending
+022250,,,,,, , ,,,,0,pending
+022251,,,,,, , ,,,,0,pending
+022252,,,,,, , ,,,,0,pending
+022253,,,,,, , ,,,,0,pending
+022254,,,,,, , ,,,,0,pending
+022256,,,,,, , ,,,,0,pending
+022258,,,,,, , ,,,,0,pending
+022259,,,,,, , ,,,,0,pending
+02225a,,,,,, , ,,,,0,pending
+02225c,,,,,, , ,,,,0,pending
+02225d,,,,,, , ,,,,0,pending
+02225e,,,,,, , ,,,,0,pending
+02225f,,,,,, , ,,,,0,pending
+022260,,,,,, , ,,,,0,pending
+022262,,,,,, , ,,,,0,pending
+022263,,,,,, , ,,,,0,pending
+022264,,,,,, , ,,,,0,pending
+022265,,,,,, , ,,,,0,pending
+022266,,,,,, , ,,,,0,pending
+022267,,,,,, , ,,,,0,pending
+022268,,,,,, , ,,,,0,pending
+022271,,,,,, , ,,,,0,pending
+02227b,,,,,, , ,,,,0,pending
+022287,,,,,, , ,,,,0,pending
+022289,,,,,, , ,,,,0,pending
+022292,,,,,, , ,,,,0,pending
+022294,,,,,, , ,,,,0,pending
+022295,,,,,, , ,,,,0,pending
+022296,,,,,, , ,,,,0,pending
+02229e,,,,,, , ,,,,0,pending
+0222a0,,,,,, , ,,,,0,pending
+0222b0,,,,,, , ,,,,0,pending
+0222b3,,,,,, , ,,,,0,pending
+0222ba,,,,,, , ,,,,0,pending
+0222bb,,,,,, , ,,,,0,pending
+0222bc,,,,,, , ,,,,0,pending
+0222bd,,,,,, , ,,,,0,pending
+0222be,,,,,, , ,,,,0,pending
+0222bf,,,,,, , ,,,,0,pending
+0222c1,,,,,, , ,,,,0,pending
+0222c4,,,,,, , ,,,,0,pending
+0222c6,,,,,, , ,,,,0,pending
+0222c7,,,,,, , ,,,,0,pending
+0222c8,,,,,, , ,,,,0,pending
+0222c9,,,,,, , ,,,,0,pending
+0222cc,,,,,, , ,,,,0,pending
+0222cd,,,,,, , ,,,,0,pending
+0222d0,,,,,, , ,,,,0,pending
+0222d4,,,,,, , ,,,,0,pending
+0222d5,,,,,, , ,,,,0,pending
+0222d6,,,,,, , ,,,,0,pending
+0222de,,,,,, , ,,,,0,pending

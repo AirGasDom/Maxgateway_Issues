@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canal Winchester gateway: daily signal strength</title>
+<meta name="claude:search" content="Interactive line chart of the daily mean cellular signal strength reported by one MaxGateway unit, November to December 2026, with lanes below showing when its two sensors reported and when the gateway rebooted. Vertical markers show a software update and the moment the sensors stopped. Includes a table view of the daily figures.">
+<style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--text-primary:#191919;--text-secondary:#666666;--grid:#e6e6e6;--axis:#bdbdbd;--mark:#8a8a8a;
+ --series-1:#257de0;--series-2:#f47230;--series-3:#00b894;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#191919;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#2e2e2e;--axis:#4a4a4a;--mark:#7a7a7a;
+ --series-1:#338ced;--series-2:#e76624;--series-3:#00a888;}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#2e2e2e;--axis:#4a4a4a;--mark:#7a7a7a;
+ --series-1:#338ced;--series-2:#e76624;--series-3:#00a888;}
+html,body{margin:0;background:var(--surface-1)}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:1000px;margin:0 auto;padding:24px}
+h1{font-size:20px;margin:0 0 4px}
+.sub{color:var(--text-secondary);margin:0 0 16px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 8px;color:var(--text-primary)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+.chart{position:relative}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.lbl{fill:var(--text-secondary);font-size:12px}
+.tip{position:absolute;pointer-events:none;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--axis);border-radius:6px;padding:8px 10px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,.15);display:none;white-space:nowrap}
+.tip b{display:block;margin-bottom:4px}
+.tip .row{display:flex;align-items:center;gap:6px}
+.tip i{width:10px;height:3px;border-radius:2px;display:inline-block}
+.notes{color:var(--text-secondary);font-size:13px;margin-top:12px}
+.notes li{margin:2px 0}
+details{margin-top:16px}
+summary{cursor:pointer;color:var(--text-primary)}
+table{border-collapse:collapse;margin-top:8px;font-size:12px}
+th,td{padding:3px 10px;text-align:right;border-bottom:1px solid var(--grid)}
+th:first-child,td:first-child{text-align:left}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<h1>OhioHealth Canal Winchester MaxGateway 22:34: daily mean cellular signal strength</h1>
+<p class="sub">Daily mean of the RSSI % the gateway posts to REST (every 6 h). Days in EST. Source: <code>rssi_0010ec022234.csv</code>, read 12/10/2026. Lanes below the chart: mote readings from the ACS plot exports (12/10/2026 04:49), the Telit Cinterion Cloud page for SIM 89014104273788603556 / 544-829-2971 (saved 12/10/2026 ~17:16 EST), and the gateway's <code>Powered_on</code> records.</p>
+<div class="legend" id="legend"></div>
+<div class="chart" id="chart"><div class="tip" id="tip"></div></div>
+<ul class="notes">
+<li><b>Signal</b>: 80–100% (−63 to −51 dBm) every day, before and after the motes stopped. Only 2 zero readings in the whole history since 03/2025 (20,281 readings). Cellular signal is not the cause here.</li>
+<li><b>Motes</b>: both sensors reported every 5 min from 11/12 (start of the export) and stopped on the same cycle, 11/20 00:59:56 and 01:00:15 EST. Nothing since. The 11/17 02:31 reboot after the upgrade lost no readings.</li>
+<li><b>Boots</b>: 11/17 02:31 (after the upgrade), 11/20 13:34 (12.5 h after the motes stopped), 11/24 09:25, 11/25 08:35. The motes did not come back after any of them.</li>
+<li>Marker: concentrator 1.1.8-r0 → 1.2.0-4 by mgwctl package job, about 11/16 (exact time not recorded; the reboot on 11/17 02:31 followed).</li>
+<li>Records from 11/24 06:00 to 11/30 00:00 were posted to REST as one backlog after 11/30, so the gateway was not posting live from about 11/24.</li>
+<li><b>Telit</b>: SIM 544-829-2971 is this gateway (Custom 3 "MAC: 00:10:EC:02:22:34"). One unbroken data session since 12/05 10:55 EST, still open at 12/10 16:55 EST, but only 789 KB in 5¼ days (~150 KB/day, 4–6 KB per hourly RADIUS update). Month to date 5.69 MB, so 12/01–12/05 used about 4.9 MB before that session began. The page lists sessions only from 12/05 and per-day volumes are not in the saved page, so the lane is empty before 12/05 for lack of records.</li>
+<li>Shaded from 11/30: no REST records of any kind after 11/30 00:00 EST (read 12/10).</li>
+<li>Mote lanes start at 11/12 because the plot export starts there; empty before that means no export, not no readings.</li>
+</ul>
+<details><summary>Table view</summary><div id="table"></div></details>
+</div>
+<script>
+// [day EST, daily mean %, readings that day]
+const DATA=[["2026-11-01",100,4],["2026-11-02",100,4],["2026-11-03",90,4],["2026-11-04",95,4],["2026-11-05",85,4],["2026-11-06",100,4],["2026-11-07",90,4],["2026-11-08",95,4],["2026-11-09",95,4],["2026-11-10",100,4],["2026-11-11",95,4],["2026-11-12",95,4],["2026-11-13",95,4],["2026-11-14",100,4],["2026-11-15",100,4],["2026-11-16",100,4],["2026-11-17",100,4],["2026-11-18",100,4],["2026-11-19",100,4],["2026-11-20",100,4],["2026-11-21",95,4],["2026-11-22",100,4],["2026-11-23",95,4],["2026-11-24",100,4],["2026-11-25",100,4],["2026-11-26",100,4],["2026-11-27",85,4],["2026-11-28",100,4],["2026-11-29",95,4],["2026-11-30",80,1]];
+const EVENTS=[["2026-11-16","→ 1.2.0-4 (≈11/16)","ver"],["2026-11-20","Motes stop 01:00","drop"]];
+// lanes, times in UTC; EST = UTC−5
+const LANES=[
+ ["Left OX 9C:7B","--series-2",[["2026-11-12T05:04:19Z","2026-11-20T05:59:56Z"]]],
+ ["Right OX 9E:00","--series-3",[["2026-11-12T05:04:17Z","2026-11-20T06:00:15Z"]]],
+ ["Telit session","--series-1",[["2026-12-05T15:55:44Z","2026-12-10T21:55:44Z"]]],
+ ["Boots","--text-primary",["2026-11-17T07:31:04Z","2026-11-20T18:34:16Z","2026-11-24T14:25:43Z","2026-11-25T13:35:47Z"].map(s=>[s,s])]];
+const READ_AT="2026-12-10T22:16:00Z", LAST_REST="2026-11-30T05:00:01Z";
+const est=s=>Date.parse(s)-5*36e5;
+const EV_STYLE={drop:{dash:'3 3',w:1.5},ver:{dash:'6 3',w:1.5}};
+const css=n=>getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(n).trim();
+const day=s=>Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10));
+const DAY=864e5, fmt=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+const fmtT=t=>new Date(t).toLocaleString('en-US',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'UTC'});
+const x0=day(DATA[0][0]), x1=Math.floor(est(READ_AT)/DAY)*DAY+DAY;
+const LANE=18, LANES_TOP=34, NL=LANES.length;
+const W=960,H=440+LANES_TOP+NL*LANE,m={l:44,r:120,t:52,b:36+LANES_TOP+NL*LANE}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+const X=t=>m.l+(t-x0)/(x1-x0)*iw, Y=v=>m.t+ih-(v/100)*ih;
+const NS='http://www.w3.org/2000/svg';
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+const SER='--series-1';
+function draw(){
+ const host=document.getElementById('chart'); host.querySelector('svg')?.remove();
+ const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Line chart of daily mean signal strength for gateway 22:34, with mote and boot lanes'});
+ host.insertBefore(svg,host.firstChild);
+ for(const v of [0,20,40,60,80,100]){el('line',{x1:m.l,x2:m.l+iw,y1:Y(v),y2:Y(v),stroke:css(v?'--grid':'--axis'),'stroke-width':1},svg);
+  const t=el('text',{x:m.l-8,y:Y(v)+4,'text-anchor':'end',class:'lbl'},svg);t.textContent=v+'%';}
+ // shade: no REST records after the last one
+ {const xa=X(est(LAST_REST)),xb=m.l+iw;el('rect',{x:xa,y:m.t,width:xb-xa,height:ih,fill:css('--text-secondary'),'fill-opacity':0.1},svg);
+  ['No REST records','since 11/30 00:00'].forEach((s,j)=>{const t=el('text',{x:(xa+xb)/2,y:m.t+ih/2-6+j*16,'text-anchor':'middle',class:'lbl'},svg);t.textContent=s;});}
+ for(let t=x0;t<=x1;t+=7*DAY){const tx=el('text',{x:X(t),y:m.t+ih+20,'text-anchor':'middle',class:'lbl'},svg);tx.textContent=fmt(t);}
+ const lt0=m.t+ih+LANES_TOP;
+ const hd=el('text',{x:m.l,y:lt0+4,class:'lbl'},svg);hd.textContent='Mote readings (bar = reporting every 5 min), Telit data session (bar = one open session), gateway boots (tick)';
+ LANES.forEach(([k,c,spans],i)=>{const yc=lt0+14+i*LANE;
+  el('line',{x1:m.l,x2:m.l+iw,y1:yc,y2:yc,stroke:css('--grid'),'stroke-width':1},svg);
+  const lb=el('text',{x:m.l+iw+8,y:yc+4,class:'lbl'},svg);lb.textContent=k;
+  for(const [a,b] of spans){const xa=X(est(a)),xb=X(est(b));
+   if(xb-xa>3)el('rect',{x:xa,y:yc-4,width:xb-xa,height:8,rx:2,fill:css(c),'fill-opacity':0.85},svg);
+   else el('line',{x1:xa,x2:xa,y1:yc-6,y2:yc+6,stroke:css(c),'stroke-width':1.5},svg);}});
+ const rowsEnd=[];
+ for(const [d,l,k] of EVENTS){const x=X(day(d)+(k==='drop'?DAY/24:DAY/2)),st=EV_STYLE[k],c=k==='ver'?css(SER):css('--mark');
+  el('line',{x1:x,x2:x,y1:m.t-4,y2:m.t+ih+LANES_TOP+NL*LANE+4,stroke:c,'stroke-width':st.w,'stroke-dasharray':st.dash},svg);
+  const t=el('text',{x:x+4,y:0,class:'lbl',style:'fill:'+c},svg);t.textContent=l;
+  const w=t.getComputedTextLength?t.getComputedTextLength():l.length*7;
+  let r=0;while(rowsEnd[r]!==undefined&&rowsEnd[r]>x+4-6)r++;rowsEnd[r]=x+4+w;
+  t.setAttribute('y',m.t-10-r*15);}
+ const mid=s=>day(s)+DAY/2;
+ let d='',prev=null;
+ for(const [s,v] of DATA){const t=mid(s);d+=(prev!==null&&t-prev<=DAY?'L':'M')+X(t).toFixed(1)+' '+Y(v).toFixed(1);prev=t;}
+ el('path',{d,fill:'none',stroke:css(SER),'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
+ const last=DATA[DATA.length-1];const lt=el('text',{x:X(mid(last[0]))+8,y:Y(last[1])+4,class:'lbl',style:'fill:'+css('--text-primary')},svg);
+ lt.textContent='22:34 '+last[1]+'%';
+ const cross=el('line',{y1:m.t,y2:m.t+ih,stroke:css('--axis'),'stroke-width':1,visibility:'hidden'},svg);
+ const dot=el('circle',{r:5,fill:css(SER),stroke:css('--surface-1'),'stroke-width':2,visibility:'hidden'},svg);
+ const hit=el('rect',{x:m.l,y:m.t,width:iw,height:ih+LANES_TOP+NL*LANE+8,fill:'transparent'},svg);
+ const tip=document.getElementById('tip');
+ hit.addEventListener('pointermove',e=>{
+  const r=svg.getBoundingClientRect(), px=(e.clientX-r.left)*W/r.width;
+  const t=x0+Math.floor(((px-m.l)/iw*(x1-x0))/DAY)*DAY, s=new Date(t).toISOString().slice(0,10), x=X(t+DAY/2);
+  cross.setAttribute('x1',x);cross.setAttribute('x2',x);cross.setAttribute('visibility','visible');
+  const p=DATA.find(v=>v[0]===s);
+  if(p){dot.setAttribute('cx',x);dot.setAttribute('cy',Y(p[1]));dot.setAttribute('visibility','visible');}else dot.setAttribute('visibility','hidden');
+  let html='<b>'+fmt(t)+'</b><div class="row"><i style="background:'+css(SER)+'"></i>Signal: '+(p?p[1]+'% ('+p[2]+' readings)':'no data')+'</div>';
+  for(const ev of EVENTS.filter(v=>v[0]===s)) html+='<div style="margin-top:4px">'+ev[1]+'</div>';
+  for(const [a] of LANES[3][2]) if(Math.floor(est(a)/DAY)*DAY===t) html+='<div style="margin-top:4px">Boot '+fmtT(est(a))+' EST</div>';
+  const rep=LANES.slice(0,2).filter(([,,sp])=>sp.some(([a,b])=>est(a)<t+DAY&&est(b)>=t)).map(l=>l[0]);
+  if(t>=day('2026-11-12')) html+='<div style="margin-top:4px">Motes reporting: '+(rep.length?rep.join(', '):'none')+'</div>';
+  tip.innerHTML=html;tip.style.display='block';
+  const hx=(x/W)*r.width; tip.style.left=(hx>r.width*0.6?hx-tip.offsetWidth-12:hx+12)+'px'; tip.style.top='10px';
+ });
+ hit.addEventListener('pointerleave',()=>{tip.style.display='none';cross.setAttribute('visibility','hidden');dot.setAttribute('visibility','hidden');});
+ document.getElementById('legend').innerHTML='<span><i style="background:'+css(SER)+'"></i>22:34 signal (daily mean)</span>'+
+  '<span><i style="background:none;border-top:2px dashed '+css(SER)+';height:0"></i>Concentrator update</span>'+
+  '<span><i style="background:none;border-top:2px dotted '+css('--mark')+';height:0"></i>Motes stop</span>'+
+  '<span><i style="background:'+css('--series-2')+'"></i>Left OX</span><span><i style="background:'+css('--series-3')+'"></i>Right OX</span>';
+}
+draw();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+let th='<table><tr><th>Day (EST)</th><th>Mean %</th><th>Readings</th></tr>';
+for(const [d,v,n] of DATA) th+='<tr><td>'+d+'</td><td>'+v+'%</td><td>'+n+'</td></tr>';
+document.getElementById('table').innerHTML=th+'</table>';
+</script>
+</body>
+</html>
